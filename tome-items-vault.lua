@@ -23,14 +23,14 @@ The offline vault is only available when offline and contains 3 slots.]], [[#LIG
 Tous vos personnages des univers alternatifs pourront y accéder depuis ici.
 Seuls les objets provenant d'une version validée du jeu peuvent être envoyés.*#WHITE#
 
-#CRIMSON#Mode hors ligne#WHITE# : le coffre aux objets fonctionne même sans connexion réseau, mais les objets ne seront alors sauvegardés que sur votre ordinateur et ne pourront pas être partagés avec un autre.
+#CRIMSON#Mode hors ligne#WHITE# : le coffre aux objets fonctionne même sans connexion réseau, mais les objets ne seront alors sauvegardés que sur votre ordinateur et ne pourront pas être partagés avec un autre.
 Le coffre hors ligne n'est disponible qu'en mode hors ligne et contient 3 emplacements.]], "_t")
 t("[Place an item in the vault]", "[Déposer un objet dans le coffre]", "_t")
 t("Item's Vault", "Coffre aux Objets", "_t")
 t("You can not place an item in the vault from debug mode game.", "Vous ne pouvez pas déposer d'objet dans le coffre depuis une partie en mode débogage.", "_t")
 t("Place an item in the Item's Vault", "Déposer un objet dans le Coffre aux Objets", "_t")
 t("Caution", "Attention", "_t")
-t("Continue?", "Continuer?", "_t")
+t("Continue?", "Continuer ?", "_t")
 t("[Retrieve an item from the vault]", "[Retirer un objet du coffre]", "_t")
 t("[Leave the orb alone]", "[Laisser l'orbe tranquille]", "_t")
 
@@ -48,19 +48,19 @@ I, DarkGod, the maker of this game want to personaly thank all donators because 
 Tous vos personnages des univers alternatifs pourront y accéder depuis ici.
 Seuls les objets provenant d'une version validée du jeu peuvent être envoyés.#WHITE#*
 
-#GOLD#Fonctionnalité de donateur#ANCIENT_WHITE# : les objets sont sauvegardés sur le serveur, seuls les donateurs ont accès à cette fonctionnalité et le nombre d'objets stockables à la fois dépend de votre générosité.
-Moi, DarkGod, créateur de ce jeu, tiens à remercier personnellement tous les donateurs car c'est vous qui le faites vivre. Merci et amusez-vous bien!]], "_t")
+#GOLD#Fonctionnalité de donateur#ANCIENT_WHITE# : les objets sont sauvegardés sur le serveur, seuls les donateurs ont accès à cette fonctionnalité et le nombre d'objets stockables à la fois dépend de votre générosité.
+Moi, DarkGod, créateur de ce jeu, tiens à remercier personnellement tous les donateurs car c'est vous qui le faites vivre. Merci et amusez-vous bien !]], "_t")
 t("\
 #CRIMSON#Note for Steam Players#ANCIENT_WHITE#: This feature requires you to have registered a profile & bound it to steam (automatic if you register ingame) because it needs to store things on the server.\
 Until you do so you will get an error.", "\
-#CRIMSON#Note aux utilisateurs de Steam#ANCIENT_WHITE#: Pour utiliser cette fonctionnalité, vous devez avoir créé un profil et l'avoir associé à Steam (cette opération est automatique si vous vous inscrivez depuis le jeu), car elle nécessite de stocker des données sur le serveur.\
+#CRIMSON#Note aux utilisateurs de Steam#ANCIENT_WHITE# : Pour utiliser cette fonctionnalité, vous devez avoir créé un profil et l'avoir associé à Steam (cette opération est automatique si vous vous inscrivez depuis le jeu), car elle nécessite de stocker des données sur le serveur.\
 Tant que vous ne l'aurez pas fait, vous obtiendrez un message d'erreur.", "_t")
 t("[Place an item in the vault]", "[Déposer un objet dans le coffre]", "_t")
 t("Item's Vault", "Coffre aux Objets", "_t")
 t("You can not place an item in the vault from an un-validated game.", "Vous ne pouvez pas déposer d'objet dans le coffre depuis une partie non validée.", "_t")
 t("Place an item in the Item's Vault", "Déposer un objet dans le Coffre aux Objets", "_t")
 t("Caution", "Attention", "_t")
-t("Continue?", "Continuer?", "_t")
+t("Continue?", "Continuer ?", "_t")
 t("[Retrieve an item from the vault]", "[Retirer un objet du coffre]", "_t")
 t("#GOLD#I wish to help the funding of this game and donate#WHITE#", "#GOLD#Je souhaite contribuer au financement de ce jeu et faire un don#WHITE#", "_t")
 t("[Leave the orb alone]", "[Laisser l'orbe tranquille]", "_t")
@@ -83,7 +83,7 @@ t("Teleporting object to the vault, please wait...", "Téléportation de l'objet
 t("unknown reason", "raison inconnue", "_t")
 t("#LIGHT_BLUE#You transfer %s to the online item's vault.", "#LIGHT_BLUE#Vous transférez %s vers le coffre aux objets en ligne.", "logPlayer")
 t("#LIGHT_RED#Error while transfering %s to the online item's vault, please retry later.", "#LIGHT_RED#Erreur lors du transfert de %s vers le coffre aux objets en ligne, veuillez réessayer plus tard.", "logPlayer")
-t("#CRIMSON#Server said: %s", "#CRIMSON#Réponse du serveur : %s", "logPlayer")
+t("#CRIMSON#Server said: %s", "#CRIMSON#Réponse du serveur : %s", "logPlayer")
 t("#LIGHT_BLUE#You transfer %s to the offline item's vault.", "#LIGHT_BLUE#Vous transférez %s vers le coffre aux objets hors ligne.", "logPlayer")
 t("Teleporting object from the vault, please wait...", "Téléportation de l'objet depuis le coffre, veuillez patienter...", "_t")
 t("Transfer failed", "Échec du transfert", "_t")
@@ -101,7 +101,7 @@ t("Impossible to contact the server, please wait a few minutes and try again.", 
 t("Item's Vault (%d/%d)", "Coffre aux Objets (%d/%d)", "tformat")
 t([[Retrieve an item from the vault. When you place an item in the vault the paradox energies around it are so powerful you must wait one hour before retrieving it.
 	#CRIMSON#Warning: while you *can* retrieve items made with previous versions of the game, no guarantee is given that the universe (or your character) will not explode.]], [[Retirer un objet du coffre. Quand vous déposez un objet dans le coffre, les énergies paradoxales qui l'entourent sont si puissantes que vous devez attendre une heure avant de pouvoir le retirer.
-	#CRIMSON#Avertissement: bien que vous 'puissiez' retirer des objets créés avec des versions antérieures du jeu, rien ne garantit que l'univers (ou votre personnage) n'explosera pas.]], "_t")
+	#CRIMSON#Avertissement : bien que vous 'puissiez' retirer des objets créés avec des versions antérieures du jeu, rien ne garantit que l'univers (ou votre personnage) n'explosera pas.]], "_t")
 t("Name", "Nom", "_t")
 t("Usable", "Utilisable", "_t")
 t("#LIGHT_GREEN#Yes", "#LIGHT_GREEN#Oui", "_t")
@@ -120,7 +120,7 @@ t("Impossible to contact the server, please wait a few minutes and try again.", 
 t("Item's Vault (%d/%d)", "Coffre aux Objets (%d/%d)", "tformat")
 t([[Retrieve an item from the vault. When you place an item in the vault the paradox energies around it are so powerful you must wait one hour before retrieving it.
 	#CRIMSON#Warning: while you *can* retrieve items made with previous versions of the game, no guarantee is given that the universe (or your character) will not explode.]], [[Retirer un objet du coffre. Quand vous déposez un objet dans le coffre, les énergies paradoxales qui l'entourent sont si puissantes que vous devez attendre une heure avant de pouvoir le retirer.
-	#CRIMSON#Avertissement: bien que vous 'puissiez' retirer des objets créés avec des versions antérieures du jeu, rien ne garantit que l'univers (ou votre personnage) n'explosera pas.]], "_t")
+	#CRIMSON#Avertissement : bien que vous 'puissiez' retirer des objets créés avec des versions antérieures du jeu, rien ne garantit que l'univers (ou votre personnage) n'explosera pas.]], "_t")
 t("Name", "Nom", "_t")
 t("Usable", "Utilisable", "_t")
 t("#LIGHT_GREEN#Yes", "#LIGHT_GREEN#Oui", "_t")
