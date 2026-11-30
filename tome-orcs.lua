@@ -1,28 +1,28 @@
 ------------------------------------------------
 section "tome-orcs/data/achievements/special.lua"
 
-t("No mercy!", "Sans pitié !", "achievement name")
+t("No mercy!", "Sans pitié !", "achievement name")
 t("Killed 1000 steam giants civilians.", "Tuer 1000 géants vaporeux civils.", "_t")
-t("Mercy, mercy!", "Pitié, pitié !", "achievement name")
+t("Mercy, mercy!", "Pitié, pitié !", "achievement name")
 t("Killed Talosis without any civilians deaths.", "Tuer Talosis sans aucune victime civile.", "_t")
-t("This will make a big Omelette!", "Ça va faire une sacrée omelette !", "achievement name")
+t("This will make a big Omelette!", "Ça va faire une sacrée omelette !", "achievement name")
 t("Collected 40 ritch eggs in the Ritch Hive.", "Récolter 40 oeufs de ritch dans la Ruche des Ritchs.", "_t")
 t("An Other Brick in the Wall", "Une autre brique dans le mur", "achievement name")
 t("Defeated Aeryn in the Gates of Morning without destroying the Observatory nor using ritches help.", "Vaincre Aeryn aux Portes du Matin sans détruire l'Observatoire ni recourir à l'aide des ritchs.", "_t")
-t("No Steam, No Palace. No Palace, No Palace!", "Pas de vapeur, pas de palais. Pas de palais... pas de palais !", "achievement name")
+t("No Steam, No Palace. No Palace, No Palace!", "Pas de vapeur, pas de palais. Pas de palais... pas de palais !", "achievement name")
 t("Destroyed the Palace of Fumes without first destroying the geothermal valves in the Steam Quarry.", "Détruire le Palais des Fumées sans avoir détruit au préalable les valves géothermiques de la Carrière de Vapeur.", "_t")
 t("Here, I Think You Dropped This", "Tenez, je crois que vous avez fait tomber ceci", "achievement name")
 t("Killed Ureslak the Eternal while wielding Ureslak's Femur.", "Tuer Ureslak l'Éternel en maniant le Fémur d'Ureslak.", "_t")
 t("Do not go gentle into that good night", "Ne te laisse pas emporter doucement vers cette nuit paisible", "achievement name")
 t("Trapped John.", "Piéger John.", "_t")
-t("I did not want that!", "Je ne voulais pas ça !", "achievement name")
+t("I did not want that!", "Je ne voulais pas ça !", "achievement name")
 t("Tricked Nektosh into killing one of his own people.", "Duper Nektosh pour qu'il tue l'un des siens.", "_t")
-t("We weren't kidding!", "On ne plaisantait pas !", "achievement name")
-t("Die to Nektosh's beam without being pinned, stunned, asleep, dazed, or confused.", "Mourir sous le rayon de Nektosh sans être immobilisé, assommé, endormi, étourdis, ni confus.", "_t")
+t("We weren't kidding!", "On ne plaisantait pas !", "achievement name")
+t("Die to Nektosh's beam without being pinned, stunned, asleep, dazed, or confused.", "Mourir sous le rayon de Nektosh sans être immobilisé, assommé, endormi, étourdi, ni confus.", "_t")
 t("Make Him Squirm", "Faites-le se tortiller", "achievement name")
 t("Made Nektosh use up the last of his power, then left the area and ignored him until beating the game. The other Whitehooves will catch on any second now...", "Forcer Nektosh à épuiser les dernières bribes de son pouvoir, puis quitter la zone et l'ignorer jusqu'à terminer le jeu. Les autres Sabots-Blancs vont s'en apercevoir d'une seconde à l'autre...", "_t")
 t("True Savior", "Véritable Sauveur", "achievement name")
-t("Freed all the Orc Prides without killing a single mind-controlled orc.", "Libérer tous les Fiertés Orcs sans tuer un seul orc sous contrôle mental.", "_t")
+t("Freed all the Orc Prides without killing a single mind-controlled orc.", "Libérer toutes les Fiertés Orcs sans tuer un seul orc sous contrôle mental.", "_t")
 t("Mender", "Réparateur", "achievement name")
 t("Destroyed the bosses of the Primal Forest without killing any uncorrupted treants.", "Détruire les chefs de la Forêt Primordiale sans tuer aucun tréant non corrompu.", "_t")
 t("Sufficiently Advanced Technology", "Technologie Suffisamment Avancée", "achievement name")
@@ -39,7 +39,7 @@ t("For a Few Gold More", "Et Pour Quelques Pièces d'Or de Plus", "achievement n
 t("Completely deplete an AAA's stock.", "Épuiser entièrement le stock d'un AAA.", "_t")
 t("The Good, The Bad, and The Yeti", "Le Bon, la Brute et le Yéti", "achievement name")
 t("Use mind-controlled yetis to kill 30 foes.", "Utiliser des yétis sous contrôle mental pour tuer 30 ennemis.", "_t")
-t("Total Annihilation: Redundancy", "Annihilation Totale : Redondance", "achievement name")
+t("Total Annihilation: Redundancy", "Annihilation Totale : Redondance", "achievement name")
 t("Wield the Annihilator as an Annihilator.", "Manier l'Annihilateur en jouant un Annihilateur.", "_t")
 
 ------------------------------------------------
@@ -52,9 +52,9 @@ t("Freed the remnants of the Prides from the Internment Camp.", "Libérer les su
 t("The High Lady's Destiny (Finale)", "Le Destin de la Haute Dame (Finale)", "achievement name")
 t("Crushed High Sun Paladin Aeryn and with her destroyed the bastion of the Sunwall.", "Écraser la Haute Paladine Solaire Aeryn et détruire avec elle le bastion du Mur Solaire.", "_t")
 t("One Ill Turn Deserves Another", "Un mauvais tour en appelle un autre", "achievement name")
-t("The Palace of Fumes stands in ruins, its Council shattered. The Atmos Tribe will not bother the Prides anymore.", "Le Palais des Fumées n'est plus que ruines, son Conseil anéanti. La Tribu Atmos n'importunera plus jamais les Orgueils.", "_t")
+t("The Palace of Fumes stands in ruins, its Council shattered. The Atmos Tribe will not bother the Prides anymore.", "Le Palais des Fumées n'est plus que ruines, son Conseil anéanti. La Tribu Atmos n'importunera plus jamais les Fiertés.", "_t")
 t("The Dead God Rests", "Le Dieu Mort repose", "achievement name")
-t("You have defeated the Sher'tul Priest trying to resurrect Amakthel, saving both the Prides and the world.", "Vous avez vaincu le Prêtre Sher'tul qui tentait de ressusciter Amakthel, sauvant à la fois les Orgueils et le monde.", "_t")
+t("You have defeated the Sher'tul Priest trying to resurrect Amakthel, saving both the Prides and the world.", "Vous avez vaincu le Prêtre Sher'Tul qui tentait de ressusciter Amakthel, sauvant à la fois les Fiertés et le monde.", "_t")
 t("To the Bitter End", "Jusqu'au bout de l'amertume", "achievement name")
 t("You have destroyed the last remnants of the Atmos Tribe, ending their civilization.", "Vous avez détruit les derniers vestiges de la Tribu Atmos, mettant fin à leur civilisation.", "_t")
 t("Imp'ing Away", "Détaler comme des diablotins", "achievement name")
@@ -64,38 +64,38 @@ t("You have spared the last remnants of the Atmos Tribe, showing mercy where oth
 section "tome-orcs/data/birth/classes/empyreal.lua"
 
 t("Empyreal", "Empyréen", "birth descriptor name")
-t("Their most important stats are: Magic and Constitution", "Leurs stats les plus importantes sont : Magie et Constitution", "_t")
+t("Their most important stats are: Magic and Constitution", "Leurs stats les plus importantes sont : Magie et Constitution", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#Modificateurs de stats :", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +0 Dexterity, +3 Constitution", "#LIGHT_BLUE# * +0 Force, +0 Dextérité, +3 Constitution", "_t")
 t("#LIGHT_BLUE# * +6 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +6 Magie, +0 Volonté, +0 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# +0", "#GOLD#Vie par niveau :#LIGHT_BLUE# +0", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# +0", "#GOLD#Vie par niveau :#LIGHT_BLUE# +0", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/birth/classes/tinker.lua"
 
 t("Tinker", "Bricoleur", "birth descriptor name")
 t("Tinkers use steamtech to power their attacks, defenses, ...", "Les Bricoleurs utilisent la vapotech pour alimenter leurs attaques, leurs défenses...", "_t")
-t("Build, experiment, discover. The path of inventions is never over!", "Construisez, expérimentez, découvrez. Le chemin des inventions ne s'achève jamais !", "_t")
+t("Build, experiment, discover. The path of inventions is never over!", "Construisez, expérimentez, découvrez. Le chemin des inventions ne s'achève jamais !", "_t")
 t("%s healing salve", "onguent curatif (%s)", "tformat")
 t("%s frost salve", "onguent de givre (%s)", "tformat")
 t("Sawbutcher", "Démembreur", "birth descriptor name")
 t("A formidable behemoth of war using steamsaws to improve his deadliness.", "Un formidable colosse de guerre qui utilise des scies à vapeur pour accroître sa létalité.", "_t")
-t("Their most important stats are: Strength and Cunning", "Leurs caractéristiques les plus importantes sont : Force et Ruse", "_t")
+t("Their most important stats are: Strength and Cunning", "Leurs caractéristiques les plus importantes sont : Force et Ruse", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#Modificateurs de stats :", "_t")
 t("#LIGHT_BLUE# * +5 Strength, +0 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +5 Force, +0 Dextérité, +1 Constitution", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +0 Willpower, +3 Cunning", "#LIGHT_BLUE# * +0 Magie, +0 Volonté, +3 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# 2", "#GOLD#Vie par niveau :#LIGHT_BLUE# 2", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# 2", "#GOLD#Vie par niveau :#LIGHT_BLUE# 2", "_t")
 t("Gunslinger", "Flingueur", "birth descriptor name")
 t("A tinker who dual-wields steamguns to great effect.", "Un bricoleur qui manie deux pistolets à vapeur avec une redoutable efficacité.", "_t")
-t("Their most important stats are: Cunning and Dexterity", "Leurs caractéristiques les plus importantes sont : Ruse et Dextérité", "_t")
+t("Their most important stats are: Cunning and Dexterity", "Leurs caractéristiques les plus importantes sont : Ruse et Dextérité", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +4 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +0 Force, +4 Dextérité, +1 Constitution", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +0 Willpower, +4 Cunning", "#LIGHT_BLUE# * +0 Magie, +0 Volonté, +4 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# -1", "#GOLD#Vie par niveau :#LIGHT_BLUE# -1", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# -1", "#GOLD#Vie par niveau :#LIGHT_BLUE# -1", "_t")
 t("Psyshot", "Psychodessoudeur", "birth descriptor name")
 t("Bend the mind, bend the tech. All around inspire dread.", "Pliez l'esprit, pliez la technique. Et tout autour, semez l'effroi.", "_t")
 t("Powerful psionics are able to enter a gestalt with steam generators and technology to enhance their own mental prowess.", "De puissants psioniques sont capables d'entrer en gestalt avec des générateurs à vapeur et la technologie afin d'amplifier leurs propres prouesses mentales.", "_t")
 t("The Psyshot combines this ability to gestalt to enhance his mindstar all the while shooting her steamgun to devastate the enemy lines.", "Le Psychodessoudeur combine cette capacité de gestalt pour renforcer son étoile d'âme tout en faisant feu avec son pistolet à vapeur pour dévaster les lignes ennemies.", "_t")
-t("Their most important stats are: Cunning, Willpower and Dexterity", "Leurs caractéristiques les plus importantes sont : Ruse, Volonté et Dextérité", "_t")
+t("Their most important stats are: Cunning, Willpower and Dexterity", "Leurs caractéristiques les plus importantes sont : Ruse, Volonté et Dextérité", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +3 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 Force, +3 Dextérité, +0 Constitution", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +3 Willpower, +3 Cunning", "#LIGHT_BLUE# * +0 Magie, +3 Volonté, +3 Ruse", "_t")
 t("Annihilator", "Annihilateur", "birth descriptor name")
@@ -122,7 +122,7 @@ t("Special", "Spécial", "birth facial category")
 t("Orcs have a long and sad history. They are seen, and are, as an aggressive race that more than one time managed to imperil all of Maj'Eyal.", "Les orcs ont une histoire longue et triste. Ils sont perçus — à raison — comme une race agressive qui a plus d'une fois mis en péril l'ensemble de Maj'Eyal.", "_t")
 t("But one year ago the Scourge from the West came and wiped four of the five Prides. And a hundred years ago King Toknor wiped all traces of orcs from Maj'Eyal.", "Mais il y a un an, le Fléau venu de l'Ouest est arrivé et a balayé quatre des cinq Fiertés. Et il y a cent ans, le Roi Toknor avait effacé toute trace des orcs de Maj'Eyal.", "_t")
 t("The orc race is dangerously on the brink of destruction. One wrong move is all that is needed.", "La race orc est dangereusement au bord de l'anéantissement. Un seul faux pas suffirait.", "_t")
-t("But they are strong and will face whatever is needed to ensure a future of their own!", "Mais ils sont forts et affronteront tout ce qu'il faudra pour s'assurer un avenir bien à eux !", "_t")
+t("But they are strong and will face whatever is needed to ensure a future of their own!", "Mais ils sont forts et affronteront tout ce qu'il faudra pour s'assurer un avenir bien à eux !", "_t")
 t("Skin Color 1", "Couleur de Peau 1", "_t")
 t("Skin Color 2", "Couleur de Peau 2", "_t")
 t("Skin Color 3", "Couleur de Peau 3", "_t")
@@ -156,8 +156,8 @@ t("They possess the #GOLD#Orcish Fury#WHITE# which allows them to increase all t
 t("#GOLD#Stat modifiers:", "#GOLD#Modificateurs de stats :", "_t")
 t("#LIGHT_BLUE# * +2 Strength, +1 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +2 Force, +1 Dextérité, +1 Constitution", "_t")
 t("#LIGHT_BLUE# * -1 Magic, +1 Willpower, +1 Cunning", "#LIGHT_BLUE# * -1 Magie, +1 Volonté, +1 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# 12", "#GOLD#Vie par niveau :#LIGHT_BLUE# 12", "_t")
-t("#GOLD#Experience penalty:#LIGHT_BLUE# 12%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 12%", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# 12", "#GOLD#Vie par niveau :#LIGHT_BLUE# 12", "_t")
+t("#GOLD#Experience penalty:#LIGHT_BLUE# 12%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 12%", "_t")
 -- texte non traduit
 --[==[
 t("Orc", "Orc", "birth descriptor name")
@@ -173,9 +173,9 @@ t("Facial features", "Traits du visage", "birth facial category")
 t("Horns", "Cornes", "birth facial category")
 t("Special", "Spécial", "birth facial category")
 t("Undead", "Mort-vivant", "_t")
-t("Grave strength, dread will, this flesh cannot stay still. Kings die, masters fall, we will outlast them all.", "La force de la terreur, la volonté de la tombe, cette chair ne peux reposer. Les rois meurent, les maîtres tombent, nous allons tous les surpasser.", "_t")
+t("Grave strength, dread will, this flesh cannot stay still. Kings die, masters fall, we will outlast them all.", "La force de la terreur, la volonté de la tombe, cette chair ne peut reposer. Les rois meurent, les maîtres tombent, nous allons tous les surpasser.", "_t")
 t("Undead are humanoids (Humans, Elves, Dwarves, ...) that have been brought back to life by the corruption of dark magics.", "Les morts-vivants sont des humanoïdes (Humains, Elfes, Nains, ...) qui ont été ramenés à la vie par la corruption de magies noires.", "_t")
-t("Undead can take many forms, from ghouls to vampires and liches.", "Les mort-vivants peuvent prendre plusieurs formes, de la simple goule aux terribles vampires ou liches.", "_t")
+t("Undead can take many forms, from ghouls to vampires and liches.", "Les morts-vivants peuvent prendre plusieurs formes, de la simple goule aux terribles vampires ou liches.", "_t")
 t("Skin Color 1", "Couleur de Peau 1", "_t")
 t("Skin Color 2", "Couleur de Peau 2", "_t")
 t("Skin Color 3", "Couleur de Peau 3", "_t")
@@ -214,12 +214,12 @@ t("- silence resistance", "- résistance au silence", "_t")
 t("- bleeding immunity", "- immunité au saignement", "_t")
 t("- fear immunity", "- immunité à la peur", "_t")
 t("- no need to breathe", "- pas besoin de respirer", "_t")
-t("- special whitehoof talents: dead hide, lifeless rush, essence drain", "- talents spéciaux de sabot-blanc : peau morte, charge sans vie, drain d'essence", "_t")
+t("- special whitehoof talents: dead hide, lifeless rush, essence drain", "- talents spéciaux de sabot-blanc : peau morte, ruée sans vie, drain d'essence", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#Modificateurs de stats :", "_t")
 t("#LIGHT_BLUE# * +3 Strength, -1 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +3 Force, -1 Dextérité, +2 Constitution", "_t")
 t("#LIGHT_BLUE# * +2 Magic, -3 Willpower, +1 Cunning", "#LIGHT_BLUE# * +2 Magie, -3 Volonté, +1 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# 14", "#GOLD#Vie par niveau :#LIGHT_BLUE# 14", "_t")
-t("#GOLD#Experience penalty:#LIGHT_BLUE# 15%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 15%", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# 14", "#GOLD#Vie par niveau :#LIGHT_BLUE# 14", "_t")
+t("#GOLD#Experience penalty:#LIGHT_BLUE# 15%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 15%", "_t")
 -- texte non traduit
 --[==[
 t("Bikini / Mankini", "Bikini / Mankini", "_t")
@@ -235,7 +235,7 @@ t("Facial features", "Traits du visage", "birth facial category")
 t("Horns", "Cornes", "birth facial category")
 t("Special", "Spécial", "birth facial category")
 t("Yeti", "Yéti", "birth descriptor name")
-t("Infuse the mind, sacrifice the body but the Pride remains.", "Infuser l'esprit, sacrifier le corps — mais l'Orgueil demeure.", "_t")
+t("Infuse the mind, sacrifice the body but the Pride remains.", "Infuser l'esprit, sacrifier le corps — mais la Fierté demeure.", "_t")
 t("Yetis are a towering mass of muscle.", "Les yétis sont d'imposantes masses de muscles.", "_t")
 t("Skin Color 1", "Couleur de Peau 1", "_t")
 t("Skin Color 2", "Couleur de Peau 2", "_t")
@@ -266,13 +266,13 @@ t("Demonic Horns 8", "Cornes Démoniaques 8", "_t")
 t("Kruk Yeti", "Yéti Kruk", "birth descriptor name")
 t("Yetis are a towering mass of muscle. While normal yetis are non-sentient beasts this kind is special.", "Les yétis sont d'imposantes masses de muscles. Si les yétis ordinaires sont des bêtes dépourvues de conscience, ceux-ci sont particuliers.", "_t")
 t("A few orcs of the Kruk pride have mastered techno-psionics, allowing them to literally hijack a yeti's mind and transfer their own mind inside.", "Quelques orcs de la Fierté Kruk ont maîtrisé la techno-psionique, ce qui leur permet de littéralement détourner l'esprit d'un yéti et d'y transférer leur propre esprit.", "_t")
-t("Doing so drains their old knowledge and they need to start afresh, gaining considerable strength in the process; for the good of the Prides.", "Ce faisant, leur ancien savoir est drainé et ils doivent repartir de zéro, gagnant au passage une force considérable ; pour le bien des Fiertés.", "_t")
+t("Doing so drains their old knowledge and they need to start afresh, gaining considerable strength in the process; for the good of the Prides.", "Ce faisant, leur ancien savoir est drainé et ils doivent repartir de zéro, gagnant au passage une force considérable ; pour le bien des Fiertés.", "_t")
 t("They possess the #GOLD#Algid Rage#WHITE# talent which allows them to encase their foes in blocks of ice.", "Ils possèdent le talent #GOLD#Rage Algide#WHITE# qui leur permet d'emprisonner leurs ennemis dans des blocs de glace.", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#Modificateurs de stats :", "_t")
 t("#LIGHT_BLUE# * +5 Strength, -3 Dexterity, +4 Constitution", "#LIGHT_BLUE# * +5 Force, -3 Dextérité, +4 Constitution", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +1 Willpower, -1 Cunning", "#LIGHT_BLUE# * +0 Magie, +1 Volonté, -1 Ruse", "_t")
-t("#GOLD#Life per level:#LIGHT_BLUE# 13", "#GOLD#Vie par niveau :#LIGHT_BLUE# 13", "_t")
-t("#GOLD#Experience penalty:#LIGHT_BLUE# 12%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 12%", "_t")
+t("#GOLD#Life per level:#LIGHT_BLUE# 13", "#GOLD#Vie par niveau :#LIGHT_BLUE# 13", "_t")
+t("#GOLD#Experience penalty:#LIGHT_BLUE# 12%", "#GOLD#Pénalité d'expérience :#LIGHT_BLUE# 12%", "_t")
 -- texte non traduit
 --[==[
 t("Bikini / Mankini", "Bikini / Mankini", "_t")
@@ -282,19 +282,19 @@ t("Bikini / Mankini", "Bikini / Mankini", "_t")
 ------------------------------------------------
 section "tome-orcs/data/birth/worlds.lua"
 
-t("Orcs: Embers of Rage", "Orcs : Braises de Rage", "_t")
-t("The Prides lie in ruins!", "Les Fiertés gisent en ruines !", "_t")
-t("The Sorcerers have been defeated!", "Les Sorciers ont été vaincus !", "_t")
+t("Orcs: Embers of Rage", "Orcs : Braises de Rage", "_t")
+t("The Prides lie in ruins!", "Les Fiertés gisent en ruines !", "_t")
+t("The Sorcerers have been defeated!", "Les Sorciers ont été vaincus !", "_t")
 t("Orcs in all Var'Eyal are in dismay, hunted by the Sunwall and their newfound allies from the west.", "Dans tout Var'Eyal, les orcs sont aux abois, traqués par le Mur Solaire et ses nouveaux alliés venus de l'ouest.", "_t")
-t("The Scourge from the West is back in the west, but her legacy stays strong: the orc race is once again upon the brink of destruction!", "Le Fléau venu de l'Ouest est reparti vers l'ouest, mais son héritage demeure : la race orc est de nouveau au bord de l'anéantissement !", "_t")
+t("The Scourge from the West is back in the west, but her legacy stays strong: the orc race is once again upon the brink of destruction!", "Le Fléau venu de l'Ouest est reparti vers l'ouest, mais son héritage demeure : la race orc est de nouveau au bord de l'anéantissement !", "_t")
 t("But not all hope is lost.", "Mais tout espoir n'est pas perdu.", "_t")
-t("On the isolated Clork Peninsula lies the fifth pride: Kruk's Pride; unseen and unharmed by the Scourge.", "Sur la Péninsule isolée de Clork se trouve la cinquième Fierté : la Fierté Kruk, ignoré et épargné par le Fléau.", "_t")
-t("Yet not all is great there either, the Sunwall offensive has set up an outpost blocking the way to the mainland.", "Pourtant, tout n'y est pas rose non plus : l'offensive du Mur Solaire a établi un avant-poste qui bloque la route vers le continent.", "_t")
-t("But the worst threat comes from the peninsula itself, the main inhabitants are not the orcs, but the Atmos Tribe.", "Mais la pire menace vient de la péninsule elle-même : ses principaux habitants ne sont pas les orcs, mais la Tribu Atmos.", "_t")
+t("On the isolated Clork Peninsula lies the fifth pride: Kruk's Pride; unseen and unharmed by the Scourge.", "Sur la Péninsule isolée de Clork se trouve la cinquième Fierté : la Fierté Kruk, ignorée et épargnée par le Fléau.", "_t")
+t("Yet not all is great there either, the Sunwall offensive has set up an outpost blocking the way to the mainland.", "Pourtant, tout n'y est pas rose non plus : l'offensive du Mur Solaire a établi un avant-poste qui bloque la route vers le continent.", "_t")
+t("But the worst threat comes from the peninsula itself, the main inhabitants are not the orcs, but the Atmos Tribe.", "Mais la pire menace vient de la péninsule elle-même : ses principaux habitants ne sont pas les orcs, mais la Tribu Atmos.", "_t")
 t("A civilization of steam giants whose mastery of steamtech makes them incredible foes.", "Une civilisation de géants vaporeux dont la maîtrise de la vapotech fait des adversaires redoutables.", "_t")
-t("Play an orc, prove your worth! Use steamtech against the giants, reclaim the far east and free it from Sunwall scum!", "Jouez un orc, prouvez votre valeur ! Utilisez la vapotech contre les géants, reconquérez l'Extrême-Orient et libérez-le de la vermine du Mur Solaire !", "_t")
-t("Craft your own steamsaws, rocket boots, steam powered armours, and all kind of steamy technology!", "Fabriquez vos propres scies à vapeur, bottes-fusées, armures à vapeur et toutes sortes de technologies à vapeurs !", "_t")
-t("This is your destiny! For Garkul's Legacy, for the Glory of the Pride!", "Tel est votre destin ! Pour l'Héritage de Garkul, pour la Gloire de la Fierté !", "_t")
+t("Play an orc, prove your worth! Use steamtech against the giants, reclaim the far east and free it from Sunwall scum!", "Jouez un orc, prouvez votre valeur ! Utilisez la vapotech contre les géants, reconquérez l'Extrême Orient et libérez-le de la vermine du Mur Solaire !", "_t")
+t("Craft your own steamsaws, rocket boots, steam powered armours, and all kind of steamy technology!", "Fabriquez vos propres scies à vapeur, bottes-fusées, armures à vapeur et toutes sortes de technologies à vapeur !", "_t")
+t("This is your destiny! For Garkul's Legacy, for the Glory of the Pride!", "Tel est votre destin ! Pour l'Héritage de Garkul, pour la Gloire de la Fierté !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/aaa.lua"
@@ -313,7 +313,7 @@ t([[#LIGHT_GREEN#*Before you stands a strange triangular device, some kind of au
 It seems to be able to teach you the tinker crafting techniques, but requires input to do so (500 gold and a talent category point).]], [[#LIGHT_GREEN#*Devant vous se dresse un étrange dispositif triangulaire, une sorte d'installation automatisée.*#WHITE#
 Il semble capable de vous enseigner les techniques de fabrication de babioles, mais exige une contrepartie pour cela (500 pièces d'or et un point de catégorie de talent).]], "_t")
 t("[pay 500 gold and a talent category points]", "[Payer 500 pièces d'or et un point de catégorie de talent]", "_t")
-t("#PURPLE#The %s teaches you: #GOLD#Steamtech/Physics#LAST#, #GOLD#Steamtech/Chemistry#LAST# and two starter crafting talents.", "#PURPLE#%s vous enseigne : #GOLD#Vapotech/Physique#LAST#, #GOLD#Vapotech/Chimie#LAST# et deux talents de fabrication de base.", "log")
+t("#PURPLE#The %s teaches you: #GOLD#Steamtech/Physics#LAST#, #GOLD#Steamtech/Chemistry#LAST# and two starter crafting talents.", "#PURPLE#%s vous enseigne : #GOLD#Vapotech/Physique#LAST#, #GOLD#Vapotech/Chimie#LAST# et deux talents de fabrication de base.", "log")
 t("[access store]", "[accéder à la boutique]", "_t")
 t("[leave]", "[partir]", "_t")
 t([[The machine gives you a small metallic box labelled as #{italic}#"Automated Portable Extractor"#{normal}#.
@@ -332,20 +332,20 @@ section "tome-orcs/data/chats/destructicus-lead.lua"
 
 t([[#LIGHT_GREEN#*Several loyal Orcs are eagerly waiting outside the palace to meet you; one steps forward, handing you a set of keys.  The word 'DESTRUCTICUS' is etched into one.*#WHITE#
 Chief @playername@!  The Giants are fleeing, and we intercepted a scout carrying this!  We believe they can be used with...  well, you should see for yourself!  Please, come with us to the mountains just south of Kruk Pride!
-#LIGHT_GREEN#*This sounds important.  You should probably head there right away!*#WHITE#]], [[#LIGHT_GREEN#*Plusieurs orcs loyaux vous attendent avec impatience devant le palais ; l'un d'eux s'avance et vous tend un trousseau de clés.  Le mot "DESTRUCTICUS" est gravé sur l'une d'elles.*#WHITE#
-Chef @playername@ !  Les Géants fuient, et nous avons intercepté un éclaireur qui transportait ceci !  Nous pensons qu'elles peuvent servir avec...  eh bien, vous devriez voir par vous-même !  Je vous en prie, venez avec nous dans les montagnes juste au sud de la Fierté Kruk !
-#LIGHT_GREEN#*Cela semble important.  Vous devriez probablement vous y rendre sans tarder !*#WHITE#]], "_t")
+#LIGHT_GREEN#*This sounds important.  You should probably head there right away!*#WHITE#]], [[#LIGHT_GREEN#*Plusieurs orcs loyaux vous attendent avec impatience devant le palais ; l'un d'eux s'avance et vous tend un trousseau de clés.  Le mot "DESTRUCTICUS" est gravé sur l'une d'elles.*#WHITE#
+Chef @playername@ !  Les Géants fuient, et nous avons intercepté un éclaireur qui transportait ceci !  Nous pensons qu'elles peuvent servir avec...  eh bien, vous devriez voir par vous-même !  Je vous en prie, venez avec nous dans les montagnes juste au sud de la Fierté Kruk !
+#LIGHT_GREEN#*Cela semble important.  Vous devriez probablement vous y rendre sans tarder !*#WHITE#]], "_t")
 t("Lead the way.", "Montrez le chemin.", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/destructicus.lua"
 
-t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
+t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
 t("Fire Imp", "Diablotin de Feu", "_t")
 t("Steam Giant Airship", "Dirigeable des Géants Vaporeux", "_t")
-t("#LIGHT_GREEN#*#{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# stands before you, and as much as it pains you to admit it, Kaltor's advertisement wasn't flattering enough.  This may be the most unreasonably lethal device you've ever seen.  The sunlight, gleaming off its voratun body, seems dull compared to the intensely glowing mass of unstable runes on its tip; its surface has the ornate grooves of a metal that has been psionically reforged through hours of migraine-inducing concentration.  The bayonet mounted on the launching tube just seems like gloating.  This particular model appears to be equipped with an enclosed, fireproof booth around its control panel, and a built-in tea dispenser in said booth, which your fellow orcs have already taken the liberty of filling with looted Dwarven ale.  It is truly a thing of beauty.*#WHITE#", "#LIGHT_GREEN#*#{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# se dresse devant vous, et même s'il vous en coûte de l'admettre, la réclame de Kaltor était encore en dessous de la vérité. C'est peut-être l'engin le plus déraisonnablement létal que vous ayez jamais vu. La lumière du soleil, miroitant sur son corps de voratun, paraît terne comparée à la masse de runes instables qui rougeoie intensément à sa pointe ; sa surface porte les rainures ouvragées d'un métal reforgé psioniquement au prix d'heures d'une concentration à donner la migraine. La baïonnette montée sur le tube de lancement tient simplement de la provocation. Ce modèle particulier semble équipé d'une cabine close et ignifugée autour de son panneau de contrôle, dotée d'un distributeur de thé intégré, que vos camarades orcs ont déjà pris la liberté de remplir de bière naine pillée. C'est véritablement une merveille.*#WHITE#", "_t")
+t("#LIGHT_GREEN#*#{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# stands before you, and as much as it pains you to admit it, Kaltor's advertisement wasn't flattering enough.  This may be the most unreasonably lethal device you've ever seen.  The sunlight, gleaming off its voratun body, seems dull compared to the intensely glowing mass of unstable runes on its tip; its surface has the ornate grooves of a metal that has been psionically reforged through hours of migraine-inducing concentration.  The bayonet mounted on the launching tube just seems like gloating.  This particular model appears to be equipped with an enclosed, fireproof booth around its control panel, and a built-in tea dispenser in said booth, which your fellow orcs have already taken the liberty of filling with looted Dwarven ale.  It is truly a thing of beauty.*#WHITE#", "#LIGHT_GREEN#*#{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# se dresse devant vous, et même s'il vous en coûte de l'admettre, la réclame de Kaltor était encore en dessous de la vérité. C'est peut-être l'engin le plus déraisonnablement létal que vous ayez jamais vu. La lumière du soleil, miroitant sur son corps de voratun, paraît terne comparée à la masse de runes instables qui rougeoie intensément à sa pointe ; sa surface porte les rainures ouvragées d'un métal reforgé psioniquement au prix d'heures d'une concentration à donner la migraine. La baïonnette montée sur le tube de lancement tient simplement de la provocation. Ce modèle particulier semble équipé d'une cabine close et ignifugée autour de son panneau de contrôle, dotée d'un distributeur de thé intégré, que vos camarades orcs ont déjà pris la liberté de remplir de bière naine pillée. C'est véritablement une merveille.*#WHITE#", "_t")
 t("[continue]", "[suite]", "_t")
-t("#LIGHT_GREEN#*You enter the booth, sit down, and insert the key.  #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# whirrs to life, its base slightly rotating underneath you.  A strange beaded panel slides in front of you, pins pushing out and pulling back by magnetic force to display the outline of an airship (and a tiny speck), and the words #{italic}#\"AERIAL TARGETS FOUND: 2.\"#{normal}#*#WHITE#", "#LIGHT_GREEN#*Vous entrez dans la cabine, vous asseyez et insérez la clé. #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# s'éveille en vrombissant, sa base pivotant légèrement sous vous. Un étrange panneau à picots glisse devant vous, des tiges sortant et rentrant sous l'effet d'une force magnétique pour afficher la silhouette d'un dirigeable (et un point minuscule), ainsi que les mots #{italic}#\"CIBLES AÉRIENNES DÉTECTÉES : 2.\"#{normal}#*#WHITE#", "_t")
+t("#LIGHT_GREEN#*You enter the booth, sit down, and insert the key.  #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# whirrs to life, its base slightly rotating underneath you.  A strange beaded panel slides in front of you, pins pushing out and pulling back by magnetic force to display the outline of an airship (and a tiny speck), and the words #{italic}#\"AERIAL TARGETS FOUND: 2.\"#{normal}#*#WHITE#", "#LIGHT_GREEN#*Vous entrez dans la cabine, vous asseyez et insérez la clé. #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# s'éveille en vrombissant, sa base pivotant légèrement sous vous. Un étrange panneau à picots glisse devant vous, des bâtonnets sortant et rentrant sous l'effet d'une force magnétique pour afficher la silhouette d'un dirigeable (et un point minuscule), ainsi que les mots #{italic}#\"CIBLES AÉRIENNES DÉTECTÉES : 2.\"#{normal}#*#WHITE#", "_t")
 t([[#LIGHT_GREEN#*#{italic}#"OBTAINING SCRYING LOCK...  OBTAINED."#{normal}#
  
 The beaded panel is suddenly awash with colors, showing the colossal interior of the airship.  Steam Giant families huddle and weep, sorting through the few belongings they could take with them when fleeing; a guard sits on a pile of luggage and storage crates, head in her hands.  The view pans around the cabin, and you see a few crew members hurrying between the captain's quarters and the engine room, pausing to take worried glances out the window - at you.
@@ -354,16 +354,16 @@ This airship appears to be evacuating what's left of the Atmos Tribe.  With the 
  
 You press a button labelled #{italic}#"SELECT NEXT TARGET"#{normal}#, and the panel shifts to show a very lost and very confused Fire Imp, flying in the air near nothing of importance.  Firing on it would have little effect whatsoever, aside from showing off DESTRUCTICUS's power in the most harmless way possible.*#WHITE#]], [[#LIGHT_GREEN#*#{italic}#"ACQUISITION DU VERROU DE DIVINATION...  ACQUIS."#{normal}#
  
-Le panneau à picots s'inonde soudain de couleurs, révélant l'intérieur colossal du dirigeable. Des familles de géants vaporeux se serrent les unes contre les autres en pleurant, triant les rares affaires qu'elles ont pu emporter dans leur fuite ; une garde est assise sur une pile de bagages et de caisses, la tête entre les mains. La vue balaie la cabine, et vous apercevez quelques membres d'équipage qui se pressent entre les quartiers du capitaine et la salle des machines, s'arrêtant pour jeter des regards inquiets par le hublot — vers vous.
+Le panneau à picots s'inonde soudain de couleurs, révélant l'intérieur colossal du dirigeable. Des familles de géants vaporeux se serrent les unes contre les autres en pleurant, triant les rares affaires qu'elles ont pu emporter dans leur fuite ; une garde est assise sur une pile de bagages et de caisses, la tête entre les mains. La vue balaie la cabine, et vous apercevez quelques membres d'équipage qui se pressent entre les quartiers du capitaine et la salle des machines, s'arrêtant pour jeter des regards inquiets par le hublot — vers vous.
  
 Ce dirigeable semble évacuer ce qu'il reste de la Tribu Atmos. D'une simple pression sur un bouton, vous pourriez éradiquer à jamais l'espèce des géants vaporeux.
  
 Vous appuyez sur un bouton étiqueté #{italic}#"SÉLECTIONNER CIBLE SUIVANTE"#{normal}#, et le panneau bascule pour afficher un Diablotin de Feu très perdu et très désorienté, volant dans les airs près de quelque chose sans grand intérêt. Tirer dessus n'aurait pratiquement aucun effet, si ce n'est de faire étalage de la puissance de DESTRUCTICUS de la manière la plus inoffensive possible.*#WHITE#]], "_t")
 t("[shoot down the airship]", "[abattre le dirigeable]", "_t")
 t("[shoot down the imp]", "[abattre le diablotin]", "_t")
-t("#LIGHT_GREEN#*Are you SURE you want to ERADICATE THE STEAM GIANTS?*#WHITE#", "#LIGHT_GREEN#*Êtes-vous SÛR de vouloir ÉRADIQUER LES GÉANTS VAPOREUX ?*#WHITE#", "_t")
+t("#LIGHT_GREEN#*Are you SURE you want to ERADICATE THE STEAM GIANTS?*#WHITE#", "#LIGHT_GREEN#*Êtes-vous SÛR de vouloir ÉRADIQUER LES GÉANTS VAPOREUX ?*#WHITE#", "_t")
 t("[back]", "[retour]", "_t")
-t("#LIGHT_GREEN#*Are you SURE you want to WASTE YOUR SHOT?*#WHITE#", "#LIGHT_GREEN#*Êtes-vous SÛR de vouloir GÂCHER VOTRE TIR ?*#WHITE#", "_t")
+t("#LIGHT_GREEN#*Are you SURE you want to WASTE YOUR SHOT?*#WHITE#", "#LIGHT_GREEN#*Êtes-vous SÛR de vouloir GÂCHER VOTRE TIR ?*#WHITE#", "_t")
 t([[#LIGHT_GREEN#*The Steam Giants are too great a threat to allow their escape - you will not have them simply return someday to finish what they attempted, and wipe out your Pride.  You press the #{italic}#"PREVIOUS TARGET"#{normal}# button, and fire on the airship.  There is a great roar and a flash of flame; you see its missile flying away from you through the window, as you see it racing towards your view, and the terrified passengers, on the scrying panel.
 
 It reaches its mark, and the panel goes dark as a tremendous, multicolored blast fills your vision through the window.
@@ -372,15 +372,15 @@ The Steam Giants are no more.
  
 The secondary charges from the warhead detonate, as burning debris falls into the sea, and the ongoing display serves as a signal to all the Orcs of Var'Eyal, and anyone else who may be watching: This is the fate of all who would try to eradicate the Orcs.  The previous millennia of oppression, genocide, and bullying are over: your people will never be pushed around like this again.
  
-A nagging thought in the back of your head insists that you now know how the Sun Paladins felt, how King Toknor felt, how the halflings felt, how everyone that has always committed such atrocities against the Orcs felt.  It can keep whining all it wants - your people are finally safe.*#WHITE#]], [[#LIGHT_GREEN#*Les géants vaporeux sont une menace trop grande pour qu'on les laisse s'échapper — il est hors de question qu'ils reviennent un jour achever ce qu'ils ont entrepris et anéantir votre Fierté. Vous appuyez sur le bouton #{italic}#"CIBLE PRÉCÉDENTE"#{normal}# et faites feu sur le dirigeable. Un rugissement formidable retentit dans un éclair de flammes ; par le hublot, vous voyez le missile s'éloigner de vous, tandis que sur le panneau de divination vous le voyez foncer vers votre point de vue — et vers les passagers terrifiés.
+A nagging thought in the back of your head insists that you now know how the Sun Paladins felt, how King Toknor felt, how the halflings felt, how everyone that has always committed such atrocities against the Orcs felt.  It can keep whining all it wants - your people are finally safe.*#WHITE#]], [[#LIGHT_GREEN#*Les géants vaporeux sont une menace trop grande pour qu'on les laisse s'échapper — il est hors de question qu'ils reviennent un jour achever ce qu'ils ont entrepris et anéantir votre Fierté. Vous appuyez sur le bouton #{italic}#"CIBLE PRÉCÉDENTE"#{normal}# et faites feu sur le dirigeable. Un rugissement formidable retentit dans un éclair de flammes ; par le hublot, vous voyez le missile s'éloigner de vous, tandis que sur le panneau de divination vous le voyez foncer vers votre point de vue — et vers les passagers terrifiés.
 
 Il atteint sa cible, et le panneau s'éteint alors qu'une formidable déflagration multicolore emplit votre champ de vision à travers le hublot.
  
 Les géants vaporeux ne sont plus.
  
-Les charges secondaires de l'ogive détonent, des débris enflammés tombent dans la mer, et le spectacle qui se prolonge sert de signal à tous les orcs de Var'Eyal, et à quiconque d'autre regarderait : tel est le sort de tous ceux qui tenteraient d'éradiquer les orcs. Les millénaires passés d'oppression, de génocide et de brimades sont terminés : plus jamais votre peuple ne se laissera malmener ainsi.
+Les charges secondaires de l'ogive détonent, des débris enflammés tombent dans la mer, et le spectacle qui se prolonge sert de signal à tous les orcs de Var'Eyal, et à quiconque d'autre regarderait : tel est le sort de tous ceux qui tenteraient d'éradiquer les orcs. Les millénaires passés d'oppression, de génocide et de brimades sont terminés : plus jamais votre peuple ne se laissera malmener ainsi.
  
-Une pensée lancinante, au fond de votre crâne, insiste : vous savez désormais ce qu'ont ressenti les Paladins Solaire, ce qu'a ressenti le Roi Toknor, ce qu'ont ressenti les halfelins, ce qu'ont ressenti tous ceux qui ont jadis commis de telles atrocités contre les orcs. Il peut continuer ses lamentations autant qu'il veut - les tiens sont enfin en sécurité.*#WHITE#]], "_t")
+Une pensée lancinante, au fond de votre crâne, insiste : vous savez désormais ce qu'ont ressenti les Paladins Solaires, ce qu'a ressenti le Roi Toknor, ce qu'ont ressenti les halfelins, ce qu'ont ressenti tous ceux qui ont jadis commis de telles atrocités contre les orcs. Il peut continuer ses lamentations autant qu'il veut - les vôtres sont enfin en sécurité.*#WHITE#]], "_t")
 t("[leave]", "[partir]", "_t")
 t([[#LIGHT_GREEN#*No...  you will not sink to the depths that King Toknor did, that the Sun Paladins did, that so many others have sunk to.  These refugees are not a threat, and could not possibly become one for quite some time...  but it might be for the best that they're made fully aware of what you're capable of, the fate you could've given them through so little effort, and given a display that'll make sure they remember that they owe their lives to your mercy.
  
@@ -390,35 +390,35 @@ It impacts, and your vision is filled with an enormous, multicolored explosion. 
  
 Taking a swig from a freshly-dispensed mug of ale, you switch the now-empty #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}#'s targeting controls over to the airship, and you see the giants cheering and hugging, crying in joy and relief.  A few wonder aloud if you meant to do that, but most recognize it as the display of mercy that it is.
  
-As the secondary charges go off, the ongoing pyrotechnic display acts as a celebratory signal to the Steam Giants, the Orcs, and anyone else who may be watching: The war is over.  Var'Eyal, and the Orcs who now own it, will know peace for the first time in millennia.*#WHITE#]], [[#LIGHT_GREEN#*Non...  vous ne sombrerez pas dans les abîmes où ont sombré le Roi Toknor, les Paladins Solaire et tant d'autres. Ces réfugiés ne sont pas une menace, et ne pourraient pas en devenir une avant bien longtemps... mais il vaut sans doute mieux qu'ils prennent pleinement conscience de ce dont vous êtes capable, du sort que vous auriez pu leur réserver au prix d'un effort dérisoire — et qu'ils aient droit à une démonstration qui leur rappellera qu'ils doivent la vie à votre clémence.
+As the secondary charges go off, the ongoing pyrotechnic display acts as a celebratory signal to the Steam Giants, the Orcs, and anyone else who may be watching: The war is over.  Var'Eyal, and the Orcs who now own it, will know peace for the first time in millennia.*#WHITE#]], [[#LIGHT_GREEN#*Non...  vous ne sombrerez pas dans les abîmes où ont sombré le Roi Toknor, les Paladins Solaires et tant d'autres. Ces réfugiés ne sont pas une menace, et ne pourraient pas en devenir une avant bien longtemps... mais il vaut sans doute mieux qu'ils prennent pleinement conscience de ce dont vous êtes capable, du sort que vous auriez pu leur réserver au prix d'un effort dérisoire — et qu'ils aient droit à une démonstration qui leur rappellera qu'ils doivent la vie à votre clémence.
  
-Vous ciblez le Diablotin de Feu et faites feu. Dans un grand rugissement et un éclair de flammes, #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# fonce vers le diablotin de plus en plus paniqué. Affolé, il virevolte de côté pour esquiver tandis que #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# corrige sa trajectoire pour compenser, jusqu'à ce qu'il abandonne et hausse les épaules d'un air dépité ; vous ne pouvez pas entendre le panneau de divination par-dessus le rugissement du missile, mais vous êtes à peu près certain de voir le diablotin articuler "par les flammes, c'est complètement ridicule".
+Vous ciblez le Diablotin de Feu et faites feu. Dans un grand rugissement et un éclair de flammes, #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# fonce vers le diablotin de plus en plus paniqué. Affolé, il virevolte de côté pour esquiver tandis que #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# corrige sa trajectoire pour compenser, jusqu'à ce qu'il abandonne et hausse les épaules d'un air dépité ; vous ne pouvez pas entendre le panneau de divination par-dessus le rugissement du missile, mais vous êtes à peu près certain de voir le diablotin articuler "par les flammes, c'est complètement ridicule".
  
 L'impact survient, et votre vision s'emplit d'une énorme explosion multicolore. Éclats et débris retombent sans faire de mal sur un sommet désolé, et une formidable détonation s'entend à travers tout le continent.  
  
 Avalant une gorgée d'une chope de bière fraîchement servie, vous basculez les commandes de visée du désormais vide #{bold}#DESTRUCTICUS, PERFORATEUR IMPOLI DU CIEL#{normal}# vers le dirigeable, et vous voyez les géants exulter et s'étreindre, pleurant de joie et de soulagement. Quelques-uns se demandent à voix haute si vous l'avez fait exprès, mais la plupart y reconnaissent la démonstration de clémence que c'est.
  
-Tandis que les charges secondaires explosent, le spectacle pyrotechnique qui se poursuit fait office de signal de célébration pour les géants vaporeux, les orcs et quiconque d'autre regarderait : la guerre est finie. Var'Eyal, et les orcs qui en sont désormais les maîtres, connaîtront la paix pour la première fois depuis des millénaires.*#WHITE#]], "_t")
+Tandis que les charges secondaires explosent, le spectacle pyrotechnique qui se poursuit fait office de signal de célébration pour les géants vaporeux, les orcs et quiconque d'autre regarderait : la guerre est finie. Var'Eyal, et les orcs qui en sont désormais les maîtres, connaîtront la paix pour la première fois depuis des millénaires.*#WHITE#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/john-surrender.lua"
 
-t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
-t("HATE!", "HAINE !", "_t")
-t("PAIN!", "DOULEUR !", "_t")
-t("REGRET!", "REGRET !", "_t")
+t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
+t("HATE!", "HAINE !", "_t")
+t("PAIN!", "DOULEUR !", "_t")
+t("REGRET!", "REGRET !", "_t")
 t("My love...", "Mon amour...", "_t")
 t("I feel so lost.", "Je me sens si perdu.", "_t")
-t("Please let me die!", "Par pitié, laissez-moi mourir !", "_t")
-t("RAAAAARGGGG!", "RAAAAARGGGG !", "_t")
-t("Someday you will pay!", "Un jour, vous paierez !", "_t")
-t("DEATH!", "MORT !", "_t")
+t("Please let me die!", "Par pitié, laissez-moi mourir !", "_t")
+t("RAAAAARGGGG!", "RAAAAARGGGG !", "_t")
+t("Someday you will pay!", "Un jour, vous paierez !", "_t")
+t("DEATH!", "MORT !", "_t")
 t("*Sobs*", "*Sanglots*", "_t")
 t([[#LIGHT_GREEN#*The Crimson Templar looks exhausted, nearly dead. You feel the ring attuning to him and suddenly you understand you could absorb his essence to power the ring.*#WHITE#
 Go on kill me @playername@! My life is destroyed, my friends are dead, my dear Aeryn is dead. All dead by your murderous hands! Finish me, let me have some #{italic}#rest#{normal}#.]], [[#LIGHT_GREEN#*Le Templier Souillé semble épuisé, presque mort. Vous sentez l'anneau s'accorder à lui et comprenez soudain que vous pourriez absorber son essence pour alimenter l'anneau.*#WHITE#
-Allez-y, tuez-moi @playername@ ! Ma vie est détruite, mes amis sont morts, ma chère Aeryn est morte. Tous morts de vos mains assassines ! Achevez-moi, laissez-moi enfin trouver le #{italic}#repos#{normal}#.]], "_t")
-t("#LIGHT_GREEN#[destroy him to power the ring]#WHITE# So be it!", "#LIGHT_GREEN#[Le détruire pour alimenter l'anneau]#WHITE# Qu'il en soit ainsi !", "_t")
-t("#LIGHT_GREEN#[bind him to the ring]#WHITE# No, you are more useful alive and broken to me!", "#LIGHT_GREEN#[Le lier à l'anneau]#WHITE# Non, tu m'es plus utile vivant et brisé !", "_t")
+Allez-y, tuez-moi @playername@ ! Ma vie est détruite, mes amis sont morts, ma chère Aeryn est morte. Tous morts de vos mains assassines ! Achevez-moi, laissez-moi enfin trouver le #{italic}#repos#{normal}#.]], "_t")
+t("#LIGHT_GREEN#[destroy him to power the ring]#WHITE# So be it!", "#LIGHT_GREEN#[Le détruire pour alimenter l'anneau]#WHITE# Qu'il en soit ainsi !", "_t")
+t("#LIGHT_GREEN#[bind him to the ring]#WHITE# No, you are more useful alive and broken to me!", "#LIGHT_GREEN#[Le lier à l'anneau]#WHITE# Non, tu m'es plus utile vivant et brisé !", "_t")
 t([[#LIGHT_GREEN#*The malevolent energies around you condensate into the ring, absorbing the last remains of John.
 The ring is now much more powerful.*#WHITE#
 Aeryn... my love...]], [[#LIGHT_GREEN#*Les énergies malveillantes qui vous entourent se condensent dans l'anneau, absorbant les derniers vestiges de John.
@@ -429,63 +429,63 @@ t([[#LIGHT_GREEN#*The malevolent energies around you condense into the ring, bin
 The ring is now able to summon him for a few turns at will.*#WHITE#
 #{bold}#I HATE YOU!#{normal}#]], [[#LIGHT_GREEN#*Les énergies malveillantes qui vous entourent se condensent dans l'anneau, y liant John pour toujours.
 L'anneau est désormais capable de l'invoquer à volonté pendant quelques tours.*#WHITE#
-#{bold}#JE VOUS HAIS !#{normal}#]], "_t")
+#{bold}#JE VOUS HAIS !#{normal}#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/john-worldmap.lua"
 
 t([[#LIGHT_GREEN#*As you approach you recognize Outpost Leader John. But there is a kind of terrible darkness, you can feel his hatred crystallize the air.*#WHITE#
 @playername@. You malevolent creature! #{bold}#YOU KILLED HER! YOU MURDEROUS DOG!#{normal}#
-You #{italic}#dare#{normal}# carry her ring around like a trophy! I can feel it on you. Give it back! DIE!]], [[#LIGHT_GREEN#*En approchant, vous reconnaissez John, le Chef de l'Avant-poste. Mais une terrible obscurité l'enveloppe ; vous sentez sa haine cristalliser l'air.*#WHITE#
-@playername@. Créature malfaisante ! #{bold}#VOUS L'AVEZ TUÉE ! CHIEN D'ASSASSIN !#{normal}#
-Vous #{italic}#osez#{normal}# porter son anneau comme un trophée ! Je le sens sur vous. Rendez-le ! MOURREZ !]], "_t")
-t("Oh you liked that paladin lady? I loved killing her!", "Oh, vous l'aimiez bien, cette dame paladine ? Moi, j'ai adoré la tuer !", "_t")
-t("She left me no choice; I had to protect #{bold}#my#{normal}# people.", "Elle ne m'a pas laissé le choix ; je devais protéger #{bold}#mon#{normal}# peuple.", "_t")
+You #{italic}#dare#{normal}# carry her ring around like a trophy! I can feel it on you. Give it back! DIE!]], [[#LIGHT_GREEN#*En approchant, vous reconnaissez John, le Chef de l'Avant-poste. Mais une terrible obscurité l'enveloppe ; vous sentez sa haine cristalliser l'air.*#WHITE#
+@playername@. Créature malfaisante ! #{bold}#VOUS L'AVEZ TUÉE ! CHIEN D'ASSASSIN !#{normal}#
+Vous #{italic}#osez#{normal}# porter son anneau comme un trophée ! Je le sens sur vous. Rendez-le ! MOURREZ !]], "_t")
+t("Oh you liked that paladin lady? I loved killing her!", "Oh, vous l'aimiez bien, cette dame paladine ? Moi, j'ai adoré la tuer !", "_t")
+t("She left me no choice; I had to protect #{bold}#my#{normal}# people.", "Elle ne m'a pas laissé le choix ; je devais protéger #{bold}#mon#{normal}# peuple.", "_t")
 t("Whatever.", "Peu importe.", "chat_john-worldmap")
-t("What?", "Quoi ?", "_t")
+t("What?", "Quoi ?", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/kaltor-entry.lua"
 
 t([[#LIGHT_GREEN#*As you open the door to the shop, you are greeted by a pair of Steam Giant guards, staring at you and holding their steamguns tightly, at the ready but not aimed at you.*#WHITE#
 No sudden moves, @playername@. Kaltor's orders are to consider you a customer for now. Try anything foolish, and you'll be a live demonstration for his newest guns instead.  Understand?]], [[#LIGHT_GREEN#*Alors que vous ouvrez la porte de la boutique, vous êtes accueilli par deux gardes géants vaporeux qui vous fixent, leurs pistolets à vapeur fermement en main, parés mais sans vous viser.*#WHITE#
-Pas de geste brusque, @playername@. Les ordres de Kaltor sont de vous considérer comme un client, pour l'instant. Tentez la moindre bêtise, et vous servirez plutôt de démonstration grandeur nature pour ses tout derniers pistolets. Compris ?]], "_t")
+Pas de geste brusque, @playername@. Les ordres de Kaltor sont de vous considérer comme un client, pour l'instant. Tentez la moindre bêtise, et vous servirez plutôt de démonstration grandeur nature pour ses tout derniers pistolets. Compris ?]], "_t")
 t("I have gold, you have equipment. This doesn't need to be any more complicated than that.", "J'ai de l'or, vous avez de l'équipement. Inutile de compliquer les choses davantage.", "_t")
-t("Those are some pretty fancy guns. Think it'll be hard to get your blood out of the gears?", "Voilà de bien jolis pistolets. Vous croyez que ce sera difficile de nettoyer votre sang des engrenages ?", "_t")
+t("Those are some pretty fancy guns. Think it'll be hard to get your blood out of the gears?", "Voilà de bien jolis pistolets. Vous croyez que ce sera difficile de nettoyer votre sang des engrenages ?", "_t")
 t([[#LIGHT_GREEN#*She smiles, relieved but also slightly disappointed.*#WHITE#
 Couldn't have said it better myself. Come on in - and try not to scare the other patrons.]], [[#LIGHT_GREEN#*Elle sourit, soulagée mais aussi légèrement déçue.*#WHITE#
 Je n'aurais pas dit mieux. Entrez donc — et tâchez de ne pas effrayer les autres clients.]], "_t")
 t("[enter]", "[entrer]", "_t")
 t([[Good luck with that, savage.
 #LIGHT_GREEN#*She smirks, and pulls a cord on the wall beside her as her and her partner duck behind cover; a loud bell rings, and you hear a commotion from further inside the shop.*#WHITE#]], [[Bonne chance pour ça, sauvage.
-#LIGHT_GREEN#*Elle a un sourire narquois et tire sur une corde fixée au mur à côté d'elle tandis qu'elle et son partenaire plongent à couvert ; une cloche retentit bruyamment, et vous entendez un remue-ménage venant du fond de la boutique.*#WHITE#]], "_t")
+#LIGHT_GREEN#*Elle a un sourire narquois et tire sur une corde fixée au mur à côté d'elle tandis qu'elle et son partenaire plongent à couvert ; une cloche retentit bruyamment, et vous entendez un remue-ménage venant du fond de la boutique.*#WHITE#]], "_t")
 t("[fight]", "[combattre]", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/kaltor-shop.lua"
 
-t("Finally a practical giant! Show me your wares.", "Enfin un géant pragmatique ! Montrez-moi vos marchandises.", "_t")
-t("Die giant scum! For Kruk! For Garkul! For the Pride!", "Meurs, vermine de géant ! Pour Kruk ! Pour Garkul ! Pour la Fierté !", "_t")
+t("Finally a practical giant! Show me your wares.", "Enfin un géant pragmatique ! Montrez-moi vos marchandises.", "_t")
+t("Die giant scum! For Kruk! For Garkul! For the Pride!", "Meurs, vermine de géant ! Pour Kruk ! Pour Garkul ! Pour la Fierté !", "_t")
 t("No need for shopping now.", "Pas besoin de faire des achats pour le moment.", "_t")
 t([[#LIGHT_GREEN#*A well-dressed giant stands in front of you, covered in expensive jewelry; judging from the poorly-fastened clasp on his necklace, you can assume he acquired it all fairly recently.  He grins as he leans down over the counter to get a good view of you.*#WHITE#
 Ah, welcome, @playername@! #LIGHT_GREEN#*he yells in a voice loud enough to catch the attention of all in the shop, as he lifts his head to look around.*#WHITE# Yes, you heard me right, @playername@! The very same one who's been running rampant through the Vaporous Emporium is coming to ME for armaments! I don't think I could've asked for a stronger endorsement! #LIGHT_GREEN#*He looks back down to you, leaning over the counter to point out a glass display case loaded with exotic weaponry and armor.*#WHITE#
-Well, I'm not one to turn down anyone with gold, and seeing as you've already made me rich, I'll even give you a discount, down to my pre-attack prices. #LIGHT_GREEN#*He leans in uncomfortably close, staring you in the eyes.* #WHITE#Or, if you came to do here what you did in the Emporium... #LIGHT_GREEN#*He directs his glare toward the multiple well-armed guards staring at you and standing still on the sides of the room.*#WHITE# I'm sure my #{italic}#emergency safety measures#{normal}# would just #{italic}#love#{normal}# an opportunity to try out their shiny new toys.]], [[#LIGHT_GREEN#*Un géant bien mis se tient devant vous, couvert de bijoux coûteux ; à en juger par le fermoir mal attaché de son collier, on peut supposer qu'il a acquis tout cela assez récemment. Il sourit largement en se penchant par-dessus le comptoir pour bien vous regarder.*#WHITE#
-Ah, bienvenue, @playername@ ! #LIGHT_GREEN#*il crie d'une voix assez forte pour attirer l'attention de toute la boutique, en relevant la tête pour regarder autour de lui.*#WHITE# Oui, vous avez bien entendu, @playername@ ! Celui-là même qui a semé le chaos dans l'Emporium Vaporeux vient se fournir en armes chez MOI ! Je ne pouvais pas rêver meilleure publicité ! #LIGHT_GREEN#*Il baisse à nouveau les yeux vers vous et se penche par-dessus le comptoir pour désigner une vitrine remplie d'armes et d'armures exotiques.*#WHITE#
-Bon, je ne suis pas du genre à refuser quiconque a de l'or, et vu que vous m'avez déjà enrichi, je vous accorde même une remise : retour à mes prix d'avant l'attaque. #LIGHT_GREEN#*Il se penche si près que c'en est gênant, et vous fixe droit dans les yeux.* #WHITE#Ou alors, si vous êtes venu faire ici ce que vous avez fait à l'Emporium... #LIGHT_GREEN#*Il tourne son regard noir vers les nombreux gardes lourdement armés qui vous fixent, immobiles, sur les côtés de la salle.*#WHITE# Je suis certain que mes #{italic}#mesures de sécurité d'urgence#{normal}# #{italic}#adoreraient#{normal}# l'occasion d'essayer leurs beaux jouets tout neufs.]], "_t")
+Well, I'm not one to turn down anyone with gold, and seeing as you've already made me rich, I'll even give you a discount, down to my pre-attack prices. #LIGHT_GREEN#*He leans in uncomfortably close, staring you in the eyes.* #WHITE#Or, if you came to do here what you did in the Emporium... #LIGHT_GREEN#*He directs his glare toward the multiple well-armed guards staring at you and standing still on the sides of the room.*#WHITE# I'm sure my #{italic}#emergency safety measures#{normal}# would just #{italic}#love#{normal}# an opportunity to try out their shiny new toys.]], [[#LIGHT_GREEN#*Un géant bien mis se tient devant vous, couvert de bijoux coûteux ; à en juger par le fermoir mal attaché de son collier, on peut supposer qu'il a acquis tout cela assez récemment. Il sourit largement en se penchant par-dessus le comptoir pour bien vous regarder.*#WHITE#
+Ah, bienvenue, @playername@ ! #LIGHT_GREEN#*il crie d'une voix assez forte pour attirer l'attention de toute la boutique, en relevant la tête pour regarder autour de lui.*#WHITE# Oui, vous avez bien entendu, @playername@ ! Celui-là même qui a semé le chaos dans l'Emporium Vaporeux vient se fournir en armes chez MOI ! Je ne pouvais pas rêver meilleure publicité ! #LIGHT_GREEN#*Il baisse à nouveau les yeux vers vous et se penche par-dessus le comptoir pour désigner une vitrine remplie d'armes et d'armures exotiques.*#WHITE#
+Bon, je ne suis pas du genre à refuser quiconque a de l'or, et vu que vous m'avez déjà enrichi, je vous accorde même une remise : retour à mes prix d'avant l'attaque. #LIGHT_GREEN#*Il se penche si près que c'en est gênant, et vous fixe droit dans les yeux.* #WHITE#Ou alors, si vous êtes venu faire ici ce que vous avez fait à l'Emporium... #LIGHT_GREEN#*Il tourne son regard noir vers les nombreux gardes lourdement armés qui vous fixent, immobiles, sur les côtés de la salle.*#WHITE# Je suis certain que mes #{italic}#mesures de sécurité d'urgence#{normal}# #{italic}#adoreraient#{normal}# l'occasion d'essayer leurs beaux jouets tout neufs.]], "_t")
 t([[Welcome back, @playername@!  You see this, customers?  This fearsome, savage master of battle was so impressed by my products that he came back for more!
 #LIGHT_GREEN#*He points to a new poster on the wall next to him, showing your face and the caption #{bold}#"KALTOR: THE CHOICE OF DESTROYERS!"#{normal}#*#WHITE#
 
-So, what'll it be?]], [[Content de vous revoir, @playername@ ! Vous voyez ça, chers clients ? Ce redoutable et sauvage maître du combat a été si impressionné par mes produits qu'il en redemande !
-#LIGHT_GREEN#*Il désigne une nouvelle affiche au mur à côté de lui, montrant votre visage et la légende #{bold}#"KALTOR : LE CHOIX DES DESTRUCTEURS !"#{normal}#*#WHITE#
+So, what'll it be?]], [[Content de vous revoir, @playername@ ! Vous voyez ça, chers clients ? Ce redoutable et sauvage maître du combat a été si impressionné par mes produits qu'il en redemande !
+#LIGHT_GREEN#*Il désigne une nouvelle affiche au mur à côté de lui, montrant votre visage et la légende #{bold}#"KALTOR : LE CHOIX DES DESTRUCTEURS !"#{normal}#*#WHITE#
 
-Alors, qu'est-ce que ce sera ?]], "_t")
+Alors, qu'est-ce que ce sera ?]], "_t")
 t([[#LIGHT_GREEN#*Kaltor is busy packing some of his goods away in crates; he hands one to a worker, carrying it out the back door, before turning to you.*#WHITE#
-	Make it quick, @playername@. Not to be rude, but there's a private airship out there with my name on it, and I'd rather have a bird's-eye view of what you're about to do than a front-row seat.]], [[#LIGHT_GREEN#*Kaltor s'affaire à emballer une partie de ses marchandises dans des caisses ; il en tend une à un employé, qui l'emporte par la porte de derrière, avant de se tourner vers vous.*#WHITE#
+	Make it quick, @playername@. Not to be rude, but there's a private airship out there with my name on it, and I'd rather have a bird's-eye view of what you're about to do than a front-row seat.]], [[#LIGHT_GREEN#*Kaltor s'affaire à emballer une partie de ses marchandises dans des caisses ; il en tend une à un employé, qui l'emporte par la porte de derrière, avant de se tourner vers vous.*#WHITE#
 	Faites vite, @playername@. Sans vouloir être grossier, il y a dehors un dirigeable privé à mon nom, et je préfère avoir une vue d'ensemble de ce que vous vous apprêtez à faire plutôt qu'une place au premier rang.]], "_t")
 t([[#LIGHT_GREEN#*He frowns in mock disappointment, as he presses a button on his stylish coat; it hisses, and you hear motors whirring*#WHITE#
-Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*Il fronce les sourcils dans une moue de déception feinte, tout en pressant un bouton sur son élégant manteau ; celui-ci émet un sifflement, et vous entendez des moteurs vrombir*#WHITE#
-Oh, quel dommage. Gardes ? Dix mille pièces d'or à qui portera le coup fatal. En avoir à la boutique, bien entendu.]], "_t")
-t("DEATH!", "MORT !", "_t")
+Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*Il fronce les sourcils dans une moue de déception feinte, tout en pressant un bouton sur son élégant manteau ; celui-ci émet un sifflement, et vous entendez des moteurs vrombir*#WHITE#
+Oh, quel dommage. Gardes ? Dix mille pièces d'or à qui portera le coup fatal. En avoir à la boutique, bien entendu.]], "_t")
+t("DEATH!", "MORT !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/kruk-tinker-shop.lua"
@@ -493,7 +493,7 @@ section "tome-orcs/data/chats/kruk-tinker-shop.lua"
 t("Welcome @playername@ to my shop.", "Bienvenue dans mon magasin, @playername@.", "_t")
 t("Let me see your wares.", "Laissez-moi voir vos marchandises.", "_t")
 t("I am looking for special training.", "Je cherche un entraînement spécial.", "_t")
-t("Sorry, I have to go!", "Désolé, je dois y aller !", "chat_kruk-tinker-shop")
+t("Sorry, I have to go!", "Désolé, je dois y aller !", "chat_kruk-tinker-shop")
 t("I can indeed offer some training (talent category Steamtech/Physics and Steamtech/Chemistry) for a fee of 100 gold pieces each.", "Je peux en effet vous proposer un entraînement (catégories de talent Vapotech/Physique et Vapotech/Chimie) pour la somme de 100 pièces d'or chacune.", "_t")
 t("Please train me in physics.", "Entraînez-moi en physique, je vous prie.", "_t")
 t("The tinker spends some time with you, teaching you the basics of smithing.", "Le bricoleur passe un moment avec vous, à vous enseigner les bases de la forge.", "logPlayer")
@@ -507,29 +507,29 @@ section "tome-orcs/data/chats/metash.lua"
 t([[#LIGHT_GREEN#*Before you stands an impressive undead minotaur.*#WHITE#
 I would like to talk to you.]], [[#LIGHT_GREEN#*Devant vous se tient un imposant minotaure mort-vivant.*#WHITE#
 J'aimerais vous parler.]], "_t")
-t("Yes?", "Oui ?", "_t")
-t("Your clan is free Metash, the tyrant is no more.", "Votre clan est libre, Metash : le tyran n'est plus.", "_t")
+t("Yes?", "Oui ?", "_t")
+t("Your clan is free Metash, the tyrant is no more.", "Votre clan est libre, Metash : le tyran n'est plus.", "_t")
 t("Not now.", "Pas maintenant.", "_t")
-t("Soft-foot of the Kruk, I come to give you a warning, an apology, and a plea for help.  An incredible magical force has awakened within one of our elders, Nektosh the One-Horned, and he has gone mad with its power.  Those who stood up against him were reduced to less than ashes by a beam from his horn, a beam that tunneled far up through the rock above him until we could see the sky.  He has convinced some of us that he can use this terrible force to conquer Eyal and terrified others into going along with him; he has announced that his first step will be to lead his followers in an attack on Kruk Pride.", "Pied-tendre des Kruk, je viens vous apporter un avertissement, des excuses et un appel à l'aide. Une force magique prodigieuse s'est éveillée chez l'un de nos anciens, Nektosh Une-Corne, et son pouvoir l'a rendu fou. Ceux qui se sont dressés contre lui ont été réduits à moins que des cendres par un rayon jailli de sa corne, un rayon qui a percé la roche au-dessus de lui jusqu'à ce qu'on puisse voir le ciel. Il a convaincu certains des nôtres qu'il peut user de cette force terrible pour conquérir Eyal, et terrorisé les autres pour qu'ils le suivent ; il a annoncé que sa première étape serait de mener ses partisans à l'assaut de la Fierté Kruk.", "_t")
+t("Soft-foot of the Kruk, I come to give you a warning, an apology, and a plea for help.  An incredible magical force has awakened within one of our elders, Nektosh the One-Horned, and he has gone mad with its power.  Those who stood up against him were reduced to less than ashes by a beam from his horn, a beam that tunneled far up through the rock above him until we could see the sky.  He has convinced some of us that he can use this terrible force to conquer Eyal and terrified others into going along with him; he has announced that his first step will be to lead his followers in an attack on Kruk Pride.", "Pied-tendre des Kruk, je viens vous apporter un avertissement, des excuses et un appel à l'aide. Une force magique prodigieuse s'est éveillée chez l'un de nos anciens, Nektosh Monocorne, et son pouvoir l'a rendu fou. Ceux qui se sont dressés contre lui ont été réduits à moins que des cendres par un rayon jailli de sa corne, un rayon qui a percé la roche au-dessus de lui jusqu'à ce qu'on puisse voir le ciel. Il a convaincu certains des nôtres qu'il peut user de cette force terrible pour conquérir Eyal, et terrorisé les autres pour qu'ils le suivent ; il a annoncé que sa première étape serait de mener ses partisans à l'assaut de la Fierté Kruk.", "_t")
 t("[listen]", "[écouter]", "_t")
 t("The rest of us have fled, hiding in caverns across the peninsula...  I cannot in good conscience ask you to face certain death before his magic for our sakes, but striking first may be the only way to save your people.  He appears to be stalling the invasion, buying you some time, but if you cannot catch him off-guard before he finally commits to it...  I've seen his power cut through a mountain like it was a leaf, soft-foot.  There can be no victory against that kind of magic.  Run, hide, and hope he falls victim to an accident or loses the remaining fragments of his sanity that keep him capable of casting spells.", "Le reste d'entre nous a fui et se cache dans des cavernes à travers la péninsule... Je ne peux pas, en toute conscience, vous demander d'affronter une mort certaine face à sa magie pour notre salut, mais frapper en premier est peut-être le seul moyen de sauver votre peuple. Il semble retarder l'invasion, ce qui vous fait gagner du temps, mais si vous ne parvenez pas à le prendre au dépourvu avant qu'il ne s'y résolve enfin... J'ai vu son pouvoir trancher une montagne comme une feuille, pied-tendre. Aucune victoire n'est possible contre une telle magie. Fuyez, cachez-vous, et espérez qu'il soit victime d'un accident ou qu'il perde les derniers fragments de raison qui lui permettent encore de lancer des sorts.", "_t")
 t("I will check it out", "Je vais aller voir ça.", "_t")
-t("We of the Krimbul Clan have faced our near-certain deaths all too many times, even after our hearts stopped beating; this is the first time we have been shown the kindness of utter salvation by an outsider.  Those who were not enthralled by Nektosh and are not delusionally faithful to his \"cause\" will reclaim the Mana Caves in time; until then, we will join your Pride in your revolution.  You have liberated us, and we will not rest until you are freed of your oppressors as well.", "Nous autres du Clan Krimbul avons affronté une mort quasi certaine bien trop souvent, même après que nos coeurs ont cessé de battre ; c'est la première fois qu'un étranger nous fait la grâce d'un salut total. Ceux qui n'ont pas été asservis par Nektosh et ne vouent pas une foi aveugle à sa \"cause\" reprendront les Grottes de Mana le moment venu ; d'ici là, nous nous joindrons à votre Orgueil dans votre révolution. Vous nous avez libérés, et nous n'aurons de repos que lorsque vous serez à votre tour délivrés de vos oppresseurs.", "_t")
+t("We of the Krimbul Clan have faced our near-certain deaths all too many times, even after our hearts stopped beating; this is the first time we have been shown the kindness of utter salvation by an outsider.  Those who were not enthralled by Nektosh and are not delusionally faithful to his \"cause\" will reclaim the Mana Caves in time; until then, we will join your Pride in your revolution.  You have liberated us, and we will not rest until you are freed of your oppressors as well.", "Nous autres du Clan Krimbul avons affronté une mort quasi certaine bien trop souvent, même après que nos coeurs ont cessé de battre ; c'est la première fois qu'un étranger nous fait la grâce d'un salut total. Ceux qui n'ont pas été asservis par Nektosh et ne vouent pas une foi aveugle à sa \"cause\" reprendront les Grottes de Mana le moment venu ; d'ici là, nous nous joindrons à votre Fierté dans votre révolution. Vous nous avez libérés, et nous n'aurons de repos que lorsque vous serez à votre tour délivrés de vos oppresseurs.", "_t")
 t("Thanks.", "Merci.", "chat_metash")
-t("Hail, @playername@!", "Salutations, @playername@ !", "_t")
-t("Our is free Metash, the tyrant is no more.", "Notre clan est libre, Metash : le tyran n'est plus.", "_t")
+t("Hail, @playername@!", "Salutations, @playername@ !", "_t")
+t("Our is free Metash, the tyrant is no more.", "Notre clan est libre, Metash : le tyran n'est plus.", "_t")
 t([[I came here to warn the Kruk Pride of the threat Nektosh poses and ask for their help, but they have some more immediate threats to deal with...  We should help them repel these Steam Giants.  They are the only people who have ever treated us with respect and dignity; if they are crushed by the Atmos Tribe or the Allied Kingdoms, we will surely be next.  Their success is our survival.
 
-Unfortunately, they cannot afford to spare the warriors to retake the Mana Caves from that tyrant, and I need to stay here to help them defend their land.  The task of freeing our clan is in your hands, when you feel ready for it.]], [[Je suis venu ici avertir la Fierté Kruk de la menace que représente Nektosh et leur demander de l'aide, mais ils ont des dangers plus immédiats à affronter... Nous devrions les aider à repousser ces Géants Vaporeux. Ils sont le seul peuple à nous avoir jamais traités avec respect et dignité ; s'ils sont écrasés par la Tribu Atmos ou les Royaumes Alliés, nous serons assurément les prochains. Leur succès est notre survie.
+Unfortunately, they cannot afford to spare the warriors to retake the Mana Caves from that tyrant, and I need to stay here to help them defend their land.  The task of freeing our clan is in your hands, when you feel ready for it.]], [[Je suis venu ici avertir la Fierté Kruk de la menace que représente Nektosh et leur demander de l'aide, mais ils ont des dangers plus immédiats à affronter... Nous devrions les aider à repousser ces Géants Vaporeux. Ils sont le seul peuple à nous avoir jamais traités avec respect et dignité ; s'ils sont écrasés par la Tribu Atmos ou les Royaumes Alliés, nous serons assurément les prochains. Leur succès est notre survie.
 
 Hélas, ils ne peuvent pas se permettre de détacher des guerriers pour reprendre les Grottes de Mana à ce tyran, et je dois rester ici pour les aider à défendre leurs terres. La tâche de libérer notre clan repose entre vos mains, quand vous vous en sentirez prêt.]], "_t")
-t("Nektosh claims he is the invincible, omnipotent descendant of a unicorn, but I don't believe that bull for a second.  While the great magical power that suddenly awakened within him is as fearsome as it is insanity-inducing,  he has yet to use it to make a shield or teleport himself, and even with his all-powerful beam, his aim isn't always perfect...  I think he has a weakness he's trying to hide.  Fight with courage, fellow Whitehoof, and the Krimbul Clan may be free once more!", "Nektosh prétend être le descendant invincible et omnipotent d'une licorne, mais je ne crois pas une seconde à ces vacheries. Si le grand pouvoir magique qui s'est soudain éveillé en lui est aussi effrayant qu'il rend fou, il ne s'en est encore jamais servi pour créer un bouclier ou se téléporter, et même avec son rayon tout-puissant, sa visée n'est pas toujours parfaite... Je pense qu'il a une faiblesse qu'il s'efforce de cacher. Combattez avec courage, camarade Sabot-Blanc, et le Clan Krimbul sera peut-être libre à nouveau !", "_t")
-t("I will!", "Je le ferai !", "chat_metash")
+t("Nektosh claims he is the invincible, omnipotent descendant of a unicorn, but I don't believe that bull for a second.  While the great magical power that suddenly awakened within him is as fearsome as it is insanity-inducing,  he has yet to use it to make a shield or teleport himself, and even with his all-powerful beam, his aim isn't always perfect...  I think he has a weakness he's trying to hide.  Fight with courage, fellow Whitehoof, and the Krimbul Clan may be free once more!", "Nektosh prétend être le descendant invincible et omnipotent d'une licorne, mais je ne crois pas une seconde à ces vacheries. Si le grand pouvoir magique qui s'est soudain éveillé en lui est aussi effrayant qu'il rend fou, il ne s'en est encore jamais servi pour créer un bouclier ou se téléporter, et même avec son rayon tout-puissant, sa visée n'est pas toujours parfaite... Je pense qu'il a une faiblesse qu'il s'efforce de cacher. Combattez avec courage, camarade Sabot-Blanc, et le Clan Krimbul sera peut-être libre à nouveau !", "_t")
+t("I will!", "Je le ferai !", "chat_metash")
 t([[He...  he found a wand?  And he realized it was running dry, but only after taking over the tribe?  I pity him, but I cannot forgive him for being willing to sacrifice so many Whitehooves and Orcs to escape the consequences of his brief lapse into madness...  still, as a personal request I ask that you not tell others of his last thoughts.  The Nektosh we once knew saved our tribe from the corrupted magic deep under Eyal; he deserves to, at worst, be remembered as one who tragically succumbed to its influence.
 
-Ultimately, though, the choice is yours; it is more important that he is no longer a threat.  There are some who may still cling to the false hope he gave them, but we will retake the Mana Caves from them in time.  We owe you a great debt, and now that we have no more pressing concerns, we can aid Kruk Pride in their rebellion.  Good travels, @playername@.]], [[Il... il a trouvé une baguette ? Et il ne s'est aperçu qu'elle s'épuisait qu'après avoir pris le contrôle de la tribu ? Je le plains, mais je ne peux pas lui pardonner d'avoir été prêt à sacrifier tant de Sabots-Blancs et d'orcs pour échapper aux conséquences de son bref accès de folie... malgré tout, à titre personnel, je vous demande de ne pas révéler aux autres ses dernières pensées. Le Nektosh que nous avons connu jadis a sauvé notre tribu de la magie corrompue des profondeurs d'Eyal ; il mérite, au pire, qu'on se souvienne de lui comme de quelqu'un qui a tragiquement succombé à son influence.
+Ultimately, though, the choice is yours; it is more important that he is no longer a threat.  There are some who may still cling to the false hope he gave them, but we will retake the Mana Caves from them in time.  We owe you a great debt, and now that we have no more pressing concerns, we can aid Kruk Pride in their rebellion.  Good travels, @playername@.]], [[Il... il a trouvé une baguette ? Et il ne s'est aperçu qu'elle s'épuisait qu'après avoir pris le contrôle de la tribu ? Je le plains, mais je ne peux pas lui pardonner d'avoir été prêt à sacrifier tant de Sabots-Blancs et d'orcs pour échapper aux conséquences de son bref accès de folie... malgré tout, à titre personnel, je vous demande de ne pas révéler aux autres ses dernières pensées. Le Nektosh que nous avons connu jadis a sauvé notre tribu de la magie corrompue des profondeurs d'Eyal ; il mérite, au pire, qu'on se souvienne de lui comme de quelqu'un qui a tragiquement succombé à son influence.
 
-Au bout du compte, cependant, le choix vous appartient ; le plus important est qu'il ne soit plus une menace. Certains s'accrochent peut-être encore au faux espoir qu'il leur avait donné, mais nous leur reprendrons les Grottes de Mana le moment venu. Nous avons une grande dette envers vous, et maintenant que nous n'avons plus de souci pressant, nous pouvons aider la Fierté Kruk dans sa rébellion. Bonne route, @playername@.]], "_t")
+Au bout du compte, cependant, le choix vous appartient ; le plus important est qu'il ne soit plus une menace. Certains s'accrochent peut-être encore au faux espoir qu'il leur avait donné, mais nous leur reprendrons les Grottes de Mana le moment venu. Nous avons une grande dette envers vous, et maintenant que nous n'avons plus de souci pressant, nous pouvons aider la Fierté Kruk dans sa rébellion. Bonne route, @playername@.]], "_t")
 t("To you too, Metash.", "À vous aussi, Metash.", "_t")
 
 ------------------------------------------------
@@ -542,12 +542,12 @@ t("#LIGHT_GREEN#*This machine seems to have a slot for some kind of disks.*#WHIT
 section "tome-orcs/data/chats/shertul-priest.lua"
 
 t([[#LIGHT_GREEN#*Before you stands a tentaculous horror which you recognize for what it truly is. A living #{bold}#Sher'Tul#{normal}#!.*#WHITE#
-Who are you, young creature, to stand up to a High Priest of Amakthel? Do you not know that you are before a servant of the Almighty Creator, the Sunfather, the God of Gods, Lord of all Eyal? In the millenia I have lived I have killed whole races like yourself. I have even wrenched the spirits of immortal gods from this world. So who are you, little one, who dare defy me?]], [[#LIGHT_GREEN#*Devant vous se dresse une horreur tentaculaire que vous reconnaissez pour ce qu'elle est vraiment. Un #{bold}#Sher'Tul#{normal}# vivant !*#WHITE#
-Qui es-tu, jeune créature, pour te dresser contre un Grand Prêtre d'Amakthel ? Ne sais-tu pas que tu te trouves devant un serviteur du Créateur Tout-Puissant, le Père-Soleil, le Dieu des Dieux, Seigneur de tout Eyal ? Au cours des millénaires que j'ai vécus, j'ai exterminé des races entières comme la tienne. J'ai même arraché à ce monde les esprits de dieux immortels. Alors qui es-tu, petit être, pour oser me défier ?]], "_t")
-t("I... am %s, of the seed of Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "Je... suis %s, de la semence de Garkul le Dévoreur. Garkul nous a appris à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Ici et maintenant, je te fais face sans peur ni hésitation, car l'esprit de Garkul brûle en moi. Et en son nom, je vais te #{bold}#briser#{normal}# !", "tformat")
-t("I... am %s, though I lack my original body my mind is bound to Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "Je... suis %s ; bien que j'aie perdu mon corps d'origine, mon esprit est lié à Garkul le Dévoreur. Garkul nous a appris à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Ici et maintenant, je te fais face sans peur ni hésitation, car l'esprit de Garkul brûle en moi. Et en son nom, je vais te #{bold}#briser#{normal}# !", "tformat")
-t("I... am %s and I am not mortal! Garkul taught the orcs to fight legends, and to flinch not from even the most desperate deed. We learned that from them! Here and now I face you without fear or hesitation, for cold touch of undeath is within me. And I will #{bold}#break#{normal}# you!", "Je... suis %s, et je ne suis pas mortel ! Garkul a appris aux orcs à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Nous avons appris cela d'eux ! Ici et maintenant, je te fais face sans peur ni hésitation, car le froid de la non-mort m'habite. Et je vais te #{bold}#briser#{normal}# !", "tformat")
-t("I... am %s. Here and now I face you without fear or hesitation, for the utter determination burns within me. And I will #{bold}#break#{normal}# you!", "Je... suis %s. Ici et maintenant, je te fais face sans peur ni hésitation, car une détermination absolue brûle en moi. Et je vais te #{bold}#briser#{normal}# !", "tformat")
+Who are you, young creature, to stand up to a High Priest of Amakthel? Do you not know that you are before a servant of the Almighty Creator, the Sunfather, the God of Gods, Lord of all Eyal? In the millenia I have lived I have killed whole races like yourself. I have even wrenched the spirits of immortal gods from this world. So who are you, little one, who dare defy me?]], [[#LIGHT_GREEN#*Devant vous se dresse une horreur tentaculaire que vous reconnaissez pour ce qu'elle est vraiment. Un #{bold}#Sher'Tul#{normal}# vivant !*#WHITE#
+Qui es-tu, jeune créature, pour te dresser contre un Grand Prêtre d'Amakthel ? Ne sais-tu pas que tu te trouves devant un serviteur du Créateur Tout-Puissant, le Père-Soleil, le Dieu des Dieux, Seigneur de tout Eyal ? Au cours des millénaires que j'ai vécus, j'ai exterminé des races entières comme la tienne. J'ai même arraché à ce monde les esprits de dieux immortels. Alors qui es-tu, petit être, pour oser me défier ?]], "_t")
+t("I... am %s, of the seed of Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "Je... suis %s, de la semence de Garkul le Dévoreur. Garkul nous a appris à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Ici et maintenant, je te fais face sans peur ni hésitation, car l'esprit de Garkul brûle en moi. Et en son nom, je vais te #{bold}#briser#{normal}# !", "tformat")
+t("I... am %s, though I lack my original body my mind is bound to Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "Je... suis %s ; bien que j'aie perdu mon corps d'origine, mon esprit est lié à Garkul le Dévoreur. Garkul nous a appris à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Ici et maintenant, je te fais face sans peur ni hésitation, car l'esprit de Garkul brûle en moi. Et en son nom, je vais te #{bold}#briser#{normal}# !", "tformat")
+t("I... am %s and I am not mortal! Garkul taught the orcs to fight legends, and to flinch not from even the most desperate deed. We learned that from them! Here and now I face you without fear or hesitation, for cold touch of undeath is within me. And I will #{bold}#break#{normal}# you!", "Je... suis %s, et je ne suis pas mortel ! Garkul a appris aux orcs à combattre les légendes, et à ne reculer devant aucun acte, même le plus désespéré. Nous avons appris cela d'eux ! Ici et maintenant, je te fais face sans peur ni hésitation, car le froid de la non-mort m'habite. Et je vais te #{bold}#briser#{normal}# !", "tformat")
+t("I... am %s. Here and now I face you without fear or hesitation, for the utter determination burns within me. And I will #{bold}#break#{normal}# you!", "Je... suis %s. Ici et maintenant, je te fais face sans peur ni hésitation, car une détermination absolue brûle en moi. Et je vais te #{bold}#briser#{normal}# !", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/weissi-machine.lua"
@@ -555,11 +555,11 @@ section "tome-orcs/data/chats/weissi-machine.lua"
 t([[#LIGHT_GREEN#*Before you is an extremely old looking machine. It seems to be infused with some sort of psionic energy; impossible as this sounds.
 And it #{bold}#speaks#{normal}# to you!*#WHITE#
 Welcome @playername@. We have been waiting for you.]], [[#LIGHT_GREEN#*Devant vous se trouve une machine d'apparence extrêmement ancienne. Elle semble imprégnée d'une sorte d'énergie psionique, aussi impossible que cela paraisse.
-Et elle vous #{bold}#parle#{normal}# !*#WHITE#
+Et elle vous #{bold}#parle#{normal}# !*#WHITE#
 Bienvenue @playername@. Nous vous attendions.]], "_t")
-t("What are you?", "Qu'êtes-vous ?", "_t")
-t("Waiting for me?", "Vous m'attendiez ?", "_t")
-t("What do you need me for?", "Pourquoi avez-vous besoin de moi ?", "_t")
+t("What are you?", "Qu'êtes-vous ?", "_t")
+t("Waiting for me?", "Vous m'attendiez ?", "_t")
+t("What do you need me for?", "Pourquoi avez-vous besoin de moi ?", "_t")
 t("I have muscle tissue for you.", "J'ai du tissu musculaire pour vous.", "_t")
 t("[leave]", "[partir]", "_t")
 t("#LIGHT_GREEN#*You feel a powerful presence in your mind.*#WHITE#", "#LIGHT_GREEN#*Vous sentez une puissante présence dans votre esprit.*#WHITE#", "_t")
@@ -573,32 +573,32 @@ t("Talent categories", "Catégories de talent", "_t")
 t("Improved core stats", "Statistiques de base améliorées", "_t")
 t([[#LIGHT_GREEN#*The muscle tissue suddenly vanishes from your inventory.*#WHITE#
 Thank you @playername@, this is indeed a suitable specimen. We shall honor our bargain with you. What do you wish to learn?]], [[#LIGHT_GREEN#*Le tissu musculaire disparaît soudain de votre inventaire.*#WHITE#
-Merci @playername@, voilà en effet un spécimen convenable. Nous honorerons notre marché. Que souhaitez-vous apprendre ?]], "_t")
-t("What do you wish to learn?", "Que souhaitez-vous apprendre ?", "_t")
+Merci @playername@, voilà en effet un spécimen convenable. Nous honorerons notre marché. Que souhaitez-vous apprendre ?]], "_t")
+t("What do you wish to learn?", "Que souhaitez-vous apprendre ?", "_t")
 t("You cannot use your %s anymore; it is tainted by magic.", "Vous ne pouvez plus utiliser votre %s, la magie l'a contaminé.", "logPlayer")
 t([[Antimagic is a very special category. If you learn it you will never be able to use arcane powered items or talents again.
 Do you still wish to take this path?]], [[L'Antimagie est une catégorie très particulière. Si vous l'apprenez, vous ne pourrez plus jamais utiliser d'objets ou de talents alimentés par l'arcane.
-Souhaitez-vous tout de même emprunter cette voie ?]], "_t")
+Souhaitez-vous tout de même emprunter cette voie ?]], "_t")
 t("No.", "Non.", "_t")
-t("Yes!", "Oui !", "_t")
+t("Yes!", "Oui !", "_t")
 t("Select the party member to receive the reward:", "Sélectionnez le membre du groupe qui recevra la récompense :", "_t")
-t("Very well. We can teach you a talent category; which do you want?", "Très bien. Nous pouvons vous enseigner une catégorie de talent ; laquelle voulez-vous ?", "_t")
+t("Very well. We can teach you a talent category; which do you want?", "Très bien. Nous pouvons vous enseigner une catégorie de talent ; laquelle voulez-vous ?", "_t")
 t("Physical techniques", "Techniques Physiques", "_t")
 t("Arcane spells", "Sorts Arcaniques", "_t")
 t("Nature/Psionic talents", "Talents de Nature/Psionique", "_t")
 t("Hum no let me change my mind.", "Hum, non, laissez-moi changer d'avis.", "_t")
 t("[Allow training of talent category %s (at mastery %0.2f)]", "[Autoriser l'apprentissage de la catégorie de talents %s (à la maîtrise %0.2f)]", "tformat")
-t("Very well. We can teach you a talent.  Which do you want?", "Très bien. Nous pouvons vous enseigner un talent. Lequel voulez-vous ?", "_t")
-t("Very well. We can teach you a talent; which type do you want?", "Très bien. Nous pouvons vous enseigner un talent ; de quel type le voulez-vous ?", "_t")
+t("Very well. We can teach you a talent.  Which do you want?", "Très bien. Nous pouvons vous enseigner un talent. Lequel voulez-vous ?", "_t")
+t("Very well. We can teach you a talent; which type do you want?", "Très bien. Nous pouvons vous enseigner un talent ; de quel type le voulez-vous ?", "_t")
 t("[%s talent %s (+%d level(s))]", "[%s le talent %s (+%d niveau(s))]", "tformat")
 t("Improve", "Améliorer", "_t")
 t("Learn", "Apprendre", "_t")
 t([[Antimagic talents are very special. To learn one means you will never be able to use arcane powered items or talents again.
 Do you still wish to take this path?]], [[Les talents antimagiques sont très particuliers. En apprendre un signifie que vous ne pourrez plus jamais utiliser d'objets ou de talents alimentés par l'arcane.
-Souhaitez-vous tout de même emprunter cette voie ?]], "_t")
-t("Very well. We can teach you a talent (unlocking the talent category is separate). Which do you want?", "Très bien. Nous pouvons vous enseigner un talent (le déblocage de la catégorie de talent se fait à part). Lequel voulez-vous ?", "_t")
+Souhaitez-vous tout de même emprunter cette voie ?]], "_t")
+t("Very well. We can teach you a talent (unlocking the talent category is separate). Which do you want?", "Très bien. Nous pouvons vous enseigner un talent (le déblocage de la catégorie de talent se fait à part). Lequel voulez-vous ?", "_t")
 t("[Improve %s by +%d]", "[Améliore %s par +%d]", "tformat")
-t("Very well. We can increase one of your core stats by 4, which one?", "Très bien. Nous pouvons augmenter l'une de vos caractéristiques de base de 4 points ; laquelle ?", "_t")
+t("Very well. We can increase one of your core stats by 4, which one?", "Très bien. Nous pouvons augmenter l'une de vos caractéristiques de base de 4 points ; laquelle ?", "_t")
 -- texte non traduit
 --[==[
 t("Talents", "Talents", "_t")
@@ -609,18 +609,18 @@ t("Talents", "Talents", "_t")
 section "tome-orcs/data/damage_types.lua"
 
 t("pulse detonator", "détonateur à impulsion", "damage type")
-t("%s is knocked back!", "%s est repoussé !", "logSeen")
-t("%s resists the knockback!", "%s résiste au recul !", "logSeen")
+t("%s is knocked back!", "%s est repoussé !", "logSeen")
+t("%s resists the knockback!", "%s résiste au recul !", "logSeen")
 t("darkness pull", "attraction d'obscurité", "damage type")
-t("%s is pulled!", "%s est attiré !", "logSeen")
-t("%s resists the pull!", "%s résiste à l'attraction !", "logSeen")
+t("%s is pulled!", "%s est attiré !", "logSeen")
+t("%s resists the pull!", "%s résiste à l'attraction !", "logSeen")
 t("darkness pin", "immobilisation d'obscurité", "damage type")
-t("%s resists!", "%s résiste !", "logSeen")
+t("%s resists!", "%s résiste !", "logSeen")
 t("drain negative", "drain négatif", "damage type")
 t("null_type", "type nul", "damage type")
 t("light + dark", "lumière + obscurité", "damage type")
 t("blighted needles", "aiguilles pestilentielles", "damage type")
-t("infective darkness", "obscurité infectieuses", "damage type")
+t("infective darkness", "obscurité infectieuse", "damage type")
 t("fiery vapour", "vapeur ardente", "damage type")
 t("repairing", "réparation", "damage type")
 t("mind drone", "drone mental", "damage type")
@@ -695,7 +695,7 @@ t("arcane and psi", "arcane et psi", "_t")
 t("runes and infusions", "runes et essences", "_t")
 t("tools", "outils", "_t")
 t("Ancient Automated Archive (%s)", "Archive Automatisée Antique (%s)", "tformat")
-t("An ancient archive of knowledge! You've heard tales of those triangular store devices, holding items and restoring them. For a price.", "Une antique archive de savoir ! Vous avez entendu parler de ces dispositifs triangulaires qui conservent des objets et les restituent. Contre paiement.", "_t")
+t("An ancient archive of knowledge! You've heard tales of those triangular store devices, holding items and restoring them. For a price.", "Une antique archive de savoir ! Vous avez entendu parler de ces dispositifs triangulaires qui conservent des objets et les restituent. Contre paiement.", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/events/campfire.lua"
@@ -713,18 +713,18 @@ t("A huge geothermal drill, pumping heat and steam from Eyal's crust.", "Une imm
 section "tome-orcs/data/general/events/herbs.lua"
 
 t("pile of herbs", "tas d'herbes", "_t")
-t("A little stockpile of herbs, whomever left them there should be thanked.", "Un petit stock d'herbes ; quiconque les a laissées là mérite des remerciements.", "_t")
+t("A little stockpile of herbs, whomever left them there should be thanked.", "Un petit stock d'herbes ; quiconque les a laissées là mérite des remerciements.", "_t")
 t("#OLIVE_DRAB#You carefully pickup the stack of herbs.", "#OLIVE_DRAB#Vous ramassez soigneusement le tas d'herbes.", "log")
 
 ------------------------------------------------
 section "tome-orcs/data/general/events/merchant-stall.lua"
 
 t("market stall", "étal de marché", "_t")
-t("A market stall, it looks abandoned..", "Un étal de marché ; il semble abandonné.", "_t")
+t("A market stall, it looks abandoned..", "Un étal de marché ; il semble abandonné.", "_t")
 t("- #GOLD#%0.2f gold#LAST# worth of money", "- des objets d'une valeur de #GOLD#%0.2f pièces d'or#LAST#", "tformat")
 t("Market Stall", "Étal de Marché", "_t")
 t([[You loot the stall and gain:
-]], [[Vous fouillez l'étal et obtenez :
+]], [[Vous fouillez l'étal et obtenez :
 ]], "_t")
 
 ------------------------------------------------
@@ -732,8 +732,8 @@ section "tome-orcs/data/general/events/sewer-alligator-nest.lua"
 
 t("strange conduit on the wall", "étrange conduit sur le mur", "_t")
 t("Strange conduit", "Étrange conduit", "_t")
-t("Crack open?", "Forcer l'ouverture ?", "_t")
-t("#GOLD#The conduit shatters open, releasing huge angry alligators!", "#GOLD#Le conduit se brise et libère d'énormes alligators furieux !", "logSeen")
+t("Crack open?", "Forcer l'ouverture ?", "_t")
+t("#GOLD#The conduit shatters open, releasing huge angry alligators!", "#GOLD#Le conduit se brise et libère d'énormes alligators furieux !", "logSeen")
 t("open conduit on the wall", "conduit ouvert sur le mur", "_t")
 t("#CRIMSON#The conduit is smashed and impassible.", "#CRIMSON#Le conduit est détruit et infranchissable.", "logPlayer")
 t("Open", "Ouvrir", "_t")
@@ -826,9 +826,9 @@ t("way to the next level", "chemin vers le niveau suivant", "entity name")
 section "tome-orcs/data/general/npcs/alligator.lua"
 
 t("sewer alligator", "alligator des égouts", "entity name")
-t("How cliche!", "Quel cliché !", "_t")
+t("How cliche!", "Quel cliché !", "_t")
 t("giant alligator", "alligator géant", "entity name")
-t("How cliche! Also, terrifying!", "Quel cliché ! Et aussi, terrifiant !", "_t")
+t("How cliche! Also, terrifying!", "Quel cliché ! Et aussi, terrifiant !", "_t")
 t("This thing looks like an alligator, but it has unnaturally large, grey eyes. It gazes at you with great intensity.", "Cette chose ressemble à un alligator, mais elle a des yeux gris anormalement grands. Elle vous fixe avec une grande intensité.", "_t")
 -- texte non traduit
 --[==[
@@ -868,22 +868,22 @@ t("hethugoroth", "hethugoroth", "entity name")
 section "tome-orcs/data/general/npcs/horror.lua"
 
 t("saw horror", "horreur scieuse", "entity name")
-t("Oh. Oh no. Where did it get those?", "Oh. Oh non. Où a-t-elle trouvé ça ?", "_t")
+t("Oh. Oh no. Where did it get those?", "Oh. Oh non. Où a-t-elle trouvé ça ?", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/plant-add.lua"
 
 t("Sawtree", "Scie-arbre", "entity name")
 t([[#{italic}##ANTIQUE_WHITE#Is that... a tree that cuts down trees?
-Oh no don't worry. Only adventurers!#LAST##{normal}#]], [[#{italic}##ANTIQUE_WHITE#Est-ce que... c'est un arbre qui abat les arbres ?
-Oh non, ne vous inquiétez pas. Seulement les aventuriers !#LAST##{normal}#]], "_t")
+Oh no don't worry. Only adventurers!#LAST##{normal}#]], [[#{italic}##ANTIQUE_WHITE#Est-ce que... c'est un arbre qui abat les arbres ?
+Oh non, ne vous inquiétez pas. Seulement les aventuriers !#LAST##{normal}#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/ritch-extended.lua"
 
 t("insect", "insecte", "entity type")
 t([[Ritches are giant insects native to the arid wastes of the southern parts of the Far East.
-Vicious predators, they inject corrupting diseases into their foes, and their sharp claws cut through most armours.]], [[Les Ritches sont des insectes géants originaires des plaines arides du sud de l'Extrême-Orient.
+Vicious predators, they inject corrupting diseases into their foes, and their sharp claws cut through most armours.]], [[Les Ritchs sont des insectes géants originaires des plaines arides du sud de l'Extrême Orient.
 Prédateurs vicieux, ils injectent des maladies corruptrices à leurs ennemis, et leurs griffes acérées transpercent la plupart des armures.]], "_t")
 t("ritch larva", "larve de ritch", "entity name")
 t("ritch hunter", "chasseur ritch", "entity name")
@@ -901,7 +901,7 @@ t("ritch", "ritch", "entity subtype")
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/snake-add.lua"
 
-t("Gunsnake", "Serpent-Fusil", "entity name")
+t("Gunsnake", "Serpent-Pistolet", "entity name")
 t("#{italic}##ANTIQUE_WHITE#From a bygone era it slithers...#LAST##{normal}#", "#{italic}##ANTIQUE_WHITE#D'une époque révolue, il glisse...#LAST##{normal}#", "_t")
 
 ------------------------------------------------
@@ -1013,7 +1013,7 @@ section "tome-orcs/data/general/npcs/titan.lua"
 
 t("giant", "géant", "entity type")
 t("titan battlesmasher", "titan briseur de bataille", "entity name")
-t("This creature looks like one of the steam giants, but nastier, bigger and somehow corrupted by unknown forces. Oh and it is wielding a huge maul too!", "Cette créature ressemble à l'un des géants vaporeux, mais plus hideuse, plus grande et corrompue d'une manière ou d'une autre par des forces inconnues. Ah, et elle manie aussi un énorme maillet !", "_t")
+t("This creature looks like one of the steam giants, but nastier, bigger and somehow corrupted by unknown forces. Oh and it is wielding a huge maul too!", "Cette créature ressemble à l'un des géants vaporeux, mais plus hideuse, plus grande et corrompue d'une manière ou d'une autre par des forces inconnues. Ah, et elle manie aussi un énorme maillet !", "_t")
 t("titanic horror", "horreur titanesque", "entity name")
 t("While a titan usually look like a corrupted steam giant, this one looks more like a giant-sized horrific mass of living flesh.", "Alors qu'un titan ressemble généralement à un géant vaporeux corrompu, celui-ci ressemble plutôt à une masse de chair vivante horrifique, de taille gigantesque.", "_t")
 t("titan searing seer", "titan voyant cuisant", "entity name")
@@ -1057,11 +1057,11 @@ section "tome-orcs/data/general/npcs/undead-drake.lua"
 
 t("undead", "mort-vivant", "entity type")
 t("undead drake hatchling", "dragonnet mort-vivant nouveau-né", "entity name")
-t("A skeletal drake hatchling; not too powerful by itself, but if it's anything like living ones, it's probably not alone.", "Un bébé dragonnet squelettique ; pas très puissant en soi, mais si cela ressemble aux spécimens vivants, il n'est probablement pas seul.", "_t")
+t("A skeletal drake hatchling; not too powerful by itself, but if it's anything like living ones, it's probably not alone.", "Un bébé dragonnet squelettique ; pas très puissant en soi, mais si cela ressemble aux spécimens vivants, il n'est probablement pas seul.", "_t")
 t("undead drake", "dragonnet mort-vivant", "entity name")
 t("A skeletal drake, armed with a deadly breath weapon and nasty claws.", "Un dragonnet squelettique, armé d'un souffle meurtrier et de griffes redoutables.", "_t")
-t("undead wyrm", "ancien dragon morte-vivante", "entity name")
-t("The skeleton of a long-lived wyrm, armed with a deadly breath weapon and nasty claws.", "Le squelette d'un dragon ayant vécu très longtemps, armée d'un souffle meurtrier et de griffes redoutables.", "_t")
+t("undead wyrm", "ancien dragon mort-vivante", "entity name")
+t("The skeleton of a long-lived wyrm, armed with a deadly breath weapon and nasty claws.", "Le squelette d'un dragon ayant vécu très longtemps, armé d'un souffle meurtrier et de griffes redoutables.", "_t")
 -- texte non traduit
 --[==[
 t("dragon", "dragon", "entity subtype")
@@ -1094,7 +1094,7 @@ t("This large humanoid form is coated with a thick white fur.", "Cette grande fo
 t("yeti warrior", "yéti guerrier", "entity name")
 t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. It looks angry.", "Cette énorme forme humanoïde est recouverte d'une épaisse fourrure blanche, avec de grandes griffes vicieuses. Elle a l'air furieuse.", "_t")
 t("yeti demolisher", "yéti démolisseur", "entity name")
-t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. Will you welcome the embrace of its large muscular arms?", "Cette énorme forme humanoïde est recouverte d'une épaisse fourrure blanche, avec de grandes griffes vicieuses. Accueillerez-vous l'étreinte de ses bras massifs et musclés ?", "_t")
+t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. Will you welcome the embrace of its large muscular arms?", "Cette énorme forme humanoïde est recouverte d'une épaisse fourrure blanche, avec de grandes griffes vicieuses. Accueillerez-vous l'étreinte de ses bras massifs et musclés ?", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/boss-artifacts.lua"
@@ -1111,16 +1111,16 @@ t("It's said that Talosis never lost an argument. Now you know why.", "On dit qu
 t("The Twisted Blade", "La Lame Tordue", "entity name")
 t("vile, twisted steamsaw", "scie à vapeur vile et tordue", "_t")
 t("You see flecks of gold in this vile mass of twisted steel, implying a once great origin. Whatever glory it once had is long gone, replaced by something far more sinister...", "Vous apercevez des paillettes d'or dans cette masse immonde d'acier tordu, signe d'une origine autrefois grandiose. Quelle que soit la gloire qu'elle eut jadis, elle a depuis longtemps disparu, remplacée par quelque chose de bien plus sinistre...", "_t")
-t("Fully heal yourself. (15 turn cooldown)", "vous soigne entièrement (rechargement : 15 tours)", "_t")
+t("Fully heal yourself. (15 turn cooldown)", "vous soigne entièrement (rechargement : 15 tours)", "_t")
 t("Sunstone", "Pierre du Soleil", "entity name")
 t("warm stone", "pierre tiède", "_t")
-t("This strange stone shines with the heat of the Sun. Perhaps it could be used to generate more steam?", "Cette étrange pierre rayonne de la chaleur du Soleil. Peut-être pourrait-elle servir à générer davantage de vapeur ?", "_t")
+t("This strange stone shines with the heat of the Sun. Perhaps it could be used to generate more steam?", "Cette étrange pierre rayonne de la chaleur du Soleil. Peut-être pourrait-elle servir à générer davantage de vapeur ?", "_t")
 t("Overseer", "Superviseuse", "entity name")
 t("cracked mindstar", "étoile d'âme fissurée", "_t")
 t("Fragments of the Mindwall's power still inhabit this cracked, ancient gem.", "Des fragments du pouvoir de Barment habitent encore cette gemme antique et fissurée.", "_t")
 t("reduces mental save", "réduit la sauvegarde mentale", "_t")
 t("either mentally dominate or psychically stun (depending on immunities) a nearby target within range %d for %d turns (success depends on Mindpower)", "domine mentalement ou assomme psychiquement (selon les immunités) une cible proche à portée %d pendant %d tours (la réussite dépend du Pouvoir Mental)", "tformat")
-t("#Source# psychically dominates #target# through %s %s!", "#Source# domine psychiquement #Target# au travers de %s%s !", "logCombat")
+t("#Source# psychically dominates #target# through %s %s!", "#Source# domine psychiquement #Target# au travers de %s %s !", "logCombat")
 t("Ureslak's Focus", "Foyer d'Ureslak", "entity name")
 t("multi-hued", "multi-teintes", "entity subtype")
 t("crystallized drake heart", "coeur de drake cristallisé", "_t")
@@ -1151,9 +1151,9 @@ section "tome-orcs/data/general/objects/generic-world-artifacts.lua"
 
 t("Blood of Undeath", "Sang de la Non-Vie", "entity name")
 t("crimson phial", "fiole cramoisie", "_t")
-t("This vial of corrupted blood reeks of death and decay. Yet somehow you feel drawn to it... Is it the tentalizing notion of eternal life? Or power? You can not tell, but the urge to drink it is great.", "Cette fiole de sang corrompu empeste la mort et la décomposition. Et pourtant, vous vous sentez étrangement attiré par elle... Est-ce la tentation de la vie éternelle ? Ou du pouvoir ? Vous ne sauriez le dire, mais l'envie d'en boire est grande.", "_t")
+t("This vial of corrupted blood reeks of death and decay. Yet somehow you feel drawn to it... Is it the tentalizing notion of eternal life? Or power? You can not tell, but the urge to drink it is great.", "Cette fiole de sang corrompu empeste la mort et la décomposition. Et pourtant, vous vous sentez étrangement attiré par elle... Est-ce la tentation de la vie éternelle ? Ou du pouvoir ? Vous ne sauriez le dire, mais l'envie d'en boire est grande.", "_t")
 t("quaff the Blood of Undeath to prepare your body for undeath", "boire le Sang de la Non-Vie pour préparer votre corps à la non-mort", "_t")
-t("%s quaffs the %s!", "%s bois le %s !", "logSeen")
+t("%s quaffs the %s!", "%s boit le %s !", "logSeen")
 t("#CRIMSON#You feel the Blood of Undeath rushing through your veins. Your can feel your life wither away a little (-50 maximum life, -120 minimum life).", "#CRIMSON#Vous sentez le Sang de la Non-Vie se précipiter dans vos veines. Vous sentez votre vie se flétrir légèrement (-50 de vie maximale, -120 de vie minimale).", "logPlayer")
 t("#CRIMSON#The Blood of Undeath strengthens your undead body (-60 maximum life, -140 minimum life).", "#CRIMSON#Le Sang de la Non-Vie renforce votre corps de mort-vivant (-60 de vie maximale, -140 de vie minimale).", "logPlayer")
 -- texte non traduit
@@ -1204,10 +1204,10 @@ Les métaux sont fondus en blocs de minerai destinés à la fabrication de gadge
 Tout le reste est fondu et transformé en matériaux précieux.]], "_t")
 t("melt all the items in the APE at once (also done automatically when you change level)", "faire fondre tous les objets de l'EPA en une fois (également effectué automatiquement lors d'un changement de niveau)", "_t")
 t("APE", "EPA", "_t")
-t("Make the Automated Portable Extractor the default item's destroyer?", "Faire de l'Extracteur Portatif Automatisé le destructeur d'objets par défaut ?", "_t")
+t("Make the Automated Portable Extractor the default item's destroyer?", "Faire de l'Extracteur Portatif Automatisé le destructeur d'objets par défaut ?", "_t")
 t("You do not have any items to melt in your APE or on the floor.", "Vous n'avez aucun objet à fondre dans votre EPA ou au sol.", "_t")
-t("Melt all %d item(s) on the floor?", "Faire fondre tous les objets au sol ? (Quantité : %d)", "tformat")
-t("Melt all %d item(s) in your APE?", "Faire fondre tous les objets de votre EPA ? (Quantité : %d)", "tformat")
+t("Melt all %d item(s) on the floor?", "Faire fondre tous les objets au sol ? (Quantité : %d)", "tformat")
+t("Melt all %d item(s) in your APE?", "Faire fondre tous les objets de votre EPA ? (Quantité : %d)", "tformat")
 t("You cannot bring yourself to drop the %s", "Vous ne pouvez pas vous résoudre à jeter %s", "logPlayer")
 
 ------------------------------------------------
@@ -1222,7 +1222,7 @@ t("#LIGHT_BLUE#[already known tinker]#LAST#", "#LIGHT_BLUE#[gadget déjà connu]
 t("learn how to build this tinker", "apprendre à fabriquer ce gadget", "_t")
 t("You can not learn schematics without knowing how to craft items.", "Vous ne pouvez pas apprendre de plans sans savoir comment fabriquer des objets.", "log")
 t("You already know this schematic.", "Vous connaissez déjà ce plan.", "log")
-t("schematic: %s", "plan : %s", "tformat")
+t("schematic: %s", "plan : %s", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/special-misc.lua"
@@ -1273,7 +1273,7 @@ They can be wielded in the main or off hand.
 Vrmmmmm!]], [[Les scies à vapeur utilisent la pression de la vapeur pour faire tourner une lame métallique dentée à grande vitesse.
 Les victimes subissent de graves lacérations et saignent pendant 5 tours, à raison de 10% des dégâts infligés par tour (cumulatif).
 Elles peuvent être maniées en main principale ou secondaire.
-Vrrrrrrm !]], "_t")
+Vrrrrrrm !]], "_t")
 t("iron steamsaw", "scie à vapeur en fer", "entity name")
 t("iron", "fer", "entity short_name")
 t("steel steamsaw", "scie à vapeur en acier", "entity name")
@@ -1294,11 +1294,11 @@ section "tome-orcs/data/general/objects/tinker.lua"
 
 t("tinker", "babiole", "entity type")
 t("steamtech", "vapotech", "entity subtype")
-t("Tinkers can be attached to normal items to improve them with steam power!", "Les objets bricolés peuvent être attachés à des objets ordinaires pour les améliorer grâce à la puissance de la vapeur !", "_t")
+t("Tinkers can be attached to normal items to improve them with steam power!", "Les objets bricolés peuvent être attachés à des objets ordinaires pour les améliorer grâce à la puissance de la vapeur !", "_t")
 t("misc", "divers", "entity type")
 t("salve", "onguent", "entity subtype")
 t("salve", "onguent", "_t")
-t("Medical salve.", "Un onguent médicinale.", "_t")
+t("Medical salve.", "Un onguent médicinal.", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/tinkers/chemistry.lua"
@@ -1308,32 +1308,32 @@ t("good", "correct", "_t")
 t("well-made", "bien fait", "_t")
 t("mastercraft", "chef-d'oeuvre", "_t")
 t("perfect", "parfait", "_t")
-t("%s poison groove", "cannelure empoisonnée (%s)", "tformat")
-t("Deals stacking poison damage.", "Infflige des dégâts de poison cumulatifs.", "_t")
+t("%s poison groove", "rainure empoisonnée (%s)", "tformat")
+t("Deals stacking poison damage.", "Inflige des dégâts de poison cumulatifs.", "_t")
 t("applies a stacking poison dealing %d damage per turn", "applique un poison cumulatif infligeant %d dégâts de poison par tour", "tformat")
 t("%s viral injector", "injecteur viral (%s)", "tformat")
 t("Infects targets with a stat reducing disease.", "Infecte les cibles avec une maladie qui réduit leurs statistiques.", "_t")
 t("injects a simple virus dealing %d blight damage on hit and lowering the victims highest stat", "injecte un virus simple infligeant %d dégâts de fléau au contact et réduisant la statistique la plus élevée de la victime", "tformat")
 t("%s winterchill edge", "lame de froid hivernal (%s)", "tformat")
-t("Deals cold damage and slows.", "Infflige des dégâts de froid et ralentit.", "_t")
+t("Deals cold damage and slows.", "Inflige des dégâts de froid et ralentit.", "_t")
 t("chills your foe dealing %d damage and slowing them by one tenth of a turn", "refroidit votre ennemi, infligeant %d dégâts de froid et lui faisant perdre 10%% d'un tour", "tformat")
-t("%s acid groove", "cannelure acide (%s)", "tformat")
-t("Deals acid damage that also reduces armour.", "Infflige des dégâts d'acide qui réduisent également l'armure.", "_t")
+t("%s acid groove", "rainure acide (%s)", "tformat")
+t("Deals acid damage that also reduces armour.", "Inflige des dégâts d'acide qui réduisent également l'armure.", "_t")
 t("splashes acid on your target dealing %d damage and reducing their armor", "projette de l'acide sur votre cible, infligeant %d dégâts d'acide et réduisant son armure", "tformat")
 t("Brain Cap", "Calotte Cérébrale", "entity name")
-t("HEAD", "TETE", "entity on slot")
+t("HEAD", "TÊTE", "entity on slot")
 t("Brain Flare", "Éclat Cérébral", "entity name")
 t("CLOAK", "CAPE", "entity on slot")
 t("%s waterproof coating", "revêtement imperméable (%s)", "tformat")
 t("%s fireproof coating", "revêtement ignifuge (%s)", "tformat")
 t("HANDS", "MAINS", "entity on slot")
 t("%s flash powder", "poudre aveuglante (%s)", "tformat")
-t("%s itching powder", "poudre à gratter (%s)", "tformat")
+t("%s itching powder", "poudre grattante (%s)", "tformat")
 t("armor", "armure", "entity type")
 t("cloak", "cape", "entity subtype")
 t("Rogue's Gallery", "Galerie du Brigand", "entity name")
 t("action packed cloak", "cape pleine d'action", "_t")
-t("Lined with reactive mechanisms, this cloak is equipped for any situation you might possibly encounter, and several you couldn't possibly encounter!", "Doublée de mécanismes réactifs, cette cape est équipée pour toute situation que vous pourriez rencontrer, et plusieurs que vous ne pourriez jamais rencontrer !", "_t")
+t("Lined with reactive mechanisms, this cloak is equipped for any situation you might possibly encounter, and several you couldn't possibly encounter!", "Doublée de mécanismes réactifs, cette cape est équipée pour toute situation que vous pourriez rencontrer, et plusieurs que vous ne pourriez jamais rencontrer !", "_t")
 t("On falling below 20% of your max life, releases a cloud of smoke, confusing nearby enemies and giving you stealth and a chance to avoid incoming damage for 5 turns.", "Lorsque vous tombez sous 20% de vos points de vie maximum, libère un nuage de fumée qui confond les ennemis proches, vous accordant la furtivité et une chance d'éviter les dégâts entrants pendant 5 tours.", "_t")
 t("cause the next damage you deal to inflict crippling poison (does not recharge until used), dealing minor poison damage and causing your target to have a 10% chance to fail all talents", "fait que le prochain dégât que vous infligez applique un poison invalidant (ne se recharge pas avant d'être utilisé), infligeant des dégâts de poison mineurs et donnant à votre cible 10% de chance de rater l'utilisation de ses talents", "_t")
 t("BODY", "CORPS", "entity on slot")
@@ -1368,19 +1368,19 @@ t("BELT", "CEINTURE", "entity on slot")
 t("%s deflection field", "champ déflecteur (%s)", "tformat")
 t("%s galvanic retributor", "distributeur galvanique (%s)", "tformat")
 t("Unleash a lightning nova of radius equal to the tinker tier.", "Libère une nova d'éclairs avec un rayon égal au niveau du bricolage.", "_t")
-t("#Source# unleashes GALVANIC RETRIBUTION!", "#Source# libère une RÉTRIBUTION GALVANIQUE !", "logCombat")
+t("#Source# unleashes GALVANIC RETRIBUTION!", "#Source# libère une RÉTRIBUTION GALVANIQUE !", "logCombat")
 t("%s shocking edge", "lame choquante (%s)", "tformat")
-t("Deals lightning damage and drains resources.", "Infflige des dégâts de foudre et draine des ressources.", "_t")
+t("Deals lightning damage and drains resources.", "Inflige des dégâts de foudre et draine des ressources.", "_t")
 t("shock your foe dealing %d damage and draining some of their resources", "électrocute votre ennemi, infligeant %d dégâts et drainant certaines de ses ressources", "tformat")
 t("weapon", "arme", "entity type")
 t("steamsaw", "scie à vapeur", "entity subtype")
 t("Stormcutter", "Découpe-Tempête", "entity name")
 t("steamsaw", "scie à vapeur", "entity combat talented")
 t("electrified steamsaw", "scie à vapeur électrifiée", "_t")
-t("\"Great for combat, cooking, and shaving! We accept no responsibility for ruined follicles.\"", "\"Idéale pour le combat, la cuisine et le rasage ! Nous déclinons toute responsabilité en cas de follicules endommagés.\"", "_t")
-t("deal lightning damage to the target based on cunning with a 25% chance to daze, and arc to up to 3 targets.", "infflige des dégâts de foudre à la cible basés sur la Ruse, avec 25% de chance d'étourdir, et se propage à jusqu'à 3 cibles supplémentaires.", "_t")
+t("\"Great for combat, cooking, and shaving! We accept no responsibility for ruined follicles.\"", "\"Idéale pour le combat, la cuisine et le rasage ! Nous déclinons toute responsabilité en cas de follicules endommagés.\"", "_t")
+t("deal lightning damage to the target based on cunning with a 25% chance to daze, and arc to up to 3 targets.", "Inflige des dégâts de foudre à la cible basés sur la Ruse, avec 25% de chance d'étourdir, et se propage à jusqu'à 3 cibles supplémentaires.", "_t")
 t("%s voltaic sentry", "sentinelle voltaïque (%s)", "tformat")
-t("HEAD", "TETE", "entity on slot")
+t("HEAD", "TÊTE", "entity on slot")
 t("%s mental stimulator", "stimulateur mental (%s)", "tformat")
 t("%s power distributor", "distributeur d'énergie (%s)", "tformat")
 t("LITE", "LAMPE", "entity on slot")
@@ -1401,13 +1401,13 @@ t("well-made", "bien fait", "_t")
 t("mastercraft", "chef-d'oeuvre", "_t")
 t("perfect", "parfait", "_t")
 t("%s thunderclap coating", "revêtement de coup de tonnerre (%s)", "tformat")
-t("Strikes can trigger a thunderclap that damages and repel foes.", "Les coups peuvent déclencher un coup de tonnerre qui infflige des dégâts et repousse les ennemis.", "_t")
-t("HEAD", "TETE", "entity on slot")
+t("Strikes can trigger a thunderclap that damages and repel foes.", "Les coups peuvent déclencher un coup de tonnerre qui Inflige des dégâts et repousse les ennemis.", "_t")
+t("HEAD", "TÊTE", "entity on slot")
 t("%s head lamp", "lampe frontale (%s)", "tformat")
 t("BODY", "CORPS", "entity on slot")
 t("%s ablative armour", "armure ablative (%s)", "tformat")
-t("%s incendiary groove", "cannelure incendiaire (%s)", "tformat")
-t("Deals fire damage and ignites the ground.", "Infflige des dégâts de feu et embrase le sol.", "_t")
+t("%s incendiary groove", "rainure incendiaire (%s)", "tformat")
+t("Deals fire damage and ignites the ground.", "Inflige des dégâts de feu et embrase le sol.", "_t")
 t("burn your foe dealing %d damage and igniting the ground for 4 turns", "brûle votre ennemi, infligeant %d dégâts de feu et embrasant le sol pendant 4 tours", "tformat")
 t("BELT", "CEINTURE", "entity on slot")
 t("%s thunder grenade", "grenade de tonnerre (%s)", "tformat")
@@ -1450,7 +1450,7 @@ t("armor", "armure", "entity type")
 t("massive", "énorme", "entity subtype")
 t("Steam Powered Armour", "Armure à Vapeur", "entity name")
 t("Using small steam engines and the miracles of the latest automation discoveries you are able to create Steam Powered Armour. A full plate armour that helps your movement and has intrinsic protection mechanisms.", "Grâce à de petits moteurs à vapeur et aux merveilles des dernières découvertes en automatisation, vous pouvez fabriquer une Armure à vapeur. Cette armure de plates complète facilite vos mouvements et dispose de mécanismes de protection intégrés.", "_t")
-t("The more steam the better!", "Plus il y a de vapeur, mieux c'est !", "_t")
+t("The more steam the better!", "Plus il y a de vapeur, mieux c'est !", "_t")
 t("#GOLD#Your steam-powered boots, helm and gauntlets automatically connect to your steam-powered armour, enabling new functions.", "#GOLD#Vos bottes, votre heaume et vos gantelets à vapeur se connectent automatiquement à votre armure à vapeur, activant de nouvelles fonctionnalités.", "logSeen")
 t("#GOLD#Your steam-powered armor disconnects from the other pieces.", "#GOLD#Votre armure à vapeur se déconnecte des autres pièces.", "logPlayer")
 t("%s saw projector", "projecteur de scie (%s)", "tformat")
@@ -1473,7 +1473,7 @@ t("good", "correct", "_t")
 t("well-made", "bien fait", "_t")
 t("mastercraft", "chef-d'oeuvre", "_t")
 t("perfect", "parfait", "_t")
-t("HEAD", "TETE", "entity on slot")
+t("HEAD", "TÊTE", "entity on slot")
 t("%s focus lens", "lentille de focalisation (%s)", "tformat")
 t("HANDS", "MAINS", "entity on slot")
 t("%s toxic cannister launcher", "lance-cartouche toxique (%s)", "tformat")
@@ -1535,7 +1535,7 @@ t("(%d turns until ready)", "(%d tours avant réutilisation)", "tformat")
 t("(15 turn cooldown)", "(15 tours de récupération)", "_t")
 t("BODY", "CORPS", "entity on slot")
 t("%s second skin", "seconde peau (%s)", "tformat")
-t("HEAD", "TETE", "entity on slot")
+t("HEAD", "TÊTE", "entity on slot")
 t("%s air recycler", "recycleur d'air (%s)", "tformat")
 t("Returns %d air each turn.", "Restaure %d points d'air à par tour.", "tformat")
 t("FEET", "PIEDS", "entity on slot")
@@ -1558,7 +1558,7 @@ t("This light leather armour features a special medical injector.", "Cette armur
 t("Steam Powered Boots", "Bottes à vapeur", "entity name")
 t("Boots. But with steam power!", "Des bottes. À vapeur.", "_t")
 t("Generate %d steam each time you walk.", "Génère %d points de vapeur à chaque déplacement.", "tformat")
-t("The more steam the better!", "Plus il y a de vapeur, mieux c'est !", "_t")
+t("The more steam the better!", "Plus il y a de vapeur, mieux c'est !", "_t")
 t("Steam Powered Helm", "Heaume à vapeur", "entity name")
 t("A Helmet. But with steam power!", "Un heaume. À vapeur.", "_t")
 t("Steam Powered Gauntlets", "Gantelets à vapeur", "entity name")
@@ -1575,45 +1575,45 @@ Probablement.
 t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "Ces bottes ont %d%% de chances de mal fonctionner (chance réduite par votre Ruse).", "tformat")
 t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "saute vers un emplacement proche dans un rayon de %d cases, provoquant une explosion au point de départ infligeant %d dégâts de feu brûlant dans un rayon de 2 et repoussant les créatures de 2. À l'atterrissage, une seconde explosion affecte un rayon de 3, inflige %d dégâts de feu brûlant et repousse les créatures de 3 cases (les dégâts sont proportionnels à votre Ruse).", "tformat")
 t("#LIGHT_RED#You see no place to land near there.", "#LIGHT_RED#Vous ne voyez aucun endroit où atterrir à proximité.", "logPlayer")
-t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source# enflamme %s %s, créant une #LIGHT_RED#explosion de feu#LAST# qui %s !", "logCombat")
+t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source# enflamme %s %s, créant une #LIGHT_RED#explosion de feu#LAST# qui %s !", "logCombat")
 t("engulfs %s spectacularly", "engloutit %s dans un spectaculaire brasier", "tformat")
 t("launches %s in the air", "projette %s dans les airs", "tformat")
-t("#Source# lands in a #LIGHT_RED#firey explosion#LAST#!", "#Source# atterrit dans une #LIGHT_RED#explosion enflammée#LAST# !", "logCombat")
+t("#Source# lands in a #LIGHT_RED#firey explosion#LAST#!", "#Source# atterrit dans une #LIGHT_RED#explosion enflammée#LAST# !", "logCombat")
 t("Assassin's Surprise", "Surprise de l'Assassin", "entity name")
 t("glistening steel gauntlets", "gantelets d'acier étincelants", "_t")
 t("These steel gauntlets feature a hidden contraption embedded in the left index finger that fires poisonous bolts.", "Ces gantelets d'acier renferment un mécanisme dissimulé dans l'index gauche qui tire des projectiles empoisonnés.", "_t")
 t("fire a poisonous bolt out to range %d that deals %d nature damage and afflicts the target with crippling poison (%d%% fail chance) that deals %d addition nature damage over %d turns (damage based on Cunning)", "tire un projectile empoisonné jusqu'à %d cases de portée, infligeant %d dégâts de nature et appliquant un poison invalidant (%d%% de chances d'échec) qui inflige %d dégâts de nature supplémentaires sur %d tours (les dégâts sont proportionnels à votre Ruse).", "tformat")
-t("#Source# fires a bolt of #GREEN#poison#LAST# at #target# from %s %s!", "#Source# tire un projectile de #GREEN#poison#LAST# sur #target# depuis %s %s !", "logCombat")
+t("#Source# fires a bolt of #GREEN#poison#LAST# at #target# from %s %s!", "#Source# tire un projectile de #GREEN#poison#LAST# sur #target# depuis %s %s !", "logCombat")
 t("something", "quelque chose", "_t")
 t("Nacrush's Decimator", "Décimateur de Nacrush", "entity name")
 t("unwieldy gun", "arme encombrante", "_t")
 t("Nacrush was known for a tendency towards overkill.", "Nacrush était réputé pour son goût immodéré de la surenchère destructrice.", "_t")
 t("Knocks you back when fired.", "Vous repousse lorsque vous tirez.", "_t")
 t("#Source# recoils from the shot.", "#Source# est repoussé par le recul du tir.", "logCombat")
-t("red barreled steamgun", "fusil à vapeur au canon rouge", "_t")
+t("red barreled steamgun", "pistolet à vapeur à canon rouge", "_t")
 t("An odd, stubby gun with a large, red barrel.", "Une arme étrange et trapue dotée d'un large canon rouge.", "_t")
 t("frozen gun", "arme gelée", "_t")
 t("Strange coils encircle this extremely cold gun.", "D'étranges spirales entourent cette arme d'un froid surnaturel.", "_t")
-t("deal cold damage equal to 100 + the higher of your steam or spellpower, and attempt to freeze the target (20% chance).", "inflige des dégâts de froid égaux à 100 + la plus élevée de vos valeurs entre Puissance de Vapeur ou votre Puissance magique, et tente de geler la cible (20%% de chances).", "_t")
+t("deal cold damage equal to 100 + the higher of your steam or spellpower, and attempt to freeze the target (20% chance).", "inflige des dégâts de froid égaux à 100 + la plus élevée de vos valeurs entre Puissance de Vapeur ou votre Puissance des Sorts, et tente de geler la cible (20%% de chances).", "_t")
 t("Tinkerer's Twinblaster", "Double-Tonnerre du Bricoleur", "entity name")
-t("two barreled steamgun", "fusil à vapeur à double canon", "_t")
+t("two barreled steamgun", "pistolet à vapeur à double canon", "_t")
 t([[This gun seems to be some experiment in firing multiple shots simultaneously.
 The design is somewhat rudimentary, but it seems to work.]], [[Cette arme semble être une expérience visant à tirer plusieurs projectiles simultanément.
 Sa conception est plutôt rudimentaire, mais elle paraît fonctionner.]], "_t")
 t("Flashpoint", "Point d'Ignition", "entity name")
 t("overheated gun", "arme surchauffée", "_t")
-t("\"Have you ever looked at some guys and thought 'you know, I really wish they were on fire right now', but you didn't feel like walking all the way over there? Well, there's now a better way!\"", "\"Vous avez déjà regardé certains types en vous disant : \"tiens, j'aimerais bien qu'ils soient en feu là tout de suite\", mais sans avoir envie de marcher jusqu'à eux ? Eh bien, il existe maintenant une meilleure solution !\"", "_t")
+t("\"Have you ever looked at some guys and thought 'you know, I really wish they were on fire right now', but you didn't feel like walking all the way over there? Well, there's now a better way!\"", "\"Vous avez déjà regardé certains types en vous disant : \"tiens, j'aimerais bien qu'ils soient en feu là tout de suite\", mais sans avoir envie de marcher jusqu'à eux ? Eh bien, il existe maintenant une meilleure solution !\"", "_t")
 t("S.H. Spear", "Lance S.H.", "entity name")
-t("engraved steamgun", "fusil à vapeur gravé", "_t")
+t("engraved steamgun", "pistolet à vapeur gravé", "_t")
 t([[This gun is engraved with a strange material which focuses mental powers.
 It seems like your mind will operate even faster with this equipped.]], [[Cette arme est gravée d'un matériau étrange qui focalise les pouvoirs mentaux.
 Votre esprit semble fonctionner encore plus vite lorsque vous l'équipez.]], "_t")
 t("Dreamweaver", "Tisseur de Rêves", "entity name")
-t("shimmering steamgun", "fusil à vapeur scintillant", "_t")
+t("shimmering steamgun", "pistolet à vapeur scintillant", "_t")
 t("This isn't so much a gun, as it is the idea of a gun.  You'll be able to remember it pretty easily if you lose it.", "Ce n'est pas vraiment une arme à feu, mais plutôt l'idée d'une arme à feu. Vous arriverez facilement à vous en souvenir si vous la perdez.", "_t")
 t("throw the gun and cause it to explode, dealing by %d mind damage (based on Cunning and Willpower) to all targets in an area, attempting to put them to sleep, and disarming yourself for 3 turns", "lance l'arme pour la faire exploser, infligeant %d dégâts mentaux (basés sur la Ruse et la Volonté) à toutes les cibles dans la zone, tentant de les endormir et vous désarmant pendant 3 tours", "tformat")
-t("%s tosses %s %s!", "%s lance %sson %s !", "logSeen")
-t("%s resists the sleep!", "%s résiste au sommeil !", "logSeen")
+t("%s tosses %s %s!", "%s lance %sson %s !", "logSeen")
+t("%s resists the sleep!", "%s résiste au sommeil !", "logSeen")
 t("Thoughtcaster", "Projeteur de Pensée", "entity name")
 t("crystalline handgun", "pistolet cristallin", "_t")
 t("From body, mind. From mind, body.", "Du corps, l'esprit. De l'esprit, le corps.", "_t")
@@ -1622,8 +1622,8 @@ t("On hitting with a mindstar, deal physical damage equal to your steampower in 
 t("Spider's Fangs", "Crocs d'Araignée", "entity name")
 t("pouch of envenomed shots", "sachet de projectiles empoisonnés", "_t")
 t("A dedicated technician seems to have built pockets of spider venom into these rounds. It's not clear how happy the spiders were about this.", "Un technicien dévoué semble avoir intégré des poches de venin d'araignée dans ces projectiles. On ignore dans quelle mesure les araignées ont apprécié l'expérience.", "_t")
-t("(cooling down: %d turns)", "(recharge : %d tours)", "tformat")
-t("Ready to trigger!", "Prêt à être déclenché !", "_t")
+t("(cooling down: %d turns)", "(recharge : %d tours)", "tformat")
+t("Ready to trigger!", "Prêt à être déclenché !", "_t")
 t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn cooldown)", "se transforme en nuage de poison arachnéen, immobilisant les cibles à l'intérieur (recharge de 10 tours)", "_t")
 t("Scattermind", "Esprit Fragmenté", "entity name")
 t("shattered mindstar", "étoile d'âme brisée", "_t")
@@ -1631,32 +1631,32 @@ t("A linen pouch of jagged mindstar fragments, each radiating a palpable sense o
 t("strike the target with one of Mind Sear, Psychic Lobotomy, or Sunder Mind, at random.", "frappe la cible avec Brûlure Mentale, Lobotomie Psychique, ou Briser l'Esprit, de façon aléatoire.", "_t")
 t("Thundercrack", "Fracas du Tonnerre", "entity name")
 t("pouch of copper shots", "sachet de projectiles de cuivre", "_t")
-t("Through a combination of magic and airborne probes, these shots incite powerful bolts of lightning to strike your target from above, frying them and those around them!", "Grâce à une combinaison de magie et de sondes aériennes, ces projectiles invoquent de puissants éclairs qui s'abattent sur votre cible et carbonisent tout autour !", "_t")
+t("Through a combination of magic and airborne probes, these shots incite powerful bolts of lightning to strike your target from above, frying them and those around them!", "Grâce à une combinaison de magie et de sondes aériennes, ces projectiles invoquent de puissants éclairs qui s'abattent sur votre cible et carbonisent tout autour !", "_t")
 t("a bolt of lightning strikes your target, dealing lightning damage to them and fire damage to those around them.", "un éclair frappe votre cible, infligeant des dégâts de foudre à la cible et des dégâts de feu aux ennemis autour.", "_t")
 t("Vindicator", "Vindicateur", "entity name")
-t("engraved gun", "fusil gravé", "_t")
-t("\"Pesky undead plaguing your village? Necromancers ransacking your burial grounds? The Vindicator is the solution to all your woes!\"", "\"Des morts-vivants embêtants qui tourmentent votre village ? Des nécromanciens qui saccagent vos cimetières ? Le Vindicateur est la solution à tous vos maux !\"", "_t")
+t("engraved gun", "pistolet gravé", "_t")
+t("\"Pesky undead plaguing your village? Necromancers ransacking your burial grounds? The Vindicator is the solution to all your woes!\"", "\"Des morts-vivants embêtants qui tourmentent votre village ? Des nécromanciens qui saccagent vos cimetières ? Le Vindicateur est la solution à tous vos maux !\"", "_t")
 t("release a burst of light dealing damage equal to your cunning plus your magic in a ball of radius 2. If the target is undead, the damage and radius are doubled.", "libère une explosion de lumière infligeant des dégâts égaux à votre Ruse plus votre Magie dans une zone de rayon 2. Si la cible est un mort-vivant, les dégâts et le rayon sont doublés.", "_t")
 t("Overburst", "Surpression", "entity name")
-t("wide barreled steamgun", "fusil à vapeur à large canon", "_t")
-t("\"Have you ever fired a shot into a group of monsters and thought 'there must be a better way?' Well now, there is!\"", "\"Vous est-il déjà arrivé de tirer sur un groupe de monstres en vous disant : \"Il doit bien y avoir un meilleur moyen\" ? Eh bien, c'est désormais possible !\"", "_t")
+t("wide barreled steamgun", "pistolet à vapeur à large canon", "_t")
+t("\"Have you ever fired a shot into a group of monsters and thought 'there must be a better way?' Well now, there is!\"", "\"Vous est-il déjà arrivé de tirer sur un groupe de monstres en vous disant : \"Il doit bien y avoir un meilleur moyen\" ? Eh bien, c'est désormais possible !\"", "_t")
 t("Release a burst of shrapnel, dealing physical damage equal to your steampower in a cone from the target of radius 4.", "libère une gerbe d'éclats infligeant des dégâts physiques égaux à votre puissance de vapeur dans un cône de rayon 4 à partir de la cible.", "_t")
 t("Murderfang's Surekill", "Mâchoire de Mort de Murderfang", "entity name")
 t([["Murderfang came over yesterday, raving about this idea for a steamgun he had. He described it in great detail, everything, except for how it would actually work.
 What do you even grip it by? Insisted I make it though, left some design notes.
 They all just say 'make it really flashy'.
  
--Pizurk, Master Tinker]], [["Murderfang est passé hier, tout excité par son idée de pistolet à vapeur. Il me l’a décrite dans les moindres détails, tout sauf comment ça fonctionnerait concrètement.
-Mais par où est-ce qu’on le tient, au juste ? Il a quand même insisté pour que je le fabrique, et m’a laissé quelques notes de conception.
-Elles disent toutes simplement : "Fais-le vraiment tape-à-l’oeil".
+-Pizurk, Master Tinker]], [["Murderfang est passé hier, tout excité par son idée de pistolet à vapeur. Il me l'a décrite dans les moindres détails, tout sauf comment ça fonctionnerait concrètement.
+Mais par où est-ce qu'on le tient, au juste ? Il a quand même insisté pour que je le fabrique, et m'a laissé quelques notes de conception.
+Elles disent toutes simplement : "Fais-le vraiment tape-à-l'oeil".
 
--Pizurk, Baître Bricoleur]], "_t")
+-Pizurk, Maître Bricoleur]], "_t")
 t("Burst apart, dealing physical damage equal to 25% of the original damage in a ball of radius 1.", "Explose, infligeant des dégâts physiques égaux à 25%% des dégâts d'origine dans une zone de rayon 1.", "_t")
 t("The Long-Arm", "Le Long Bras", "entity name")
-t("long barreled gun", "fusil à long canon", "_t")
+t("long barreled gun", "pistolet à long canon", "_t")
 t("This gun has an absurdly long barrel. You wonder for whom it may have been designed.", "Cette arme possède un canon absurdement long. Vous vous demandez pour qui elle a bien pu être conçue.", "_t")
 t("Focus your aim on a target, marking them for death - reducing their ranged defense by %d and their resistances by %d%%", "Concentrez votre visée sur une cible, la marquant pour la mort - réduisant sa défense à distance de %d et ses résistances de %d%%", "tformat")
-t("#Source# takes aim at #target# using %s!", "#Source# prend pour cible #target# avec %s !", "logCombat")
+t("#Source# takes aim at #target# using %s!", "#Source# prend pour cible #target# avec %s !", "logCombat")
 t("Annihilator", "Annihilateur", "entity name")
 t("gigantic many barreled gun", "arme gigantesque à canons multiples", "_t")
 t("This gun features a wheel with several barrels attached and seems to be powered by an engine. It looks... impressive.", "Cette arme est dotée d'une roue équipée de plusieurs canons et semble fonctionner grâce à un moteur. Elle est... impressionnante.", "_t")
@@ -1672,7 +1672,7 @@ t("Cloak of Daggers", "Cape de lames", "entity name")
 t("bladed cloak", "cape armée de lames", "_t")
 t("This cloak seems to incorporate a series of blades attached to various spring mechanisms.  Apparently the designer believed that the best defense was an active one.", "Cette cape intègre une série de lames fixées à divers mécanismes à ressort. Son concepteur semblait croire que la meilleure défense était une défense active.", "_t")
 t("Has a 50%% chance each turn to slash an adjacent enemy for %d physical damage (based on Cunning), making them bleed.", "A 50%% de chances par tour de trancher un ennemi adjacent, infligeant %d dégâts physiques (basés sur la Ruse) et le faisant saigner.", "tformat")
-t("#Source#'s %s #GOLD#lashes out#LAST#, cutting #Target#!", "Le %s de #Source# #GOLD#fouette violemment#LAST#, frappant #Target# !", "logCombat")
+t("#Source#'s %s #GOLD#lashes out#LAST#, cutting #Target#!", "Le %s de #Source# #GOLD#fouette violemment#LAST#, frappant #Target# !", "logCombat")
 t("a jetpack", "un jetpack", "_t")
 t("Finally.", "Enfin.", "_t")
 t("Therapeutic Platemail", "Plastron thérapeutique", "entity name")
@@ -1719,26 +1719,26 @@ itshereitshereitshereitshere
 itshereitshereitshereitshere]], [[cestlacestlacestlacestlacestlacestlacestla
 cestlacestlacestlacestlacestlacestla
 cestlacestlacestla]], "_t")
-t("#F53CBE#%s's shadow awakens!", "#F53CBE#A L'ombre de %s se réveille !", "logSeen")
+t("#F53CBE#%s's shadow awakens!", "#F53CBE#A L'ombre de %s se réveille !", "logSeen")
 t("Pressurizer", "Pressuriseur", "entity name")
 t("heavy lined cloak", "cape à doublure épaisse", "_t")
 t("This cloak hides and protects a series of powerful steam compressors.", "Cette cape dissimule et protège une série de puissants compresseurs à vapeur.", "_t")
-t("Eastern Wood Hat", "Chapeu de la forêt de l'est", "entity name")
+t("Eastern Wood Hat", "Chapeau de la forêt de l'est", "entity name")
 t("worn leather hat", "chapeau en cuir usé", "_t")
 t("This hat was made from materials from a forest whose name is long since lost, far in the east. It is said to have belonged to one of the first gunslingers.", "Ce chapeau a été confectionné à partir de matériaux trouvés dans une forêt lointaine de l'est, dont le nom s'est perdu depuis longtemps. On dit qu'il aurait appartenu à l'un des premiers pistoleros.", "_t")
 t("Steamcatcher", "Capteur de vapeur", "entity name")
 t("pipe coated leather hat", "chapeau en cuir doublé de tubes", "_t")
 t("There's an old saying that most of your body heat escapes through your head. It's not true of body heat, but strangely, is actually true of steam.", "Il y a un vieux dicton qui dit que la plupart de la chaleur corporelle s'échappe pour le crâne. Ce n'est certes pas vrai pour la chaleur corporelle, mais ça se vérifie étonnement très bien pour la vapeur.", "_t")
 t("On taking fire damage: Gain 5% of the damage as steam.", "En recevant des dégâts de feu, recevez 5% des dégâts sous forme de vapeur supplémentaire.", "_t")
-t("Shoes of Moving Quickly", "Chaussures de déplacement rapide", "entity name")
+t("Shoes of Moving Quickly", "Chaussures de Déplacement Rapide", "entity name")
 t("rocket powered boots", "bottes à propulsion", "_t")
-t("Accurately? Less so.", "Avec précision ? Pas vraiment.", "_t")
-t("You move 3 spaces at once.", "Vous reculez de trois cases d'un coup.", "_t")
+t("Accurately? Less so.", "Avec précision ? Pas vraiment.", "_t")
+t("You move 3 spaces at once.", "Vous vous déplacez de trois cases d'un coup.", "_t")
 t("Band of Protection", "Lanière de protection", "entity name")
 t("reinforced belt", "ceinture renforcée", "_t")
 t("This belt utilizes an enchanted gem to focus a burst of steam into a powerful barrier.", "Cette ceinture utilise un joyau enchanté pour transformer une explosion de vapeur concentrée en barrière puissante.", "_t")
 t("generate a personal shield that absorbs up to %d damage and damages attackers striking the wearer for %d fire damage while it lasts (based on Cunning)", "Générez un bouclier personnel qui absorbe jusqu'à %d dégâts et inflige %d dégâts de feu aux attaquants pendant sa durée (évolue avec la Ruse).", "tformat")
-t("%s summons a barrier of steam from %s %s!", "%s invoque une barrière de vapeur de %s à %s!", "logSeen")
+t("%s summons a barrier of steam from %s %s!", "%s invoque une barrière de vapeur de %s à %s !", "logSeen")
 t("Viletooth", "Dent Maléfique", "entity name")
 t("rusted steamsaw", "scie à vapeur rouillée", "_t")
 t("This aged looking saw is very rusty, and you think you see a thin layer of... something... on its blades.", "Cette vieille scie est assez rouillée, et on peut voir une fine couche de... quelque chose... sur les lames.", "_t")
@@ -1747,16 +1747,16 @@ t("Mirrorazor", "Miroirasoir", "entity name")
 t("rippling portal", "portail agité", "_t")
 t([[The experiment of a mad chronomancer, this strange device is a portal into a backwards universe!
 That is, everything there spins the opposite direction.
-I guess it probably grinds things pretty well.]], [[Fruit de l'expérience d'un chronomancien excentrique, cet étrange appareil est un portail vers un univers inversé ! 
+I guess it probably grinds things pretty well.]], [[Fruit de l'expérience d'un chronomancien excentrique, cet étrange appareil est un portail vers un univers inversé ! 
 Autrement dit, tout y tourne dans le sens inverse.
 Je suppose que ça doit broyer les choses à merveille.]], "_t")
 t("scroll", "parchemin", "_t")
 t("This parchment contains some lore.", "Ce parchemin contient des histoires.", "_t")
 t("time-warped paper scrap", "morceau de papier distordu par le temps", "_t")
-t("It came a long way away!", "Il vient de très loin !", "_t")
-t("Screw that!", "Au diable !", "_t")
-t("Oh, for the love of...  You're way too busy to deal with this nonsense.  You rev up Mirrorazor again, re-syncing it with the Mirror Universe, and toss the note back in.  A different note flies out the other side, miraculously not torn to shreds by the massive difference in planetary rotations.", "Par tous les dieux… Vous n’avez pas le temps de vous occuper de ces bêtises. Vous réactivez le Miroir, le resynchronisez avec l’Univers Miroir et renvoyez la note. Une autre note jaillit de l’autre côté, miraculeusement indemne malgré l’énorme différence de rotation planétaire.", "_t")
-t("#LIGHT_BLUE#Mirrorazor shudders as a note falls out from a different timeline!", "#LIGHT_BLUE#O Le miroir tremble lorsqu'une note provenant d'une autre ligne temporelle tombe !", "saySimple")
+t("It came a long way away!", "Il vient de très loin !", "_t")
+t("Screw that!", "Au diable !", "_t")
+t("Oh, for the love of...  You're way too busy to deal with this nonsense.  You rev up Mirrorazor again, re-syncing it with the Mirror Universe, and toss the note back in.  A different note flies out the other side, miraculously not torn to shreds by the massive difference in planetary rotations.", "Par tous les dieux... Vous n'avez pas le temps de vous occuper de ces bêtises. Vous réactivez le Miroir, le resynchronisez avec l'Univers Miroir et renvoyez la note. Une autre note jaillit de l'autre côté, miraculeusement indemne malgré l'énorme différence de rotation planétaire.", "_t")
+t("#LIGHT_BLUE#Mirrorazor shudders as a note falls out from a different timeline!", "#LIGHT_BLUE#O Le miroir tremble lorsqu'une note provenant d'une autre ligne temporelle tombe !", "saySimple")
 t("5 turns after use, mirror yourself across the map (centered around the location you were standing when activated).", "5 tours après utilisation, votre position est inversée sur la carte (centrée sur l'endroit où vous vous trouviez au moment de l'activation)..", "_t")
 t("Razorlock", "Travascie", "entity name")
 t("interlocked steamsaws", "scies à vapeur entrecroisées", "_t")
@@ -1764,39 +1764,39 @@ t([[This intricate set of steamsaws lock together in a nearly indecipherable sys
 They sure seem sharp though.]], [[Cet ensemble complexe de scies à vapeur s'emboîte dans un système quasi indéchiffrable.
 Elles ont l'air sacrément tranchantes, cela dit.]], "_t")
 t("Ramroller", "Scieroule", "entity name")
-t("a... chariot?", "Une... charrette ?", "_t")
-t("\"So we were thinking. You know what's better than saws? Really BIG saws. Unfortunately, no one could lift them. So we came up with an innovative new solution: Mount them on a motorized platform, allowing easy transportation and unparalleled cutting power!\"", "\"Alors on s'est dit : qu'est-ce qui est mieux que des scies ? Des scies VRAIMENT ÉNORMES. Pas de bol, personne n'arrivait à les soulever. On a donc pondu une solution innovante : les monter sur une plateforme motorisée, pour un transport facile et une puissance de coupe inégalée !\"", "_t")
+t("a... chariot?", "Une... charrette ?", "_t")
+t("\"So we were thinking. You know what's better than saws? Really BIG saws. Unfortunately, no one could lift them. So we came up with an innovative new solution: Mount them on a motorized platform, allowing easy transportation and unparalleled cutting power!\"", "\"Alors on s'est dit : qu'est-ce qui est mieux que des scies ? Des scies VRAIMENT ÉNORMES. Pas de bol, personne n'arrivait à les soulever. On a donc pondu une solution innovante : les monter sur une plateforme motorisée, pour un transport facile et une puissance de coupe inégalée !\"", "_t")
 t("Moving builds up a stacking movement speed (caps at 25%) and damage bonus (caps at double). Hitting removes the bonus.", "Se déplacer génère un bonus cumulable de vitesse de mouvement (plafond à 25 %) et de dégâts (plafond au double). Frapper réinitialise le bonus.", "_t")
 t("Overcutter", "Surcoupe", "entity name")
 t("enormous steamsaw", "scie à vapeur énorme", "_t")
 t("Earlier steamsaws were notably not meant to be used with one hand.", "Les premières scies à vapeur n'étaient visiblement pas conçues pour être tenues d'une seule main.", "_t")
 t("Turbocutter", "Turboscie", "entity name")
 t("red striped steamsaw", "scie à vapeur rayée de rouge", "_t")
-t("\"Have you ever thought your steamsaws were just too slow? Well, have I got the thing for you...\"", "\"Vous avez déjà trouvé vos scies à vapeur trop lentes ? Eh bien, j'ai exactement ce qu'il vous faut...\"", "_t")
+t("\"Have you ever thought your steamsaws were just too slow? Well, have I got the thing for you...\"", "\"Vous avez déjà trouvé vos scies à vapeur trop lentes ? Eh bien, j'ai exactement ce qu'il vous faut...\"", "_t")
 t("Increases the speed bonus from Saw Wheels by 25%.", "Augmente le bonus de vitesse des Roues à scie de 25 %.", "_t")
 t("Whipsnap", "Fouett-Scie", "entity name")
 t("spring loaded steamsaw", "scie à vapeur à ressort", "_t")
-t("\"Sick of your pesky enemies hitting you with weapons? Well, with the new spring loaded Whipsnap, you can quickly put a stop to that!\"", "\"Marre que vos ennemis enquiquinants vous frappent avec leurs armes ? Avec le nouveau Fouett-Scie à ressort, vous pouvez rapidement mettre le holà à ça !\"", "_t")
+t("\"Sick of your pesky enemies hitting you with weapons? Well, with the new spring loaded Whipsnap, you can quickly put a stop to that!\"", "\"Marre que vos ennemis enquiquinants vous frappent avec leurs armes ? Avec le nouveau Fouett-Scie à ressort, vous pouvez rapidement mettre le holà à ça !\"", "_t")
 t("Pinwheel", "Scie-Épingle", "entity name")
 t("spike tipped steamsaw", "scie à vapeur hérissée", "_t")
-t("\"Create new, exciting connections in other people's lives, such as between their feet and the floor!\"", "\"Créez de nouvelles connexions palpitantes dans la vie des gens, par exemple entre leurs pieds et le sol !\"", "_t")
+t("\"Create new, exciting connections in other people's lives, such as between their feet and the floor!\"", "\"Créez de nouvelles connexions palpitantes dans la vie des gens, par exemple entre leurs pieds et le sol !\"", "_t")
 t("15% chance to pin the target", "15% de chances d'immobiliser la cible", "_t")
 t("Frostbite", "Givre-Mort", "entity name")
 t("icy steamsaw", "scie à vapeur glaciale", "_t")
 t("Fashioned from magical ice, and perfect for carving ice - especially ice with someone else inside it.", "Façonnée dans une glace magique, parfaite pour sculpter la glace, surtout lorsqu'il y a quelqu'un à l'intérieur.", "_t")
 t("The Lumberator", "Le Bûcheronnator", "entity name")
 t("vined coated steamsaw", "scie à vapeur recouverte de lianes", "_t")
-t("\"Spread the wonders of nature even quicker than ever with this seed injecting steamsaw! Your former enemies will be freshly grown trees before you even know it!\"", "\"Répandez les merveilles de la nature plus vite que jamais avec cette scie à vapeur injectrice de graines ! Vos anciens ennemis seront des arbres tout neufs avant même que vous ne vous en rendiez compte !\"", "_t")
+t("\"Spread the wonders of nature even quicker than ever with this seed injecting steamsaw! Your former enemies will be freshly grown trees before you even know it!\"", "\"Répandez les merveilles de la nature plus vite que jamais avec cette scie à vapeur injectrice de graines ! Vos anciens ennemis seront des arbres tout neufs avant même que vous ne vous en rendiez compte !\"", "_t")
 t("summon a treant (5 turn cooldown)", "invoque un tréant (5 tours de récupération)", "_t")
-t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
-t("Not enough space to invoke!", "Pas assez d'espace pour l'invocation !", "logPlayer")
+t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
+t("Not enough space to invoke!", "Pas assez d'espace pour l'invocation !", "logPlayer")
 t("treant", "tréant", "_t")
 t("A very strong near-sentient tree, which has become hostile to other living things.", "Un arbre doué d'une conscience rudimentaire, devenu hostile envers tout être vivant.", "_t")
 t("Summon", "Invocation", "_t")
 t("Grinder", "Broyeur", "entity name")
 t("bloody steamsaw", "scie à vapeur ensanglantée", "_t")
 t("Originally a kitchen implement used by the giants to saw through tough, frozen carcasses. Something is especially sinister about this example though.", "À l'origine un ustensile de cuisine utilisé par les géants pour scier des carcasses congelées coriaces. Il y a cependant quelque chose de particulièrement sinistre chez ce spécimen.", "_t")
-t("On Taking Damage: Blindside the attacker (range 6).", "En subissant des dégâts : Applique Angle mort à l'attaquant (portée 6).", "_t")
+t("On Taking Damage: Blindside the attacker (range 6).", "En subissant des dégâts : Applique Angle mort à l'attaquant (portée 6).", "_t")
 t("Overclocked Radius", "Rayon Overclocké", "entity name")
 t("distorted steamsaw", "scie à vapeur distordue", "_t")
 t([[Faced with the petty quandaries of 'conventional physics', some mad tinker must have coated this sawblade with a fine sheathe of dilated time to maximize its speed.
@@ -1811,7 +1811,7 @@ t("Heartrend", "Coeur-Brisé", "entity name")
 t([[There is an attached note.
  
 'I've spilt the heartsblood of my work, feeling it pound, like a heart, in my palms.
-Some people just can't let go until they've bled dry.']], [[Une note est attachée :
+Some people just can't let go until they've bled dry.']], [[Une note est attachée :
  
 "J'ai répandu le sang de mon ouvrage, le sentant battre, tel un coeur, au creux de mes mains.
 Certaines personnes ne savent tout simplement pas lâcher prise avant de s'être vidées de leur sang."]], "_t")
@@ -1826,7 +1826,7 @@ His naming skills have not improved.]], "Grushgore le Destructeur fut absolument
 t("deal a melee attack against all other enemies in a circle around you", "effectue une attaque de mêlée contre tous les autres ennemis dans un cercle autour de vous", "_t")
 t("Galen's Flowing Robe", "Robe fluide de Galen", "entity name")
 t("ample robe", "robe ample", "_t")
-t("This robe was worn by the Technomancer Galen, infused with technomancy enchantments it is said to react to techno-spells!", "Cette robe fut portée par le Technomancien Galen ; infusée d'enchantements technomantiques, on dit qu'elle réagit aux sorts technologiques !", "_t")
+t("This robe was worn by the Technomancer Galen, infused with technomancy enchantments it is said to react to techno-spells!", "Cette robe fut portée par le Technomancien Galen ; infusée d'enchantements technomantiques, on dit qu'elle réagit aux sorts technologiques !", "_t")
 t([[20% chance when casting a technomancy spell (or 10% chance when casting a normal spell) to power-up the internal defense circuits of the robe.
 The circuit will do one of:
 #AQUAMARINE#if more than one foe is in melee range#LAST#: teleport away all foes
@@ -1834,19 +1834,19 @@ The circuit will do one of:
 #AQUAMARINE#if below 20 steam#LAST#: supercharge the arcane dynamo to produce 4 more steam per 10 mana spent for 5 turns
 #AQUAMARINE#otherwise#LAST#: reset the cooldown of the spell with the highest remaining cooldown
 ]], [[20% de chances lors du lancement d'un sort technomantique (ou 10% lors d'un sort normal) d'activer les circuits de défense internes de la robe.
-Le circuit effectue l'une des actions suivantes :
-* #AQUAMARINE#Si plusieurs ennemis sont en mêlée#LAST# : téléporte tous les ennemis au loin
-* #AQUAMARINE#Si PV < 50%#LAST# : augmente toutes les résistances de 20% pendant 5 tours
-* #AQUAMARINE#Si Vapeur < 20#LAST# : suralimente la dynamo arcanique pour produire 4 points de vapeur supplémentaires par 10 points de mana dépensés pendant 5 tours
-* #AQUAMARINE#Sinon#LAST# : réinitialise la récupération du sort ayant le plus long délai restant
+Le circuit effectue l'une des actions suivantes :
+* #AQUAMARINE#Si plusieurs ennemis sont en mêlée#LAST# : téléporte tous les ennemis au loin
+* #AQUAMARINE#Si PV < 50%#LAST# : augmente toutes les résistances de 20% pendant 5 tours
+* #AQUAMARINE#Si Vapeur < 20#LAST# : suralimente la dynamo arcanique pour produire 4 points de vapeur supplémentaires par 10 points de mana dépensés pendant 5 tours
+* #AQUAMARINE#Sinon#LAST# : réinitialise la récupération du sort ayant le plus long délai restant
 ]], "_t")
-t("#PURPLE#%s activates and teleports away all nearby creatures!", "#PURPLE#%s s'active et téléporte toutes les créatures proches !", "logSeen")
-t("#PURPLE#%s activates and increases %s's resistances!", "#PURPLE#%s s'active et augmente les résistances de %s !", "logSeen")
-t("#PURPLE#%s activates and increases %s's arcane dynamo power!", "#PURPLE#%s s'active et augmente la puissance de la dynamo arcanique de %s !", "logSeen")
-t("#PURPLE#%s activates and resets %s's %s cooldown!", "#PURPLE#%s s'active et réinitialise la récupération du sort %s de %s !", "logSeen")
+t("#PURPLE#%s activates and teleports away all nearby creatures!", "#PURPLE#%s s'active et téléporte toutes les créatures proches !", "logSeen")
+t("#PURPLE#%s activates and increases %s's resistances!", "#PURPLE#%s s'active et augmente les résistances de %s !", "logSeen")
+t("#PURPLE#%s activates and increases %s's arcane dynamo power!", "#PURPLE#%s s'active et augmente la puissance de la dynamo arcanique de %s !", "logSeen")
+t("#PURPLE#%s activates and resets %s's %s cooldown!", "#PURPLE#%s s'active et réinitialise la récupération du sort %s de %s !", "logSeen")
 t("Galen's Will", "Volonté de Galen", "entity name")
 t("aether-infused steamsaw", "scie à vapeur infusée d'éther", "_t")
-t("Saws made of metal? That is no good for a discerning Technomancer so Galen made a saw out of pure arcane forces!", "Des scies en métal ? Pas assez bien pour un Technomancien exigeant, alors Galen en a forgé une à partir de forces arcaniques pures !", "_t")
+t("Saws made of metal? That is no good for a discerning Technomancer so Galen made a saw out of pure arcane forces!", "Des scies en métal ? Pas assez bien pour un Technomancien exigeant, alors Galen en a forgé une à partir de forces arcaniques pures !", "_t")
 t("Increases the steam your arcane dynamo generate per 10 points of mana by 2.", "Augmente de 2 la vapeur générée par votre dynamo arcanique pour chaque tranche de 10 mana dépensés.", "_t")
 t("Eye of the Lost", "Oeil de l'Égaré", "entity name")
 t("pale mindstar", "étoile d'âme pâle", "_t")
@@ -1855,15 +1855,15 @@ t("reduces mental save", "réduit la sauvegarde mentale", "_t")
 t("see all other beings around you for 5 turns", "permet de voir tous les autres êtres alentour pendant 5 tours", "_t")
 t("Brass Goggles", "Lunettes en Laiton", "entity name")
 t("classy goggles", "lunettes élégantes", "_t")
-t("No self respecting craftsman would be caught without them!", "Aucun artisan digne de ce nom ne se laisserait surprendre sans !", "_t")
+t("No self respecting craftsman would be caught without them!", "Aucun artisan digne de ce nom ne se laisserait surprendre sans !", "_t")
 t("X-Ray Goggles", "Lunettes à Rayons X", "entity name")
 t("pitch black goggles", "lunettes d'un noir d'encre", "_t")
-t("How do these even work?", "Comment ça marche, ce truc ?", "_t")
+t("How do these even work?", "Comment ça marche, ce truc ?", "_t")
 t("see everything. EVERYTHING. For 5 turns, anyway", "voir tout. ABSOLUMENT TOUT. Pendant 5 tours, du moins.", "_t")
 t("Laser Powered Giant Smasher", "Super-Broyeur à Laser", "entity name")
 t("radiant hammer", "marteau rayonnant", "_t")
 t("The Laser Powered Giant Smasher, nicknamed the Gloryhammer. You can feel it vibrating with untold power in your hands.", "L'Écrase-Géant laser, surnommé le \"Marteau de Gloire\". Vous pouvez le sentir vibrer d'une puissance indicible dans vos mains.", "_t")
-t("#PURPLE#You feel the power of the Gloryhammer course through you! It has become fully empowered!", "#PURPLE#Vous sentez la puissance du Marteau de Gloire vous parcourir ! Il est désormais pleinement activé !", "logPlayer")
+t("#PURPLE#You feel the power of the Gloryhammer course through you! It has become fully empowered!", "#PURPLE#Vous sentez la puissance du Marteau de Gloire vous parcourir ! Il est désormais pleinement activé !", "logPlayer")
 -- texte non traduit
 --[==[
 t("Signal", "Signal", "entity name")
@@ -1898,8 +1898,8 @@ t("natural", "naturel", "entity type")
 t("sand", "sable", "entity subtype")
 t("trap", "piège", "_t")
 t("sand pit", "fosse de sable", "entity name")
-t("@Target@ slides into a sand pit!", "@Target@ glisse dans une fosse de sable !", "_t")
-t("%s resists!", "%s résiste !", "logSeen")
+t("@Target@ slides into a sand pit!", "@Target@ glisse dans une fosse de sable !", "_t")
+t("%s resists!", "%s résiste !", "logSeen")
 
 ------------------------------------------------
 section "tome-orcs/data/ingredients.lua"
@@ -1934,7 +1934,7 @@ t("The core wood of a great tree.", "Le coeur de bois d'un arbre majestueux.", "
 section "tome-orcs/data/lore/destructicus.lua"
 
 t("kaltor's shop", "Magasin de Kaltor", "newLore category")
-t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
+t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
 t([[INTRODUCING!
 
 The most powerful, most fearsome, most awesome weapon ever conceived by giants, men, nature, or anything before us:
@@ -1953,9 +1953,9 @@ A MANDATORY addition to your home or airship!
 
 For pricing, please discuss the matter with Kaltor, and then forget about it entirely.  If price is a factor for you, you almost certainly cannot afford DESTRUCTICUS.
 
-#{italic}#(Disclaimer: We are not responsible for any injuries, deaths, or loss of property resulting from improper transport of DESTRUCTICUS.  We are not responsible for determining the proper method of transporting DESTRUCTICUS.  Additional missiles for DESTRUCTICUS are not available.  Accuracy at ranges greater than DESTRUCTICUS' blast radius is not guaranteed.  We are not responsible for any injuries, deaths, or loss of property resulting from DESTRUCTICUS changing direction in mid-flight.)#{normal}#]], [[Voici !
+#{italic}#(Disclaimer: We are not responsible for any injuries, deaths, or loss of property resulting from improper transport of DESTRUCTICUS.  We are not responsible for determining the proper method of transporting DESTRUCTICUS.  Additional missiles for DESTRUCTICUS are not available.  Accuracy at ranges greater than DESTRUCTICUS' blast radius is not guaranteed.  We are not responsible for any injuries, deaths, or loss of property resulting from DESTRUCTICUS changing direction in mid-flight.)#{normal}#]], [[Voici !
 
-L'arme la plus puissante, la plus redoutable et la plus impressionnante jamais créée par des géants, des humains, des nains ou toute autre créature ayant jamais existé :
+L'arme la plus puissante, la plus redoutable et la plus impressionnante jamais créée par des géants, des humains, des nains ou toute autre créature ayant jamais existé :
 
 #{bold}#DESTRUCTICUS, LE DESTRUCTEUR DES CIEUX#{normal}#
 
@@ -1965,13 +1965,13 @@ Se déplace à une vitesse que l'on pourrait qualifier affectueusement d'absurde
 
 Son lancement est si puissant que son utilisateur devra porter une combinaison ignifugée pour se protéger des brûlures dues aux gaz de l'explosion (combinaison non fournie).
 
-Destruction garantie de toute entité autonome sur sa cible ! Orcs ! Dragons ! Golems de la taille d'un village moyen !
+Destruction garantie de toute entité autonome sur sa cible ! Orcs ! Dragons ! Golems de la taille d'un village moyen !
 
-Un ajout indispensable à votre demeure ou à votre vaisseau !
+Un ajout indispensable à votre demeure ou à votre vaisseau !
 
 Quant au prix, parlez-en à Kaltor, puis oubliez-le. Si le prix est un critère important pour vous, le DESTRUCTICUS est presque certainement hors de votre budget.
 
-#{italic}#(Avertissement légal : Nous déclinons toute responsabilité en cas de blessures, de décès ou de dommages matériels résultant d'un transport inadéquat du DESTRUCTICUS. Nous ne sommes pas responsables non plus du choix du mode de transport approprié pour le DESTRUCTICUS. Aucun missile supplémentaire n'est disponible pour le DESTRUCTICUS. La précision au-delà du rayon d'explosion du DESTRUCTICUS n'est pas garantie. Nous déclinons toute responsabilité en cas de blessures, de décès ou de dommages matériels résultant d'une modification de la trajectoire du DESTRUCTICUS après son lancement..#{normal}#]], "_t")
+#{italic}#(Avertissement légal : Nous déclinons toute responsabilité en cas de blessures, de décès ou de dommages matériels résultant d'un transport inadéquat du DESTRUCTICUS. Nous ne sommes pas responsables non plus du choix du mode de transport approprié pour le DESTRUCTICUS. Aucun missile supplémentaire n'est disponible pour le DESTRUCTICUS. La précision au-delà du rayon d'explosion du DESTRUCTICUS n'est pas garantie. Nous déclinons toute responsabilité en cas de blessures, de décès ou de dommages matériels résultant d'une modification de la trajectoire du DESTRUCTICUS après son lancement.)#{normal}#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/dominion-port.lua"
@@ -2003,31 +2003,31 @@ t([[DISCIPLINARY REPORT:
 -First Mate Brakka, failure to keelhaul enough attempted mutineers.  Keelhauled.
 -Captain Bloody-Keel, excessive keelhauling.  Keelhauled twice.
 -Swabbie Grapeshot, improper use of a mop.  Fifty lashes, demotion.
-]], [[RAPPORT DISCIPLINAIRE :
+]], [[RAPPORT DISCIPLINAIRE :
 
-- Blackhorn le Téméraire : vol de quantités personnelles d'absinthe d'Atmos. Vingt coups de fouet.
-- Mousse Grobbo : vol de quantités personnelles de vin Shaloren. Douze coups de fouet.
-- Officier en second Grapeshot : utilisation inappropriée d'un canon. Vingt coups de fouet, rétrogradation.
-- Taroggos : meurtre de l'équipage d'un navire de ravitaillement cible, contre les souhaits du client. Trois coups de fouet. [i]note : paiement reçu dans tous les cas, toutes les marchandises ont été récupérées et livrées comme convenu.[/i]
-- Runty : vol de quantités personnelles de bière naine. Onze coups de fouet.
-- Hamfist : vol de quantités commerciales d'eau-de-vie ogre. Cinquante coups de fouet, retenue sur salaire.
-- Dogchucker l'Invocateur : défiguration d'un autre membre d'équipage. Peine annulée. [i]note : jugé accidentel.[/i]
-- Tidal Torgor : sabordage accidentel d'un navire allié. Mille coups de fouet, sur cinq jours. [i]note : il mériterait d'être passé sous la quille, mais nous avons besoin de tous les aquamanciens possibles ![/i]
-- Lieutenant Grapeshot : utilisation inappropriée d'un canon. Trente coups de fouet, rétrogradation.
-- Lady Laggo : détournement de bénéfices sur la vente de butin. Trente coups de fouet, affectée aux corvées punitives.
-- Shifty : insubordination. Dix coups de fouet.
-- Mousse Grogbreath : nettoyage insuffisant du pont. Perte des privilèges de boisson.
-- Canonnier du Grapeshot : utilisation inappropriée d'un canon. Trente coups de fouet, rétrogradation.
-- Pilgo le Paperassier : réaffectation sur le Grapeshot au poste de canonnier. Trente-cinq coups de fouet. [i]note : ris bien, espèce d'insubordonné de bas étage.[/i]
-- Smokey : usage excessif de feu à bord d'un navire inflammable. Interdiction d'accéder aux soins pour les brûlures subies quand son chapeau prendra feu.
-- Mousse Grogbreath : violation de la perte des privilèges de boisson. Peine annulée. [i]note : la piquette infâme qu'il a trouvée est une punition suffisante.[/i]
-- Sticks : tentative de mutinerie. Passé sous la quille.
-- Crabhide : soutien à une tentative de mutinerie. Passé sous la quille.
-- Pegfist Pogga : refus de signaler une tentative de mutinerie. Passé sous la quille.
-- Canonnier Bilgebloat : fraternisation avec des mutins. Passé sous la quille.
-- Officier en second Brakka : nombre insuffisant de mutins passés sous la quille. Passé sous la quille.
-- Capitaine Bloody-Keel : abus de passage sous la quille. Passé sous la quille, deux fois.
-- Mousse Grapeshot : utilisation inappropriée d'un balai-brosse. Cinquante coups de fouet, rétrogradation.
+- Blackhorn le Téméraire : vol de quantités personnelles d'absinthe d'Atmos. Vingt coups de fouet.
+- Mousse Grobbo : vol de quantités personnelles de vin Shalore. Douze coups de fouet.
+- Officier en second Grapeshot : utilisation inappropriée d'un canon. Vingt coups de fouet, rétrogradation.
+- Taroggos : meurtre de l'équipage d'un navire de ravitaillement cible, contre les souhaits du client. Trois coups de fouet. [i]note : paiement reçu dans tous les cas, toutes les marchandises ont été récupérées et livrées comme convenu.[/i]
+- Runty : vol de quantités personnelles de bière naine. Onze coups de fouet.
+- Hamfist : vol de quantités commerciales d'eau-de-vie ogre. Cinquante coups de fouet, retenue sur salaire.
+- Dogchucker l'Invocateur : défiguration d'un autre membre d'équipage. Peine annulée. [i]note : jugé accidentel.[/i]
+- Tidal Torgor : sabordage accidentel d'un navire allié. Mille coups de fouet, sur cinq jours. [i]note : il mériterait d'être passé sous la quille, mais nous avons besoin de tous les aquamanciens possibles ![/i]
+- Lieutenant Grapeshot : utilisation inappropriée d'un canon. Trente coups de fouet, rétrogradation.
+- Lady Laggo : détournement de bénéfices sur la vente de butin. Trente coups de fouet, affectée aux corvées punitives.
+- Shifty : insubordination. Dix coups de fouet.
+- Mousse Grogbreath : nettoyage insuffisant du pont. Perte des privilèges de boisson.
+- Canonnier Grapeshot : utilisation inappropriée d'un canon. Trente coups de fouet, rétrogradation.
+- Pilgo le Paperassier : réaffectation sur le Grapeshot au poste de canonnier. Trente-cinq coups de fouet. [i]note : ris bien, espèce d'insubordonné de bas étage.[/i]
+- Smokey : usage excessif de feu à bord d'un navire inflammable. Interdiction d'accéder aux soins pour les brûlures subies quand son chapeau prendra feu.
+- Mousse Grogbreath : violation de la perte des privilèges de boisson. Peine annulée. [i]note : la piquette infâme qu'il a trouvée est une punition suffisante.[/i]
+- Sticks : tentative de mutinerie. Passé sous la quille.
+- Crabhide : soutien à une tentative de mutinerie. Passé sous la quille.
+- Pegfist Pogga : refus de signaler une tentative de mutinerie. Passé sous la quille.
+- Canonnier Bilgebloat : fraternisation avec des mutins. Passé sous la quille.
+- Officier en second Brakka : nombre insuffisant de mutins passés sous la quille. Passé sous la quille.
+- Capitaine Bloody-Keel : abus de passage sous la quille. Passé sous la quille, deux fois.
+- Mousse Grapeshot : utilisation inappropriée d'un balai-brosse. Cinquante coups de fouet, rétrogradation.
 ]], "_t")
 t("operations performed", "Opérations effectuées", "_t")
 t([[OPERATIONS PERFORMED:
@@ -2038,13 +2038,13 @@ t([[OPERATIONS PERFORMED:
 
 -Our contacts with the black market of Maj'Eyal and our establishment of a safe trading hub for their activity has continued to be immensely profitable, in addition to providing us an exploitable means of getting objects of our choosing into Maj'Eyal.  "Vapor Trail" has been an eager participant, and we've made a killing off selling Atmos absinthe to the Allied Kingdoms smugglers, as well as selling Elvala wine and brandy to them.  I'll be sending a ship full of our profits (useful metals, alchemical ingredients, slaves) back home on a bi-monthly basis; search the crew to make sure they haven't been lining their pockets, and keelhaul any you catch.
 
--Crew disobedience and morale continues to be something of a problem, despite regular floggings, but we're still retaining enough of them and getting enough use out of them.  That said, feel free to keep sending sentenced criminals our way - they're surprisingly productive as long as we give them enough booze and cheerblossom.]], [[OPÉRATIONS EFFECTUÉES :
+-Crew disobedience and morale continues to be something of a problem, despite regular floggings, but we're still retaining enough of them and getting enough use out of them.  That said, feel free to keep sending sentenced criminals our way - they're surprisingly productive as long as we give them enough booze and cheerblossom.]], [[OPÉRATIONS EFFECTUÉES :
 
-- Grâce aux informations fournies par "Sunny Day", nous avons pu sécuriser un navire de ravitaillement des Royaumes Alliés durant le court laps de temps où il était sans surveillance, sans aucune perte de notre côté. Nous avons techniquement rompu notre accord (Taroggos a été dûment discipliné), mais comme le navire transportait plus de matériaux utiles que prévu, nous avons pu récupérer un stock important d'armes et d'armures de taille troll (ou presque), ainsi que du bois, du mobilier et du petit équipement en stralite facilement refondable et réutilisable, avant de livrer la cargaison promise à "Vapor Trail". Combiné au paiement reçu de "Sunny Day", nous avons réalisé un profit significatif et renforcé nos relations avec "Vapor Trail". (Notre relation avec "Sunny Day" n'a aucune importance ; toute réitération commerciale était improbable.)
+- Grâce aux informations fournies par "Sunny Day", nous avons pu sécuriser un navire de ravitaillement des Royaumes Alliés durant le court laps de temps où il était sans surveillance, sans aucune perte de notre côté. Nous avons techniquement rompu notre accord (Taroggos a été dûment discipliné), mais comme le navire transportait plus de matériaux utiles que prévu, nous avons pu récupérer un stock important d'armes et d'armures de taille troll (ou presque), ainsi que du bois, du mobilier et du petit équipement en stralite facilement refondable et réutilisable, avant de livrer la cargaison promise à "Vapor Trail". Combiné au paiement reçu de "Sunny Day", nous avons réalisé un profit significatif et renforcé nos relations avec "Vapor Trail". (Notre relation avec "Sunny Day" n'a aucune importance ; toute réitération commerciale était improbable.)
 
-- Le dernier cargo que j'ai envoyé au port, celui contenant d'innombrables petites caisses avec l'ordre de les confisquer toutes et de les garder pour instruction ultérieure, contient une caisse remplie de "Vous-Savez-Quoi", reçue en paiement d'un produit transitant via les contrebandiers du Trône de Fer. Cette caisse est étiquetée "47-C". Débarrassez-vous des autres, car elles sont [i]extrêmement[/i] piégées. L'échange avec "Sherry Toll" fut heureusement sans histoire, et les marchandises fournies semblent fonctionnelles. Avec tout le respect que je vous dois, Boss, si cela ne me vaut pas une promotion, qu'est-ce qui le méritera ?
+- Le dernier cargo que j'ai envoyé au port, celui contenant d'innombrables petites caisses avec l'ordre de les confisquer toutes et de les garder pour instruction ultérieure, contient une caisse remplie de "Vous-Savez-Quoi", reçue en paiement d'un produit transitant via les contrebandiers du Trône de Fer. Cette caisse est étiquetée "47-C". Débarrassez-vous des autres, car elles sont [i]extrêmement[/i] piégées. L'échange avec "Sherry Toll" fut heureusement sans histoire, et les marchandises fournies semblent fonctionnelles. Avec tout le respect que je vous dois, Boss, si cela ne me vaut pas une promotion, qu'est-ce qui le méritera ?
 
-- Nos contacts avec le marché noir de Maj'Eyal et l'établissement d'une plaque tournante commerciale sûre pour leurs activités restent immensément profitables, tout en nous offrant un moyen détourné d'introduire les objets de notre choix dans Maj'Eyal. "Vapor Trail" a été un participant enthousiaste, et nous avons fait fortune en vendant de l'absinthe d'Atmos aux contrebandiers des Royaumes Alliés, ainsi que du vin et du brandy d'Elvala. J'enverrai un navire rempli de nos profits (métaux utiles, ingrédients alchimiques, esclaves) au port tous les deux mois ; fouillez l'équipage pour vous assurer qu'ils n'ont pas fait main basse sur la marchandise, et passez quiconque se fait prendre sous la quille.
+- Nos contacts avec le marché noir de Maj'Eyal et l'établissement d'une plaque tournante commerciale sûre pour leurs activités restent immensément profitables, tout en nous offrant un moyen détourné d'introduire les objets de notre choix dans Maj'Eyal. "Vapor Trail" a été un participant enthousiaste, et nous avons fait fortune en vendant de l'absinthe d'Atmos aux contrebandiers des Royaumes Alliés, ainsi que du vin et du brandy d'Elvala. J'enverrai un navire rempli de nos profits (métaux utiles, ingrédients alchimiques, esclaves) au port tous les deux mois ; fouillez l'équipage pour vous assurer qu'ils n'ont pas fait main basse sur la marchandise, et passez quiconque se fait prendre sous la quille.
 
 - La désobéissance et le moral de l'équipage restent problématiques, malgré les séances de fouet régulières, mais nous en conservons suffisamment et nous en tirons un bon rendement. Cela dit, n'hésitez pas à continuer à nous envoyer des condamnés — ils sont étonnamment productifs tant que nous leur fournissons suffisamment d'alcool et de pétales de bonheur.]], "_t")
 t("overall analysis", "Analyse globale", "_t")
@@ -2054,13 +2054,13 @@ Boss, if there's one thing I can say, it's that you didn't make a mistake by par
 
 As per your orders, we've restricted most of our intervention to sabotaging the Allied Kingdoms, but I wonder if some amount of focus on the orcs would be helpful.  A band of them has recently emerged from the Clork Peninsula, victorious over Sun Paladins and Atmos alike; we've lost contact with "Sunny Day," and "Vapor Trail" has kept exports to a minimum for fear of detection.  If we don't do something about this soon, they may become a bigger obstacle than the Allied Kingdoms.
 
-I await your reply - and more dried meat, my crew loves the stuff and these smugglers can't be arsed to bring us something so mundane.]], [[ANALYSE GLOBALE :
+I await your reply - and more dried meat, my crew loves the stuff and these smugglers can't be arsed to bring us something so mundane.]], [[ANALYSE GLOBALE :
 
 Boss, s'il y a une chose que je peux dire, c'est que vous n'avez pas fait d'erreur en nous graciant, mon équipage et moi. Les matériaux que j'ai renvoyés au port ont certainement été inestimables pour nos préparatifs, et dès que l'état-major décidera de lancer l'invasion, je pourrai commencer à couper les alcools et pétales de bonheur sortants avec des potions à effet retardé de votre choix. Cela paralysera les Royaumes Alliés de l'intérieur, en déclenchant une peste ou en transformant le moindre petit délinquant en fou furieux berserker. Au pire, le "Vous-Savez-Quoi" sera [i]très[/i] utile quand les choses tourneront mal.
 
-Conformément à vos ordres, nous avons limité la plupart de nos interventions au sabotage des Royaumes Alliés, mais je me demande si un peu d'attention portée aux orcs ne serait pas profitable. Une bande d'entre eux a récemment émergé de la péninsule de Clork, victorieuse aussi bien des Paladins Solaire que d'Atmos ; nous avons perdu le contact avec "Sunny Day", et "Vapor Trail" a réduit les exportations au minimum par peur d'être repéré. Si nous ne faisons rien à ce sujet rapidement, ils pourraient devenir un obstacle plus important que les Royaumes Alliés.
+Conformément à vos ordres, nous avons limité la plupart de nos interventions au sabotage des Royaumes Alliés, mais je me demande si un peu d'attention portée aux orcs ne serait pas profitable. Une bande d'entre eux a récemment émergé de la péninsule de Clork, victorieuse aussi bien des Paladins Solaires que d'Atmos ; nous avons perdu le contact avec "Sunny Day", et "Vapor Trail" a réduit les exportations au minimum par peur d'être repéré. Si nous ne faisons rien à ce sujet rapidement, ils pourraient devenir un obstacle plus important que les Royaumes Alliés.
 
-J'attends votre réponse — ainsi que plus de viande séchée ; mon équipage adore ça, et ces contrebandiers ont la flemme de nous apporter des produits aussi banals.]], "_t")
+J'attends votre réponse — ainsi que plus de viande séchée ; mon équipage adore ça, et ces contrebandiers ont la flemme de nous apporter des produits aussi banals.]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/emporium.lua"
@@ -2080,20 +2080,20 @@ ALSO EFFECTIVE FOR: Headaches, nausea, ennui, fatigue, aches and pains, and gene
  
 #{italic}#[A disclaimer occupies the bottom margin of the poster, in print so small you doubt the giants would be able to read it.]#{normal}#
  
-WARNING: This product has been determined by the Council of Health Authority to be correlated with the following conditions: Inverse vertigo, increased hair flammability, non-vaporous sweating, night terrors, liver dysphoria, headaches, miner's lung, brainlock, day terrors, mitosis, visions of a great butchered being, miner's elbow, skeletal emancipation, gastrointestinal infamy, brittle kidney, pinaciphobia, decreased global speed, teleportitis, miner's tongue, merged nostrils, an ancient and foul curse, lowered steam pressure, fat burning (literal), ocular feathering, Orcish body odor, arcane disruption, gravity loss, bloodlock, malfeasance, rectal carpeting, nihilism, mid-evening terrors, knee rust, and minor clogging of the pores.]], [[#{bold}#FINI LES BOUCHONS !#{normal}#
-Si vos évents à vapeur vous font souffrir, offrez-vous :
+WARNING: This product has been determined by the Council of Health Authority to be correlated with the following conditions: Inverse vertigo, increased hair flammability, non-vaporous sweating, night terrors, liver dysphoria, headaches, miner's lung, brainlock, day terrors, mitosis, visions of a great butchered being, miner's elbow, skeletal emancipation, gastrointestinal infamy, brittle kidney, pinaciphobia, decreased global speed, teleportitis, miner's tongue, merged nostrils, an ancient and foul curse, lowered steam pressure, fat burning (literal), ocular feathering, Orcish body odor, arcane disruption, gravity loss, bloodlock, malfeasance, rectal carpeting, nihilism, mid-evening terrors, knee rust, and minor clogging of the pores.]], [[#{bold}#FINI LES BOUCHONS !#{normal}#
+Si vos évents à vapeur vous font souffrir, offrez-vous :
  
-#{italic}#[Une illustration montre une bouteille en verre rectangulaire, étiquetée "BREUVAAGE DÉBOUCHEUR DU DR RAGLUK".]#{normal}#
+#{italic}#[Une illustration montre une bouteille en verre rectangulaire, étiquetée "BREUVAGE DÉBOUCHEUR DU DR RAGLUK".]#{normal}#
  
 FABRIQUÉ AVEC AMOUR, SOIN ET LES MINÉRAUX LES PLUS PURS DE LA CARRIÈRE DE VAPEUR
  
-Un seul bouchon nettoiera vos pores, évacuant les toxines avec la vapeur !
+Un seul bouchon nettoiera vos pores, évacuant les toxines avec la vapeur !
  
-AUSSI EFFICACE CONTRE : Maux de tête, nausées, ennui, fatigue, douleurs diverses et mal-être général !
+AUSSI EFFICACE CONTRE : Maux de tête, nausées, ennui, fatigue, douleurs diverses et mal-être général !
  
 #{italic}#[Une clause de non-responsabilité occupe la marge inférieure de l'affiche, en caractères si minuscules que vous doutez qu'un géant puisse les lire.]#{normal}#
  
-ATTENTION : Le Conseil de l'Autorité Sanitaire a établi une corrélation entre ce produit et les affections suivantes : Vertige inversé, inflammabilité capillaire accrue, sudation non-vaporeuse, terreurs nocturnes, dysphorie hépatique, maux de tête, poumon de mineur, verrouillage cérébral, terreurs diurnes, mitose, visions d'un grand être dépecé, coude de mineur, émancipation squelettique, infamie gastro-intestinale, rein fragile, pinaciphobie, vitesse globale réduite, téléportite, langue de mineur, narines fusionnées, malédiction ancienne et immonde, baisse de pression de vapeur, combustion de graisse (littérale), plumage oculaire, odeur corporelle d'orc, perturbation arcanique, perte de gravité, blocage sanguin, malfaisance, tapis rectal, nihilisme, terreurs vespérales, rouille du genou et colmatage mineur des pores.]], "_t")
+ATTENTION : Le Conseil de l'Autorité Sanitaire a établi une corrélation entre ce produit et les affections suivantes : Vertige inversé, inflammabilité capillaire accrue, sudation non-vaporeuse, terreurs nocturnes, dysphorie hépatique, maux de tête, poumon de mineur, verrouillage cérébral, terreurs diurnes, mitose, visions d'un grand être dépecé, coude de mineur, émancipation squelettique, infamie gastro-intestinale, rein fragile, pinaciphobie, vitesse globale réduite, téléportite, langue de mineur, narines fusionnées, malédiction ancienne et immonde, baisse de pression de vapeur, combustion de graisse (littérale), plumage oculaire, odeur corporelle d'orc, perturbation arcanique, perte de gravité, blocage sanguin, malfaisance, tapis rectal, nihilisme, terreurs vespérales, rouille du genou et colmatage mineur des pores.]], "_t")
 t("tattered poster", "Affiche en lambeaux", "_t")
 t([[CLOSING SALE
 for
@@ -2105,7 +2105,7 @@ Even if you have no fear of the orcish tribes, ritch swarms, and other assorted 
 des
 ARMES À FEU, ARMURES ET AUTRES FOUTAISES MARTIALES DE KALTOR
  
-C'est le coeur lourd que j'annonce la fermeture. Après vingt ans de service, je ferme boutique - les gens de la Tribu Atmos préfèrent confier leur sécurité à la Garde, et la Garde préfère conserver ses vieilles pétoires plutôt que d'acheter des merveilles comme le #{italic}#BRILLANT EXPULSEUR D'ORCS AUTO-CHARGEUR#{normal}# (30 pièces d'or seulement !), ou la #{italic}#COMBINAISON DE COMBAT RENFORCÉE À PRESSION ET ANTI-TRANCHAGE#{normal}# (450 pièces d'or !). J'ai même proposé des options à prix réduit comme la #{italic}#PTITE SURPRISE#{normal}# (15 pièces d'or !), mais la ville n'en a pas voulu. Apparemment, mes services et mon génie sont de trop.
+C'est le coeur lourd que j'annonce la fermeture. Après vingt ans de service, je ferme boutique - les gens de la Tribu Atmos préfèrent confier leur sécurité à la Garde, et la Garde préfère conserver ses vieilles pétoires plutôt que d'acheter des merveilles comme le #{italic}#BRILLANT EXPULSEUR D'ORCS AUTO-CHARGEUR#{normal}# (30 pièces d'or seulement !), ou la #{italic}#COMBINAISON DE COMBAT RENFORCÉE À PRESSION ET ANTI-TRANCHAGE#{normal}# (450 pièces d'or !). J'ai même proposé des options à prix réduit comme la #{italic}#PTITE SURPRISE#{normal}# (15 pièces d'or !), mais la ville n'en a pas voulu. Apparemment, mes services et mon génie sont de trop.
  
 Même si vous ne craignez pas les tribus orcs, les essaims de ritchs et autres menaces qui rôdent juste devant nos murs, achetez mes articles. Ce sont des objets d'artisanat magnifiques, qui feraient d'excellentes décorations de bureau ou (si on les désarme) des jouets pour enfants. Au moins, vous empêcherez un artisan autrefois fier de devoir mendier dans la rue.]], "_t")
 t("ornately-painted poster", "Affiche richement décorée", "_t")
@@ -2144,22 +2144,22 @@ As per our previous announcements, the geothermal vents of the Steam Quarry have
 
 -Do NOT pressurize tanks from the tap and sell them to others!  This is a violation of Council law, punishable by a fine of up to 3,000 gold and up to four years in prison, per tank.
 
-Thank you for helping ensure we ALL have power, while we work on curing this shortage!]], [[#{bold}#MAINTENEZ LA PRESSION !#{normal}#
+Thank you for helping ensure we ALL have power, while we work on curing this shortage!]], [[#{bold}#MAINTENEZ LA PRESSION !#{normal}#
 #{italic}#Une annonce sur la consommation d'énergie, financée par le Conseil de l'Autorité Géothermique#{normal}#
 
-Comme annoncé précédemment, le débit des évents géothermiques de la Carrière de Vapeur commence à faiblir. Tandis que nos géologues et nos militaires étudient toutes les options pour trouver de nouveaux évents, nous avons besoin de VOTRE coopération pour éviter l'assèchement des conduites ! Voici comment vous pouvez aider :
+Comme annoncé précédemment, le débit des évents géothermiques de la Carrière de Vapeur commence à faiblir. Tandis que nos géologues et nos militaires étudient toutes les options pour trouver de nouveaux évents, nous avons besoin de VOTRE coopération pour éviter l'assèchement des conduites ! Voici comment vous pouvez aider :
 
 - Cuisinez à l'ancienne - magie de feu ou cuisinière à bois. Les vaporisateurs, bien que pratiques, sont TRÈS inefficaces. Pour un manuel gratuit de recettes délicieuses pour cuisinière conventionnelle ou pyromancienne, passez aux bureaux du Conseil de l'Autorité Géothermique.
 
-- N'oubliez pas d'éteindre vos appareils ! On estime que 5% de notre consommation d'énergie provient de machines à laver, moulins, carrousels et éclairages laissés branchés inutilement. Quand vous avez fini, assurez-vous que l'appareil est désactivé ; pour être sûr, nos experts recommandent de fermer la vanne, de débrancher l'appareil et de placer un bouchon sur le tuyau.
+- N'oubliez pas d'éteindre vos appareils ! On estime que 5% de notre consommation d'énergie provient de machines à laver, moulins, carrousels et éclairages laissés branchés inutilement. Quand vous avez fini, assurez-vous que l'appareil est désactivé ; pour être sûr, nos experts recommandent de fermer la vanne, de débrancher l'appareil et de placer un bouchon sur le tuyau.
 
-- Faites vérifier vos tuyaux régulièrement. Les vannes qui fuient consomment une pression énorme ; les inspections sont obligatoires tous les trois ans, mais des contrôles gratuits sont disponibles tous les six mois. Le volontariat peut réduire drastiquement votre consommation et vos factures.
+- Faites vérifier vos tuyaux régulièrement. Les vannes qui fuient consomment une pression énorme ; les inspections sont obligatoires tous les trois ans, mais des contrôles gratuits sont disponibles tous les six mois. Le volontariat peut réduire drastiquement votre consommation et vos factures.
 
-- Utilisez votre propre vapeur ! Avec de l'exercice et un régime adapté, vous pouvez générer votre propre énergie via une combinaison de collecte, et brancher les réservoirs pressurisés sur vos vannes d'admission pour réduire la ponction sur le système géothermique de 40%. Les toniques débouchants à court terme peuvent aider, mais l'usage à long terme est déconseillé.
+- Utilisez votre propre vapeur ! Avec de l'exercice et un régime adapté, vous pouvez générer votre propre énergie via une combinaison de collecte, et brancher les réservoirs pressurisés sur vos vannes d'admission pour réduire la ponction sur le système géothermique de 40%. Les toniques débouchants à court terme peuvent aider, mais l'usage à long terme est déconseillé.
 
-- NE pressurisez PAS de réservoirs depuis le robinet pour les revendre ! C'est une violation de la loi du Conseil, passible d'une amende de 3 000 pièces d'or et quatre ans de prison par réservoir.
+- NE pressurisez PAS de réservoirs depuis le robinet pour les revendre ! C'est une violation de la loi du Conseil, passible d'une amende de 3 000 pièces d'or et quatre ans de prison par réservoir.
 
-Merci d'assurer l'énergie pour TOUS pendant que nous résolvons cette pénurie !]], "_t")
+Merci d'assurer l'énergie pour TOUS pendant que nous résolvons cette pénurie !]], "_t")
 t("hastily-written poster", "Affiche écrite à la hâte", "_t")
 t([[KALTOR's FIREARMS, ARMOR, AND OTHER MARTIAL SUNDRIES
 is
@@ -2178,17 +2178,17 @@ I'm sure you have your doubts as to the efficacy of my lovingly-made armaments; 
 #{italic}#[An address is listed at the bottom of this poster.  You could attempt to raid this store, if you wanted, but the owner's armed to the teeth - it's unlikely it'll be worth the risk.]#{normal}#
 ]], [[ARMES À FEU, ARMURES ET AUTRES FOUTAISES MARTIALES DE KALTOR
 est
-À NOUVEAU OUVERT !
+À NOUVEAU OUVERT !
  
-Les hordes orcs sont sur nous ! Bien que je ne sois pas du genre à fanfaronner, je me dois de dire :
+Les hordes orcs sont sur nous ! Bien que je ne sois pas du genre à fanfaronner, je me dois de dire :
  
 #{bold}#JE VOUS L'AVAIS BIEN DIT, BANDE D'INGRATS#{normal}#
  
-Voyez-vous l'utilité de mes merveilleux appareils de défense MAINTENANT ? Comprenez-vous pourquoi j'ai travaillé si dur pour créer ces engins exquis qui auraient pu sauver tant de vies, si seulement vous aviez accepté de payer une fraction de leur valeur ? La GARDE MUNICIPALE INUTILE voit-elle enfin pourquoi elle aurait dû acheter mes modèles améliorés, comme le #{italic}#BRILLANT EXPULSEUR D'ORCS AUTO-CHARGEUR#{normal}# (600 pièces d'or ! Achetez-le ! Protégez votre famille !) au lieu d'abuser de mon artisanat pour faire durer ma production originale pendant dix ans ?
+Voyez-vous l'utilité de mes merveilleux appareils de défense MAINTENANT ? Comprenez-vous pourquoi j'ai travaillé si dur pour créer ces engins exquis qui auraient pu sauver tant de vies, si seulement vous aviez accepté de payer une fraction de leur valeur ? La GARDE MUNICIPALE INUTILE voit-elle enfin pourquoi elle aurait dû acheter mes modèles améliorés, comme le #{italic}#BRILLANT EXPULSEUR D'ORCS AUTO-CHARGEUR#{normal}# (600 pièces d'or ! Achetez-le ! Protégez votre famille !) au lieu d'abuser de mon artisanat pour faire durer ma production originale pendant dix ans ?
  
-Ne faites pas la même erreur deux fois ! Achetez la #{italic}#PTITE SURPRISE#{normal}# pour 150 pièces d'or ! Quoi ? Trop cher ? Fallait acheter quand j'en fabriquais ! Vous ne voulez pas vous faire éventrer par un sauvage à peau verte ? Mon ancien prix pour la #{italic}#COMBINAISON DE COMBAT RENFORCÉE À PRESSION ET ANTI-TRANCHAGE#{normal}# était une aubaine à 700 pièces d'or - si vous en voulez une maintenant, je suppose que votre vie vaut bien 3800 pièces d'or. Elle utilise votre propre vapeur pour actionner des moteurs miniatures dans les articulations, offrant une fortitude et une mobilité inégalées ; garanti pour vous protéger de TOUT ce que ces sauvages peuvent vous infliger, sans vous ralentir ! Vous voyez tous ces gardes morts autour ? Ils ne portent PAS de #{italic}#COMBINAISON DE COMBAT RENFORCÉE#{normal}#, malgré mes recommandations désespérées ! Ne finissez pas comme eux !
+Ne faites pas la même erreur deux fois ! Achetez la #{italic}#PTITE SURPRISE#{normal}# pour 150 pièces d'or ! Quoi ? Trop cher ? Fallait acheter quand j'en fabriquais ! Vous ne voulez pas vous faire éventrer par un sauvage à peau verte ? Mon ancien prix pour la #{italic}#COMBINAISON DE COMBAT RENFORCÉE À PRESSION ET ANTI-TRANCHAGE#{normal}# était une aubaine à 700 pièces d'or - si vous en voulez une maintenant, je suppose que votre vie vaut bien 3800 pièces d'or. Elle utilise votre propre vapeur pour actionner des moteurs miniatures dans les articulations, offrant une fortitude et une mobilité inégalées ; garanti pour vous protéger de TOUT ce que ces sauvages peuvent vous infliger, sans vous ralentir ! Vous voyez tous ces gardes morts autour ? Ils ne portent PAS de #{italic}#COMBINAISON DE COMBAT RENFORCÉE#{normal}#, malgré mes recommandations désespérées ! Ne finissez pas comme eux !
  
-Vous doutez de l'efficacité de mes armements faits avec amour ? Pour une démonstration gratuite, essayez de venir les prendre par la force. Je vous mets au défi - et cela inclut la Garde municipale, si jamais elle a des idées de saisie pour le "bien public". Le public a creusé sa propre tombe, je ne vais pas l'en sortir par charité ; après tout, ils ne m'en ont jamais offert par le passé.
+Vous doutez de l'efficacité de mes armements faits avec amour ? Pour une démonstration gratuite, essayez de venir les prendre par la force. Je vous mets au défi - et cela inclut la Garde municipale, si jamais elle a des idées de saisie pour le "bien public". Le public a creusé sa propre tombe, je ne vais pas l'en sortir par charité ; après tout, ils ne m'en ont jamais offert par le passé.
  
 #{italic}#[Une adresse figure en bas de l'affiche. Vous pourriez tenter un raid sur ce magasin, mais le propriétaire est armé jusqu'aux dents - ça n'en vaut probablement pas la peine.]#{normal}#
 ]], "_t")
@@ -2206,11 +2206,11 @@ t([["...thing on? Okay, good. This is Haze Commander Parmor of the Geothermal Ex
 
 #{italic}#(The door closes.)#{normal}#
 
-"...Yeah, Councillor Tantalos is getting his tea as soon as he can un-kick the hornet's nest that got us into this chaos.  Moving on...  departure was on time, projected journey to the Loyalist's last known position is underway, making a tunnel there from right under the palace.  All systems functioning, except for the tea-maker, and I can't give a slag about that.  End log."]], [["...marche ? Bon, très bien. Ici la Commandante de la Brume Parmor de la Taupe Exploratoire Géothermique, en mission pour..." Elle soupire. "Trouver le Loyaliste et organiser notre transport en lieu sûr jusqu'à son refuge, en lui proposant les termes de notre ancien accord." Ce qui, en langage du Conseil, veut dire "fuir de terreur vers la seule chose capable de nous tirer de ce pétrin, et emmener l'Oeil avec nous." Personnellement, je n'ai aucune envie de remettre notre sort entre les mains d'un cinglé qui vit sous terre et... Grommellements indistincts. "...même pas mon foutu travail, je ne me suis pas engagée pour servir de valet à un politicien--"
+"...Yeah, Councillor Tantalos is getting his tea as soon as he can un-kick the hornet's nest that got us into this chaos.  Moving on...  departure was on time, projected journey to the Loyalist's last known position is underway, making a tunnel there from right under the palace.  All systems functioning, except for the tea-maker, and I can't give a slag about that.  End log."]], [["...marche ? Bon, très bien. Ici la Commandante de la Brume Parmor de la Taupe Exploratoire Géothermique, en mission pour..." Elle soupire. "Trouver le Loyaliste et organiser notre transport en lieu sûr jusqu'à son refuge, en lui proposant les termes de notre ancien accord." Ce qui, en langage du Conseil, veut dire "fuir de terreur vers la seule chose capable de nous tirer de ce pétrin, et emmener l'Oeil avec nous." Personnellement, je n'ai aucune envie de remettre notre sort entre les mains d'un cinglé qui vit sous terre et... Grommellements indistincts. "...même pas mon foutu travail, je ne me suis pas engagée pour servir de valet à un politicien--"
 
 #{italic}#(Vous entendez une porte s'ouvrir, puis une autre voix se fait entendre.)#{normal}#
 
-"Capitaine, la machine à thé ne fonctionne plus ! Faites-moi régler ça, et vite !"
+"Capitaine, la machine à thé ne fonctionne plus ! Faites-moi régler ça, et vite !"
 
 #{italic}#(La porte se referme.)#{normal}#
 
@@ -2233,15 +2233,15 @@ t([["...for posterity!  Let's make sure future generations can hear the moments 
 "AMAKTHEL WILL REWARD YOU FOR YOUR SERVICE AS YOU DESERVE." More crashing.  "YOU SHALL BE BLESSED WITH A BETTER NEW FORM.  A BETTER NEW MIND.  ALL YOUR PEOPLE ARE WELCOME TO..."
 
 #{italic}#(You hear Parmor's voice again.)#{normal}#  "Slag it, RUN!  Grab everything and--"  (The recording ends.)
-]], [["...pour la postérité ! Assurons-nous que les générations futures puissent entendre les moments où l'Histoire s'écrit !" Vous entendez de nouveau la voix du Conseiller Tantalos... puis vous entendez une voix très étrange, d'une clarté troublante. Même diffusée par l'appareil, elle semble venir de l'intérieur de votre propre tête.#{normal}#
+]], [["...pour la postérité ! Assurons-nous que les générations futures puissent entendre les moments où l'Histoire s'écrit !" Vous entendez de nouveau la voix du Conseiller Tantalos... puis vous entendez une voix très étrange, d'une clarté troublante. Même diffusée par l'appareil, elle semble venir de l'intérieur de votre propre tête.#{normal}#
 
-"Oui, oui, bonne idée. C'est un jour important, pour nous deux - non, pour Eyal... Vous avez donc apporté ce que j'ai demandé il y a si longtemps ?"
+"Oui, oui, bonne idée. C'est un jour important, pour nous deux - non, pour Eyal... Vous avez donc apporté ce que j'ai demandé il y a si longtemps ?"
 
-"Bien sûr ! C'est juste-- amenez le chariot par ici !" (Cliquetis et grincements.) "Ouvrez-le, si vous le souhaitez."
+"Bien sûr ! C'est juste-- amenez le chariot par ici !" (Cliquetis et grincements.) "Ouvrez-le, si vous le souhaitez."
 
-"Inutile. Je sens sa puissance, si familière et pourtant si nouvelle... Ce ne peut être que l'Oeil d'Amakthel en personne ! Il est magnifique, et tous connaîtront sa beauté..."
+"Inutile. Je sens sa puissance, si familière et pourtant si nouvelle... Ce ne peut être que l'Oeil d'Amakthel en personne ! Il est magnifique, et tous connaîtront sa beauté..."
 
-"Euh... splendide, j'imagine ! C'est le début d'un long et beau partenariat entre les Atmos et... votre peuple ! Dois-je remonter leur dire que nous sommes prêts à les accueillir, et que vous êtes prêt à vous occuper de la situation avec les Orcs ? Ils sont, euh, plutôt impatients de descendre ici--"
+"Euh... splendide, j'imagine ! C'est le début d'un long et beau partenariat entre les Atmos et... votre peuple ! Dois-je remonter leur dire que nous sommes prêts à les accueillir, et que vous êtes prêt à vous occuper de la situation avec les Orcs ? Ils sont, euh, plutôt impatients de descendre ici--"
 
 "ALLEZ, MON HÉRAUT. DITES-LEUR QUE TOUS SONT LES BIENVENUS."
 
@@ -2249,19 +2249,19 @@ t([["...for posterity!  Let's make sure future generations can hear the moments 
 
 "AMAKTHEL VOUS RÉCOMPENSERA POUR VOTRE SERVICE COMME VOUS LE MÉRITEZ." Encore des fracas. "VOUS SEREZ BÉNI D'UNE FORME NOUVELLE ET MEILLEURE. D'UN ESPRIT NOUVEAU ET MEILLEUR. TOUT VOTRE PEUPLE EST LE BIENVENU POUR..."
 
-#{italic}#(Vous entendez de nouveau la voix de Parmor.)#{normal}# "Bon sang de scorie, COUREZ ! Prenez tout et--" (L'enregistrement s'arrête.)
+#{italic}#(Vous entendez de nouveau la voix de Parmor.)#{normal}# "Bon sang de scorie, COUREZ ! Prenez tout et--" (L'enregistrement s'arrête.)
 ]], "_t")
 t("strange black disk (3)", "Étrange disque noir (3)", "_t")
 t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sounds of struggling and bludgeoning, swords slicing through flesh, steamguns being fired, and shouts of pain from giant and horror alike.  Parmor sounds panicked.)#{normal}#
 
-"Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#(Vous entendez un grondement mécanique assourdissant ; au loin, vous entendez des bruits de lutte et de coups assénés, d'épées tranchant la chair, de fusils à vapeur qui tirent, et des cris de douleur poussés aussi bien par des géants que par des horreurs. Parmor semble paniquée.)#{normal}#
+"Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#(Vous entendez un grondement mécanique assourdissant ; au loin, vous entendez des bruits de lutte et de coups assénés, d'épées tranchant la chair, de pistolets à vapeur qui tirent, et des cris de douleur poussés aussi bien par des géants que par des horreurs. Parmor semble paniquée.)#{normal}#
 
-"Mayday, mayday, on se tire ! Tantalos est perdu, et on ne retourne PAS le chercher ! Oubliez le tunnel vers le Palais des Fumées, oubliez le Conseil tout entier, on s'éloigne d'ici le plus possible--" Sifflement strident. "MÈRE DE--!" Grognements, bruits d'écrasement, entailles. "Pied au plancher jusqu'au foutu Mur Solaire, on prend le premier portail lointain hors de ce continent, que ces petiots le veuillent ou non ! On dira que c'est de la trahison, de la mutinerie, peu importe, mais si le Conseil entend ça, ALLEZ VOUS FAIRE VOIR PAR VOS ORIFICES À VAPEUR, ON PRÉFÈRE VIVRE ! Altitude en hausse, surface en approche, ici C.B. Parmor qui signe--"]], "_t")
+"Mayday, mayday, on se tire ! Tantalos est perdu, et on ne retourne PAS le chercher ! Oubliez le tunnel vers le Palais des Fumées, oubliez le Conseil tout entier, on s'éloigne d'ici le plus possible--" Sifflement strident. "MÈRE DE-- !" Grognements, bruits d'écrasement, entailles. "Pied au plancher jusqu'au foutu Mur Solaire, on prend le premier portail lointain hors de ce continent, que ces petiots le veuillent ou non ! On dira que c'est de la trahison, de la mutinerie, peu importe, mais si le Conseil entend ça, ALLEZ VOUS FAIRE VOIR PAR VOS ORIFICES À VAPEUR, ON PRÉFÈRE VIVRE ! Altitude en hausse, surface en approche, ici C.B. Parmor qui signe--"]], "_t")
 t("erratic scribblings", "Griffonnages erratiques", "_t")
 t("why is it down there why is it ANYWHERE", "pourquoi est-ce en bas pourquoi est-ce QUELQUE PART", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "Si quelqu'un trouve ceci, dites aux frères Jarsovi que leur père les aim", "_t")
 t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "Trop nombreux. Impossible de faire remonter d'autres Atmos à bord, trop risqué, impossible de les distinguer des autres. J'espère qu'on a assez de carburant pour atteindre la surface.", "_t")
-t("What have we done...  why didn't I stop it?", "Qu'avons-nous fait... pourquoi ne l'ai-je pas arrêté ?", "_t")
+t("What have we done...  why didn't I stop it?", "Qu'avons-nous fait... pourquoi ne l'ai-je pas arrêté ?", "_t")
 t("nothing living should have that many", "rien de vivant ne devrait en avoir autant", "_t")
 t("so that's what it looks like.  what THEY look like.  now I see why so many depictions were destroyed", "voilà donc à quoi ça ressemble, à quoi ILS ressemblent. maintenant je comprends pourquoi tant de représentations ont été détruites", "_t")
 
@@ -2297,20 +2297,20 @@ From: Administrator Quellop#{normal}#
 I'm sorry, but we can't really afford that, as the budget for amenities and luxuries is stretched pretty thin here as-is. Please try to keep your requests limited to necessities - even with Last Hope's merchants competing on price, the security over by the farportal means it's still not cheap to get things here.
 
 Regretfully,
-Administrator Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+Administrator Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
-Je suis heureux de voir que vous et vos disciples êtes bien arrivés ! J'espère que vous vous installez correctement ; merci d'être venus, et transmettez mes remerciements aux diplomates d'Elvala pour vous avoir amenés ici dans des délais aussi courts. J'espère que c'est le premier pas pour que votre peuple - vous, les Ogres, bien sûr, mais aussi les Shaloréens qui vous ont envoyés ici - rejoigne les forces des Royaumes Alliés.
+Je suis heureux de voir que vous et vos disciples êtes bien arrivés ! J'espère que vous vous installez correctement ; merci d'être venus, et transmettez mes remerciements aux diplomates d'Elvala pour vous avoir amenés ici dans des délais aussi courts. J'espère que c'est le premier pas pour que votre peuple - vous, les Ogres, bien sûr, mais aussi les Shaloréens qui vous ont envoyés ici - rejoigne les forces des Royaumes Alliés.
 
-Il n'y a aucun Zigurante ici, en Extrême Orient, et les orcs de ce camp se sont montrés dociles jusqu'à présent, grâce aux illusions élaborées de Barment. C'est la façon la plus humaine de les traiter que nous ayons trouvée - nous espérons que son influence aura à terme un effet apaisant permanent sur eux, mais en attendant, ils sont heureux et dociles dans leur petit monde de rêve. Tout ce que vous avez à faire, c'est de vous protéger contre les éventuels retardataires qui rôderaient hors des murs pour libérer leurs semblables, et de patrouiller dans les couloirs pour vous assurer que tout orc parvenu à se défaire des illusions soit rapidement appréhendé et maîtrisé. Ce devrait être un travail plutôt facile - mais si vous avez besoin d'une aide ou de provisions particulières, faites-le-moi savoir et je ferai de mon mieux !
+Il n'y a aucun Zigurante ici, en Extrême Orient, et les orcs de ce camp se sont montrés dociles jusqu'à présent, grâce aux illusions élaborées de Barment. C'est la façon la plus humaine de les traiter que nous ayons trouvée - nous espérons que son influence aura à terme un effet apaisant permanent sur eux, mais en attendant, ils sont heureux et dociles dans leur petit monde de rêve. Tout ce que vous avez à faire, c'est de vous protéger contre les éventuels retardataires qui rôderaient hors des murs pour libérer leurs semblables, et de patrouiller dans les couloirs pour vous assurer que tout orc parvenu à se défaire des illusions soit rapidement appréhendé et maîtrisé. Ce devrait être un travail plutôt facile - mais si vous avez besoin d'une aide ou de provisions particulières, faites-le-moi savoir et je ferai de mon mieux !
 
 Cordialement,
 Administrateur Quellop
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Administrateur Quellop
-De : Capitaine de la garde Galsamae#{normal}#
+#{italic}#À : Administrateur Quellop
+De : Capitaine de la garde Galsamae#{normal}#
 
 Il nous faut quatre chaises de plus dans la salle de repos.
 
@@ -2318,8 +2318,8 @@ Il nous faut quatre chaises de plus dans la salle de repos.
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
 Je suis désolé, mais nous ne pouvons pas vraiment nous le permettre, car le budget consacré au confort et aux luxes est déjà très serré ici. Veuillez limiter vos demandes au strict nécessaire - même avec les marchands de Dernier Espoir qui se font concurrence sur les prix, la sécurité près du portail lointain fait qu'il n'est toujours pas bon marché de faire venir des choses ici.
 
@@ -2351,18 +2351,18 @@ From: Administrator Quellop#{normal}#
 Do you have #{italic}#any#{normal}# idea how much it costs to transport an ogre-sized chair #{italic}#all the way out here?#{normal}# No.
 
 With growing impatience,
-Administrator Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+Administrator Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
-Je suis déçu. J'ai fait le tour du camp pour ma première inspection aujourd'hui, et les couloirs sont dégoûtants ! Les avez-vous seulement lavés une fois depuis votre arrivée ? Et ce n'est pas tout : il y avait un garde endormi à son poste près de l'angle nord-ouest ! Je croyais que l'objectif de tout ceci était que vous fassiez bonne impression - si les choses continuent aussi mal, j'ai bien envie de vous renvoyer tous et de faire venir des nains à votre place ! Ils ne sont peut-être pas bon marché, mais au moins ils sont fiables !
+Je suis déçu. J'ai fait le tour du camp pour ma première inspection aujourd'hui, et les couloirs sont dégoûtants ! Les avez-vous seulement lavés une fois depuis votre arrivée ? Et ce n'est pas tout : il y avait un garde endormi à son poste près de l'angle nord-ouest ! Je croyais que l'objectif de tout ceci était que vous fassiez bonne impression - si les choses continuent aussi mal, j'ai bien envie de vous renvoyer tous et de faire venir des nains à votre place ! Ils ne sont peut-être pas bon marché, mais au moins ils sont fiables !
 
 Ressaisissez-vous,
 Administrateur Quellop
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Administrateur Quellop
-De : Capitaine de la garde Galsamae#{normal}#
+#{italic}#À : Administrateur Quellop
+De : Capitaine de la garde Galsamae#{normal}#
 
 Il nous faut quatre chaises de plus dans la salle de repos. Si vous voulez que les sols soient lavés, il nous en faudra cinq.
 
@@ -2370,10 +2370,10 @@ Il nous faut quatre chaises de plus dans la salle de repos. Si vous voulez que l
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
-Avez-vous #{italic}#la moindre#{normal}# idée de ce que coûte le transport d'une chaise de taille ogre #{italic}#jusqu'ici ?#{normal}# Non.
+Avez-vous #{italic}#la moindre#{normal}# idée de ce que coûte le transport d'une chaise de taille ogre #{italic}#jusqu'ici ?#{normal}# Non.
 
 Avec une impatience grandissante,
 Administrateur Quellop]], "_t")
@@ -2395,24 +2395,24 @@ I've said it before, and I'm saying it for the last time: #{bold}#WE NEED MORE C
 
 -Galsamae
 
-PS: If any mention of this is made to your superiors, I'll make sure they also know about the Atmos absinthe you had smuggled in here last week.]], [[#{italic}#À : Petit crétin condescendant
-De : Capitaine de la garde Galsamae#{normal}#
+PS: If any mention of this is made to your superiors, I'll make sure they also know about the Atmos absinthe you had smuggled in here last week.]], [[#{italic}#À : Petit crétin condescendant
+De : Capitaine de la garde Galsamae#{normal}#
 
 Écoutez-moi bien, petit crétin.
 
 Quand nous avons accepté ceci, nous avions demandé 60 casques d'emprisonnement mental, à la bonne taille, ainsi que 60 cottes de mailles, au moins 30 lits, et des tours de garde ne dépassant pas huit heures par jour. Nous avons REÇU 35 casques, et nous avons dû renvoyer 25 de nos gardes de peur qu'ils ne soient aspirés par les illusions de Barment comme ces orcs - de plus, les casques avaient été grossièrement modifiés, et pesaient environ deux fois plus lourd que nécessaire. On nous a donné des armures de plaques au lieu de cottes de mailles, ce qui alourdit encore la charge que chacun de nous doit porter, et nos effectifs réduits nous obligent à faire des tours de 12 heures. (Évidemment, un tel emploi du temps ne laisse aucun moment pour laver les sols.) En plus de tout cela, nous n'avons même pas assez de lits pour tout le monde - selon les jours, 5 à 10 d'entre nous se retrouvent sans endroit où dormir.
 
-Avec n'importe qui d'autre, ce serait la recette d'une main-d'œuvre qui s'épuiserait vite. Nos runes nous font gagner beaucoup de temps avant d'en arriver là, mais cette saturation finit tout de même par s'accumuler, et nous avons besoin de repos. Nous ne pouvons pas simplement dormir par terre, nous sommes trop grands pour ne pas nous faire d'escarres sous notre poids contre une surface dure, alors à chaque tour de garde, quelques-uns d'entre nous restent sans sommeil ni repos. Ce que vous avez vu dans l'angle nord-ouest, c'était quelqu'un qui s'était effondré d'épuisement, qui a la plus longue route de patrouille et qui (à cause d'un oubli de ma part, et je m'en excuse) s'est retrouvé parmi les rares à n'avoir pas pu dormir la nuit précédente.
+Avec n'importe qui d'autre, ce serait la recette d'une main-d'oeuvre qui s'épuiserait vite. Nos runes nous font gagner beaucoup de temps avant d'en arriver là, mais cette saturation finit tout de même par s'accumuler, et nous avons besoin de repos. Nous ne pouvons pas simplement dormir par terre, nous sommes trop grands pour ne pas nous faire d'escarres sous notre poids contre une surface dure, alors à chaque tour de garde, quelques-uns d'entre nous restent sans sommeil ni repos. Ce que vous avez vu dans l'angle nord-ouest, c'était quelqu'un qui s'était effondré d'épuisement, qui a la plus longue route de patrouille et qui (à cause d'un oubli de ma part, et je m'en excuse) s'est retrouvé parmi les rares à n'avoir pas pu dormir la nuit précédente.
 
-Nous savons qu'obtenir davantage de casques d'emprisonnement mental coûterait cher, tout comme des lits supplémentaires, alors nous avons imaginé la solution la moins chère pour y remédier : plus de chaises. Nous pouvons nous reposer presque aussi bien dans une chaise que dans un lit, à condition d'y ajouter les quelques oreillers que nous avons réussi à fabriquer avec des sacs de grain usagés. Si nous n'obtenons pas cela, mon estimation est que d'ici trois mois, nous aurons un autre garde qui s'effondrera sur une route de patrouille principale, et pas seulement sur celle, tout au bout, où le dernier s'est effondré. C'est-à-dire assez près des prisonniers pour que son casque puisse rouler et finir entre leurs mains. Et à la seconde où un Orc enfile ce casque, tout est fini.
+Nous savons qu'obtenir davantage de casques d'emprisonnement mental coûterait cher, tout comme des lits supplémentaires, alors nous avons imaginé la solution la moins chère pour y remédier : plus de chaises. Nous pouvons nous reposer presque aussi bien dans une chaise que dans un lit, à condition d'y ajouter les quelques oreillers que nous avons réussi à fabriquer avec des sacs de grain usagés. Si nous n'obtenons pas cela, mon estimation est que d'ici trois mois, nous aurons un autre garde qui s'effondrera sur une route de patrouille principale, et pas seulement sur celle, tout au bout, où le dernier s'est effondré. C'est-à-dire assez près des prisonniers pour que son casque puisse rouler et finir entre leurs mains. Et à la seconde où un Orc enfile ce casque, tout est fini.
 
 Nous nous accommodons de ces conditions misérables. Tout bien considéré, ce sont encore parmi les meilleures relations humaines que nous ayons eues en dehors d'Elvala. Nous accepterions même que quelques-uns d'entre nous meurent de surmenage, si c'était la seule conséquence d'un emploi du temps aussi épouvantable - mais cela mènerait à une évasion. Et nous ne serons PAS tenus responsables d'UNE AUTRE catastrophe qui n'était PAS DE NOTRE FAUTE.
 
-Je l'ai déjà dit, et je le dis pour la dernière fois : #{bold}#IL NOUS FAUT PLUS DE CHAISES DANS LA SALLE DE REPOS.#{normal}# Si vous trouvez que c'est trop cher, je viendrai #{italic}#en personne#{normal}# jusque dans vos quartiers pour vous maîtriser pendant que mes hommes confisqueront votre joli petit lit, votre bureau et votre commode, avant de les recycler en bois de rebut et en rembourrage pour nous fabriquer de nouvelles chaises. Je ne suis pas plus à l'aise que vous avec l'insubordination, mais il s'agit littéralement d'une question de vie ou de mort, et pas seulement pour mon peuple.
+Je l'ai déjà dit, et je le dis pour la dernière fois : #{bold}#IL NOUS FAUT PLUS DE CHAISES DANS LA SALLE DE REPOS.#{normal}# Si vous trouvez que c'est trop cher, je viendrai #{italic}#en personne#{normal}# jusque dans vos quartiers pour vous maîtriser pendant que mes hommes confisqueront votre joli petit lit, votre bureau et votre commode, avant de les recycler en bois de rebut et en rembourrage pour nous fabriquer de nouvelles chaises. Je ne suis pas plus à l'aise que vous avec l'insubordination, mais il s'agit littéralement d'une question de vie ou de mort, et pas seulement pour mon peuple.
 
 -Galsamae
 
-PS : Si la moindre mention de ceci est faite à vos supérieurs, je m'assurerai qu'ils soient aussi informés de l'absinthe des Atmos que vous avez fait passer ici en contrebande la semaine dernière.]], "_t")
+PS : Si la moindre mention de ceci est faite à vos supérieurs, je m'assurerai qu'ils soient aussi informés de l'absinthe des Atmos que vous avez fait passer ici en contrebande la semaine dernière.]], "_t")
 t("internment camp correspondence (4)", "Correspondance du camp d'internement (4)", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#
@@ -2438,18 +2438,18 @@ From: Administrator Quellop#{normal}#
 
 Done.
 
--Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+-Quellop]], [[#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
-J'ai demandé une augmentation de notre budget. Dix lits et huit chaises sont en route. Avez-vous besoin d'autre chose ?
+J'ai demandé une augmentation de notre budget. Dix lits et huit chaises sont en route. Avez-vous besoin d'autre chose ?
 
 Avec mes plus sincères excuses,
 Administrateur Quellop
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Administrateur Quellop
-De : Capitaine de la garde Galsamae#{normal}#
+#{italic}#À : Administrateur Quellop
+De : Capitaine de la garde Galsamae#{normal}#
 
 Une main courante en acier dans l'escalier sud serait la bienvenue.
 
@@ -2457,8 +2457,8 @@ Une main courante en acier dans l'escalier sud serait la bienvenue.
 
 #{bold}#---#{normal}#
 
-#{italic}#À : Capitaine de la garde Galsamae
-De : Administrateur Quellop#{normal}#
+#{italic}#À : Capitaine de la garde Galsamae
+De : Administrateur Quellop#{normal}#
 
 Fait.
 
@@ -2487,23 +2487,23 @@ He was not our only necromancer, but the idea was still nearly unthinkable...  u
 
 We reluctantly agreed, and he prepared the spells and potions needed to keep us mostly as we were, but bereft of life.  Preserved, strong, even feeling and smelling when most liches could not..  but still cut off from Nature's gifts entirely, and still incapable of bearing young.  This generation would not age to death, but it would nonetheless be our last.  He volunteered to be the last one, only instructing another of us on how to convert him once all of us had been treated...  Whether it was because the infection had more time to fester within him, or because of what he suffered through in his sister's tent, Nektosh has never really been the same since then.
 
-In a cruel twist of fate, we found what would have been paradise not long after our escape - the Mana Caves, laden with magic, but we only needed a tenth of it now as we did alive.  Nonetheless, it has been our home ever since...  most soft-feet would have raided the caverns and wiped us out like common vermin, but the Kruk Pride treated us with respect and dignity that perhaps no minotaur OR undead creature has received before (let alone the combination).  We are still a reclusive people, and our current state gives us even fewer reasons to need trade with them...  but they are the closest thing we have ever had to friends, and I suspect that right now, we are that to them as well.]], [[Nous ne sommes pas un peuple de grandes ambitions ni de désirs complexes, nous, les Minotaures. Nous ne cherchons pas à choisir la direction du monde, nous ne souhaitons pas nous répandre sur les terres, nous nous contentons de ne bâtir ni grandes machines ni empires plus grands encore. Ce que nous désirons plus que tout, c'est simplement vivre ; hélas, le reste du monde désire que nous ne vivions pas. Nous ne saurions dire où ni comment les hostilités ont commencé... si nous devions deviner, peut-être que les pieds-tendres nous considéraient comme une vermine à force de chercher refuge dans leurs réserves et leurs armureries. Nous sommes attirés par la grande magie, surtout lorsqu'elle est concentrée dans des artefacts, et au fil des éons de persécution, nous avons développé une pulsion instinctive tout aussi forte vers les lieux sûrs sous terre (bien que, là encore, ce ne soit qu'une supposition). S'il y a assez de magie errante alentour, nous pouvons en vivre sans manger ni boire, et ne voyons aucune raison de remonter à la surface ; en vérité, dans de telles conditions, nous pourrions même ne pas vieillir. La plupart des tribus de minotaures qui trouvent un habitat sûr - rayonnant de magie, et parcouru d'assez de passages sombres et tortueux pour que les pieds-tendres n'y descendent pas en force - découvrent qu'elles n'ont plus besoin de coopérer pour survivre, et se perdent peu à peu dans l'instinct ; pendant longtemps, seule notre volonté nous distinguait, et même elle commençait à faiblir. D'une certaine façon, ce qui nous est arrivé était peut-être véritablement une bénédiction.
+In a cruel twist of fate, we found what would have been paradise not long after our escape - the Mana Caves, laden with magic, but we only needed a tenth of it now as we did alive.  Nonetheless, it has been our home ever since...  most soft-feet would have raided the caverns and wiped us out like common vermin, but the Kruk Pride treated us with respect and dignity that perhaps no minotaur OR undead creature has received before (let alone the combination).  We are still a reclusive people, and our current state gives us even fewer reasons to need trade with them...  but they are the closest thing we have ever had to friends, and I suspect that right now, we are that to them as well.]], [[Nous ne sommes pas un peuple de grandes ambitions ni de désirs complexes, nous, les Minotaures. Nous ne cherchons pas à choisir la direction du monde, nous ne souhaitons pas nous répandre sur les terres, nous nous contentons de ne bâtir ni grandes machines ni empires plus grands encore. Ce que nous désirons plus que tout, c'est simplement vivre ; hélas, le reste du monde désire que nous ne vivions pas. Nous ne saurions dire où ni comment les hostilités ont commencé... si nous devions deviner, peut-être que les pieds-tendres nous considéraient comme une vermine à force de chercher refuge dans leurs réserves et leurs armureries. Nous sommes attirés par la grande magie, surtout lorsqu'elle est concentrée dans des artefacts, et au fil des éons de persécution, nous avons développé une pulsion instinctive tout aussi forte vers les lieux sûrs sous terre (bien que, là encore, ce ne soit qu'une supposition). S'il y a assez de magie errante alentour, nous pouvons en vivre sans manger ni boire, et ne voyons aucune raison de remonter à la surface ; en vérité, dans de telles conditions, nous pourrions même ne pas vieillir. La plupart des tribus de minotaures qui trouvent un habitat sûr - rayonnant de magie, et parcouru d'assez de passages sombres et tortueux pour que les pieds-tendres n'y descendent pas en force - découvrent qu'elles n'ont plus besoin de coopérer pour survivre, et se perdent peu à peu dans l'instinct ; pendant longtemps, seule notre volonté nous distinguait, et même elle commençait à faiblir. D'une certaine façon, ce qui nous est arrivé était peut-être véritablement une bénédiction.
 
-Nous ne saurions dire il y a combien de temps, car nous n'avons pas consigné notre histoire à cette époque, et nous avions des préoccupations plus pressantes peu après. À un moment, pourtant, nous avons ressenti un foyer, meilleur que tout ce que nous avions jamais connu, au bout d'une très, très longue série de cavernes et de tunnels. La magie ici... elle était incroyable ! Elle... eh bien, vous n'avez pas de mot pour cela, mais « avait du goût » s'en approche assez - différente de tout ce que nous avions absorbé auparavant, riche et consistante, et elle imprégnait si aisément nos corps fatigués. Nous n'avions même pas besoin de nous arrêter pour nous reposer, elle nous revigorait tant... alors nous avons continué à descendre, perdant le compte de la distance parcourue. À vrai dire, je pense que nous avons marché sur la longueur d'un continent, voire plus, avançant gaiement, impatients de voir ce qui nous attendait au bout.
+Nous ne saurions dire il y a combien de temps, car nous n'avons pas consigné notre histoire à cette époque, et nous avions des préoccupations plus pressantes peu après. À un moment, pourtant, nous avons ressenti un foyer, meilleur que tout ce que nous avions jamais connu, au bout d'une très, très longue série de cavernes et de tunnels. La magie ici... elle était incroyable ! Elle... eh bien, vous n'avez pas de mot pour cela, mais "avait du goût" s'en approche assez - différente de tout ce que nous avions absorbé auparavant, riche et consistante, et elle imprégnait si aisément nos corps fatigués. Nous n'avions même pas besoin de nous arrêter pour nous reposer, elle nous revigorait tant... alors nous avons continué à descendre, perdant le compte de la distance parcourue. À vrai dire, je pense que nous avons marché sur la longueur d'un continent, voire plus, avançant gaiement, impatients de voir ce qui nous attendait au bout.
 
 Si seulement nous avions remarqué que ce que nous ressentions n'était pas un regain de vigueur.
 
-Notre chef, Garnok du Poing Orageux, fut le premier à en être victime, et s'il ne l'avait pas été de façon aussi spectaculaire, nous aurions peut-être tous été perdus. Ses yeux sont devenus fous et vagabonds tandis que nous avancions, et il s'est mis à émettre d'étranges grognements de douleur avant de trébucher et de tomber. Nous avons entendu un craquement, et soupçonné qu'il s'était peut-être cassé un bras ; nous nous sommes précipités vers lui, mais nous nous sommes arrêtés quand son dos et ses épaules se sont gonflés et déformés, peu avant que plusieurs tentacules ne jaillissent de lui, couvertes du sang, de la fourrure et de la peau qu'elles traînaient avec elles. Il s'est simplement redressé à l'aide de ces nouveaux appendices, comme si de rien n'était.
+Notre chef, Garnok du Poing Orageux, fut le premier à en être victime, et s'il ne l'avait pas été de façon aussi spectaculaire, nous aurions peut-être tous été perdus. Ses yeux sont devenus fous et vagabonds tandis que nous avancions, et il s'est mis à émettre d'étranges grognements de douleur avant de trébucher et de tomber. Nous avons entendu un craquement, et soupçonné qu'il s'était peut-être cassé un bras ; nous nous sommes précipités vers lui, mais nous nous sommes arrêtés quand son dos et ses épaules se sont gonflés et déformés, peu avant que plusieurs tentacules ne jaillissent de lui, couvertes du sang, de la fourrure et de la peau qu'elles traînaient avec elles. Il s'est simplement redressé à l'aide de ces nouveaux appendices, comme si de rien n'était.
 
-Nous avons reculé, et il est devenu sauvage, agrippant Karbatha la Monocorne et faisant jaillir cette magie inconnue qui saturait ces cavernes ; aussitôt, une étrange créature a surgi, les séparant avant de planer au-dessus de nous. Il nous a fait de fausses promesses tandis que Nektosh courait auprès de sa sœur, affirmant que le sort de Garnok était un don, et nous demandant de le rejoindre.
+Nous avons reculé, et il est devenu sauvage, agrippant Karbatha la Monocorne et faisant jaillir cette magie inconnue qui saturait ces cavernes ; aussitôt, une étrange créature a surgi, les séparant avant de planer au-dessus de nous. Il nous a fait de fausses promesses tandis que Nektosh courait auprès de sa soeur, affirmant que le sort de Garnok était un don, et nous demandant de le rejoindre.
 
-Nous sommes simples, mais nous ne sommes pas des imbéciles. Nous avons fui ; nous avons senti une vague de magie déferler, écœurante comme de la viande avariée, et Karbatha a crié dans les bras de son frère. Nous avons continué à courir, tandis que les tunnels serpentaient en tous sens, grimpant en spirale, jusqu'à être certains que la créature nous avait perdus de vue... et puis nous avons entendu un message dans nos esprits. « Il est trop tard. La bénédiction est déjà en vous, et ces tunnels sont bien trop longs pour s'échapper avant qu'elle ne prenne racine. Revenez, afin que nous puissions la guider vers une forme qui vous plaira. » Et du fond des tunnels derrière nous, nous avons entendu un mugissement venu de ce qui avait été Garnok.
+Nous sommes simples, mais nous ne sommes pas des imbéciles. Nous avons fui ; nous avons senti une vague de magie déferler, écoeurante comme de la viande avariée, et Karbatha a crié dans les bras de son frère. Nous avons continué à courir, tandis que les tunnels serpentaient en tous sens, grimpant en spirale, jusqu'à être certains que la créature nous avait perdus de vue... et puis nous avons entendu un message dans nos esprits. "Il est trop tard. La bénédiction est déjà en vous, et ces tunnels sont bien trop longs pour s'échapper avant qu'elle ne prenne racine. Revenez, afin que nous puissions la guider vers une forme qui vous plaira." Et du fond des tunnels derrière nous, nous avons entendu un mugissement venu de ce qui avait été Garnok.
 
-Tandis que nous nous examinions, sentant de infimes traces de cette magie flétrie en chacun de nous, Nektosh a emmené Karbatha dans une tente montée à la hâte, et elle... eh bien, elle n'était plus. Une fois l'agitation retombée, il est ressorti et a livré une analyse remarquablement lucide : la magie semblait n'agir que sur les vivants. La maladie de Karbatha s'était arrêtée quand son cœur l'avait fait... et bien que ce fût assurément une idée radicale, si nous ne pouvions purger cette malédiction par un autre moyen, il nous fallait envisager de purger plutôt la vie dont elle se nourrissait.
+Tandis que nous nous examinions, sentant d'infimes traces de cette magie flétrie en chacun de nous, Nektosh a emmené Karbatha dans une tente montée à la hâte, et elle... eh bien, elle n'était plus. Une fois l'agitation retombée, il est ressorti et a livré une analyse remarquablement lucide : la magie semblait n'agir que sur les vivants. La maladie de Karbatha s'était arrêtée quand son coeur l'avait fait... et bien que ce fût assurément une idée radicale, si nous ne pouvions purger cette malédiction par un autre moyen, il nous fallait envisager de purger plutôt la vie dont elle se nourrissait.
 
 Il n'était pas notre seul nécromancien, mais l'idée restait presque impensable... jusqu'à ce que nous nous rendions compte qu'elle grandissait. Il n'y avait aucun signe visible, nos corps et nos esprits y résistaient... mais ce n'était qu'une question de temps, et peut-être encore moins pour Nektosh.
 
-Nous avons accepté à contrecœur, et il a préparé les sorts et les potions nécessaires pour nous garder presque tels que nous étions, mais privés de vie. Préservés, forts, capables même de toucher et de sentir quand la plupart des liches en sont incapables.. mais pourtant coupés des dons de la Nature, et toujours incapables d'engendrer. Cette génération ne mourrait pas de vieillesse, mais elle serait néanmoins la dernière. Il s'est porté volontaire pour être le dernier, se contentant d'indiquer à l'un des nôtres comment le convertir une fois que nous aurions tous été traités... Que ce soit parce que l'infection avait eu plus de temps pour couver en lui, ou à cause de ce qu'il a subi dans la tente de sa sœur, Nektosh n'a plus jamais vraiment été le même depuis.
+Nous avons accepté à contrecoeur, et il a préparé les sorts et les potions nécessaires pour nous garder presque tels que nous étions, mais privés de vie. Préservés, forts, capables même de toucher et de sentir quand la plupart des liches en sont incapables.. mais pourtant coupés des dons de la Nature, et toujours incapables d'engendrer. Cette génération ne mourrait pas de vieillesse, mais elle serait néanmoins la dernière. Il s'est porté volontaire pour être le dernier, se contentant d'indiquer à l'un des nôtres comment le convertir une fois que nous aurions tous été traités... Que ce soit parce que l'infection avait eu plus de temps pour couver en lui, ou à cause de ce qu'il a subi dans la tente de sa soeur, Nektosh n'a plus jamais vraiment été le même depuis.
 
 Par un cruel coup du sort, nous avons trouvé ce qui aurait été un paradis peu après notre fuite - les Grottes de mana, regorgeant de magie, mais nous n'en avions plus besoin que du dixième de ce qu'il nous fallait vivants. Néanmoins, elles sont notre foyer depuis... la plupart des pieds-tendres auraient pillé les cavernes et nous auraient exterminés comme de la vulgaire vermine, mais la Fierté Kruk nous a traités avec un respect et une dignité qu'aucun minotaure OU mort-vivant n'avait peut-être jamais reçus (a fortiori les deux à la fois). Nous restons un peuple reclus, et notre état actuel nous donne encore moins de raisons de commercer avec eux... mais ils sont ce que nous avons connu de plus proche d'amis, et je soupçonne qu'en ce moment, nous le sommes aussi pour eux.]], "_t")
 t("a transcribed speech", "Un discours retranscrit", "_t")
@@ -2518,17 +2518,17 @@ Look, to the south, at Frostgraze Mountain!  Do you see the hole through it?  TH
 Cheer!  CHEER, DAMN YOU!
 
 Now...  as your new Lord, you are lucky that I am a merciful one.  I grant you all a tremendous honor, the opportunity to serve me and personally witness the fall of all who would oppose me.  Gone are the days of hiding from the Steam Giants, gone are the days of treating those Kruk Orcs as equals.  Gone are the days of the living claiming dominion over this world; they shall bow to us for the mercy of being made undead, or I shall personally annihilate them.  The living - and those who would not join me - shall be crushed under our hooves, and the world shall be ours!
-]], [[Hommes et femmes du clan Krimbul ! Je me présente à vous aujourd'hui car mon éveil apportera avec lui un plus grand destin, un destin que nous partagerons tous. L'aube d'un nouvel âge est proche, et il ne vous servirait à rien de la passer à dormir. Permettez-moi de vous ouvrir les yeux, avant que je ne vous mène vers notre destin ultime !
+]], [[Hommes et femmes du clan Krimbul ! Je me présente à vous aujourd'hui car mon éveil apportera avec lui un plus grand destin, un destin que nous partagerons tous. L'aube d'un nouvel âge est proche, et il ne vous servirait à rien de la passer à dormir. Permettez-moi de vous ouvrir les yeux, avant que je ne vous mène vers notre destin ultime !
 
-Les licornes ! Je suis sûr que vous connaissez l'histoire de ces créatures extraordinaires, de leur beauté et de leur puissance. Les Humains la connaissent aussi ! Et les Orcs ! Et les Géants de vapeur - ILS ONT TOUS leur propre variante de ce mythe, celle d'une créature à une seule corne au potentiel magique incroyable, mais insaisissable. Pendant de nombreuses années, je vous ai dit que Karbatha et moi descendions de ces créatures « mythiques », et vous l'avez nié ! Pendant tout autant d'années, je n'ai pas pu le prouver... mais tout a changé quand la machine volante est tombée dans le lac. Aucun de vous, lâches stupides, n'a voulu descendre enquêter, aucun - alors j'ai dû y descendre moi-même.
+Les licornes ! Je suis sûr que vous connaissez l'histoire de ces créatures extraordinaires, de leur beauté et de leur puissance. Les Humains la connaissent aussi ! Et les Orcs ! Et les Géants vaporeux - ILS ONT TOUS leur propre variante de ce mythe, celle d'une créature à une seule corne au potentiel magique incroyable, mais insaisissable. Pendant de nombreuses années, je vous ai dit que Karbatha et moi descendions de ces créatures "mythiques", et vous l'avez nié ! Pendant tout autant d'années, je n'ai pas pu le prouver... mais tout a changé quand la machine volante est tombée dans le lac. Aucun de vous, lâches stupides, n'a voulu descendre enquêter, aucun - alors j'ai dû y descendre moi-même.
 
-Heureusement, votre ignorance a payé. Sans aucun de vous, bons à rien, pour les effrayer, les licornes des anciens mythes, ces créatures qui se sont cachées de moi parce que vous étiez tous trop près, m'ont enfin trouvé dans une intimité suffisante pour m'accorder leur bénédiction. Même ainsi, elles ne me sont pas apparues directement... mais à leur manière, elles ont éveillé la puissance qu'il a toujours été de mon droit de posséder, la force qui sommeillait en moi depuis si longtemps. Et ELLE S'EST ÉVEILLÉE !
+Heureusement, votre ignorance a payé. Sans aucun de vous, bons à rien, pour les effrayer, les licornes des anciens mythes, ces créatures qui se sont cachées de moi parce que vous étiez tous trop près, m'ont enfin trouvé dans une intimité suffisante pour m'accorder leur bénédiction. Même ainsi, elles ne me sont pas apparues directement... mais à leur manière, elles ont éveillé la puissance qu'il a toujours été de mon droit de posséder, la force qui sommeillait en moi depuis si longtemps. Et ELLE S'EST ÉVEILLÉE !
 
-Regardez, au sud, le mont Frostgraze ! Voyez-vous le trou qui le traverse ? VOILÀ ma puissance, un simple effet secondaire de ce qui s'est passé quand un porc insolent a osé la remettre en question ! VOILÀ la puissance que j'ai toujours eue, la puissance que j'ai toujours méritée, la puissance qui va maintenant me mener à ma place légitime au-dessus des Géants, des Orcs et de la Nature elle-même !
+Regardez, au sud, le mont Frostgraze ! Voyez-vous le trou qui le traverse ? VOILÀ ma puissance, un simple effet secondaire de ce qui s'est passé quand un porc insolent a osé la remettre en question ! VOILÀ la puissance que j'ai toujours eue, la puissance que j'ai toujours méritée, la puissance qui va maintenant me mener à ma place légitime au-dessus des Géants, des Orcs et de la Nature elle-même !
 
-Acclamez ! ACCLAMEZ, MAUDITS SOYEZ-VOUS !
+Acclamez ! ACCLAMEZ, MAUDITS SOYEZ-VOUS !
 
-Maintenant... en tant que votre nouveau Seigneur, vous avez de la chance que je sois miséricordieux. Je vous accorde à tous un immense honneur, celui de me servir et d'assister personnellement à la chute de tous ceux qui s'opposeraient à moi. Finis les jours où nous nous cachions des Géants de vapeur, finis les jours où nous traitions ces Orcs Kruk en égaux. Finis les jours où les vivants prétendaient dominer ce monde ; ils s'inclineront devant nous en remerciement de la clémence d'être faits morts-vivants, ou je les anéantirai moi-même. Les vivants - et ceux qui refuseraient de me rejoindre - seront écrasés sous nos sabots, et le monde sera à nous !
+Maintenant... en tant que votre nouveau Seigneur, vous avez de la chance que je sois miséricordieux. Je vous accorde à tous un immense honneur, celui de me servir et d'assister personnellement à la chute de tous ceux qui s'opposeraient à moi. Finis les jours où nous nous cachions des Géants vaporeux, finis les jours où nous traitions ces Orcs Kruk en égaux. Finis les jours où les vivants prétendaient dominer ce monde ; ils s'inclineront devant nous en remerciement de la clémence d'être faits morts-vivants, ou je les anéantirai moi-même. Les vivants - et ceux qui refuseraient de me rejoindre - seront écrasés sous nos sabots, et le monde sera à nous !
 ]], "_t")
 t("personal journal of Nektosh the One-Horned", "Journal personnel de Nektosh le Monocorne", "_t")
 t([[no no no no no no no no no no no no no
@@ -2543,9 +2543,9 @@ I...  yes.  I've got a way out.  The Orcs must be weakened, wounded, easily deal
 
 i'm sorry karbatha]], [[non non non non non non non non non non non non non
 
-Je le sens s'épuiser... la voix m'a parlé de nouveau, elle a dit « Avertissement, énergie faible, moins de dix impulsions restantes », et l'énergie qui coulait si magnifiquement dans cet artefact commence à refroidir. J'ai beau supplier et implorer au fond du lac, les licornes ne viendront pas à moi directement, ne me diront pas pourquoi je les ai mises en colère ni ce que je pourrais faire pour conserver ma puissance... cette puissance a-t-elle seulement jamais été à moi...?
+Je le sens s'épuiser... la voix m'a parlé de nouveau, elle a dit "Avertissement, énergie faible, moins de dix impulsions restantes", et l'énergie qui coulait si magnifiquement dans cet artefact commence à refroidir. J'ai beau supplier et implorer au fond du lac, les licornes ne viendront pas à moi directement, ne me diront pas pourquoi je les ai mises en colère ni ce que je pourrais faire pour conserver ma puissance... cette puissance a-t-elle seulement jamais été à moi...?
 
-... Bon. Alors, cinq à dix utilisations de plus... il faut que je réfléchisse à la façon dont ça va se passer. Je suis allé beaucoup trop loin pour simplement faire marche arrière et agir comme si tout devait redevenir normal - hi hi, vous imaginez... que faire que faire je ne peux pas retarder encore la conquête je ne peux pas avouer je ne peux pas gagner contre les géants de vapeur je ne peux pas je ne peux pas
+... Bon. Alors, cinq à dix utilisations de plus... il faut que je réfléchisse à la façon dont ça va se passer. Je suis allé beaucoup trop loin pour simplement faire marche arrière et agir comme si tout devait redevenir normal - hi hi, vous imaginez... que faire que faire je ne peux pas retarder encore la conquête je ne peux pas avouer je ne peux pas gagner contre les géants vaporeux je ne peux pas je ne peux pas
 
 quelqu'un vient de me dire que les géants ont attaqué les orcs, les orcs ont gagné
 
@@ -2574,13 +2574,13 @@ t([[If you think I'd just leave my plans lying around for anyone to find them, y
 [i](The bottom half of the paper is illegibly smudged, on account of water dripping onto it from a stalactite above, but has the approximate shape of an explosive-rune trap.  You drop the note, wary of any lingering power it might still have.)[/i] ]], [[Si vous pensez que je laisserais mes plans traîner pour que n'importe qui les trouve, vous êtes un bouffon encore plus grand que les sbires de Rak'Shor. Contrairement à eux, vous ne m'êtes d'aucune utilité. [b]Mourez.[/b]
 
 [i](La moitié inférieure du papier est illisible, maculée par l'eau qui goutte d'une stalactite au-dessus, mais elle a la forme approximative d'un piège à rune explosive. Vous lâchez la note, méfiant quant à tout pouvoir résiduel qu'elle pourrait encore contenir.)[/i] ]], "_t")
-t("var'eyal", "Var'eyal", "newLore category")
+t("var'eyal", "Var'Eyal", "newLore category")
 t("dropped demonic orders", "Ordres démoniaques égarés", "_t")
 t([[I'm not going to lie to you: things aren't going great.  Between the Doomelf escape incidents, the deaths of Khulmanar and a great deal of our more expensive combatants at the hands of the Anomaly, and the disappearance of the First Duathedlen, we've been set back pretty far this year.  As such, your orders are simple: lay low.  Stay out of sight, and conduct passive observation until we can get a foothold and a new plan.
 
 And regarding the First Duathedlen - quit your murmuring right now.  I've seen his track record, and I know most of you know it too, which is why we can safely say that despite his... nature, his loyalty is [b]not[/b] in question - we can assume his abrupt cessation of communication is a necessary part of his investigations, and not him going rogue.  If you see him, tell us of his whereabouts, but do not interfere.
 
-[i](The letter is signed with an unreadable but formal-looking demonic seal.)[/i] ]], [[Je ne vais pas vous mentir : les choses ne vont pas fort. Entre les incidents d'évasion des Elfes de la Ruine, la mort de Khulmanar et d'une grande partie de nos combattants les plus coûteux aux mains de l'Anomalie, et la disparition du Premier Duathedlen, nous avons pris un sérieux retard cette année. Par conséquent, vos ordres sont simples : faites profil bas. Restez hors de vue et menez une observation passive jusqu'à ce que nous puissions prendre pied et élaborer un nouveau plan.
+[i](The letter is signed with an unreadable but formal-looking demonic seal.)[/i] ]], [[Je ne vais pas vous mentir : les choses ne vont pas fort. Entre les incidents d'évasion des Elfes de la Ruine, la mort de Khulmanar et d'une grande partie de nos combattants les plus coûteux aux mains de l'Anomalie, et la disparition du Premier Duathedlen, nous avons pris un sérieux retard cette année. Par conséquent, vos ordres sont simples : faites profil bas. Restez hors de vue et menez une observation passive jusqu'à ce que nous puissions prendre pied et élaborer un nouveau plan.
 
 Et concernant le Premier Duathedlen — cessez vos murmures immédiatement. Je connais son dossier, et je sais que la plupart d'entre vous le connaissent aussi. C'est pourquoi nous pouvons affirmer sans risque que, malgré sa... nature, sa loyauté n'est [b]pas[/b] en question — nous pouvons supposer que son arrêt brutal de communication est une partie nécessaire de ses investigations, et non le signe qu'il a fait défection. Si vous le voyez, informez-nous de sa position, mais n'interférez pas.
 
@@ -2588,9 +2588,9 @@ Et concernant le Premier Duathedlen — cessez vos murmures immédiatement. Je c
 t("bootlegger's complaint letter", "Lettre de plainte d'un contrebandier", "_t")
 t([[Look, I know the whole point of this market was to make a place for ANY sort of open trade, without the Allied Kingdoms' scryers breathing down our necks, and I know it's not exactly feasible to set up another portal off the continent...  but do you have any idea how bad it is for business to have the slavers using this with us?  Nobody's going to want to have a nice mug of unregulated-strength ale or pick up a shiny new stolen necklace when, not ten yards away, some helpless person is being led away in chains and wailing in misery.
 
-I'm telling you, ditch the slaves and you'll be bringing in ten times as many patrons for everything else.  Whatever your boss is paying you for the slaves, you'll make more than that - and if you're using the manual labor for yourself, just use the excess funds to buy golems!  Win-win decision, in my opinion.]], [[Écoutez, je sais que le but de ce marché était de créer un lieu pour TOUT type de commerce ouvert, sans que les voyants des Royaumes Alliés ne nous soufflent dans le cou, et je sais qu'il n'est pas vraiment faisable d'installer un autre portail hors du continent... mais avez-vous la moindre idée de ce que c'est mauvais pour les affaires d'avoir des esclavagistes qui utilisent cet endroit avec nous ? Personne ne voudra boire une bonne chope de bière non réglementée ou acheter un nouveau collier volé alors qu'à dix mètres, une pauvre personne est emmenée enchaînée en gémissant de misère.
+I'm telling you, ditch the slaves and you'll be bringing in ten times as many patrons for everything else.  Whatever your boss is paying you for the slaves, you'll make more than that - and if you're using the manual labor for yourself, just use the excess funds to buy golems!  Win-win decision, in my opinion.]], [[Écoutez, je sais que le but de ce marché était de créer un lieu pour TOUT type de commerce ouvert, sans que les voyants des Royaumes Alliés ne nous soufflent dans le cou, et je sais qu'il n'est pas vraiment faisable d'installer un autre portail hors du continent... mais avez-vous la moindre idée de ce que c'est mauvais pour les affaires d'avoir des esclavagistes qui utilisent cet endroit avec nous ? Personne ne voudra boire une bonne chope de bière non réglementée ou acheter un nouveau collier volé alors qu'à dix mètres, une pauvre personne est emmenée enchaînée en gémissant de misère.
 
-Je vous le dis, débarrassez-vous des esclaves et vous attirerez dix fois plus de clients pour tout le reste. Peu importe ce que votre patron vous paie pour les esclaves, vous gagnerez plus que ça — et si vous utilisez la main-d'oeuvre pour vous-mêmes, utilisez simplement les fonds excédentaires pour acheter des golems ! Une décision gagnant-gagnant, à mon avis.]], "_t")
+Je vous le dis, débarrassez-vous des esclaves et vous attirerez dix fois plus de clients pour tout le reste. Peu importe ce que votre patron vous paie pour les esclaves, vous gagnerez plus que ça — et si vous utilisez la main-d'oeuvre pour vous-mêmes, utilisez simplement les fonds excédentaires pour acheter des golems ! Une décision gagnant-gagnant, à mon avis.]], "_t")
 t("wand-smuggler's apology letter", "Lettre d'excuses d'un contrebandier de baguettes", "_t")
 t([[My sincerest apologies, Admiral.  I received the conjuration wands in bulk, and I had no idea that several of them were merely wands of trap destruction - testing each one would have drained some charge from each, providing an inferior product.
 
@@ -2604,11 +2604,11 @@ Got a proposal, though.  With a few little tweaks, I could make one that doesn't
 
 Say the word, and I'll send over the temporary rune design so you can set the nexus to recognize it.  No charge from me - if you accept it, it'll pay for itself.
 
-[i](You assume the elaborate, glowing shape below is an Ogric equivalent to a signature.)[/i] ]], [[Le réseau anti-divination que vous avez mis en place ici est sacrément impressionnant, tout comme la pseudo-rune à libération différée qu’il alimente — j’ai du mal à trouver un endroit libre sur ma peau pour la placer, mais je sens qu’elle continue d’agir pendant quelques jours après mon retour à Maj’Eyal. C'est parfait pour s'assurer que nous pouvons nous éloigner du portail Ouest et nous disperser sans que les R.A. ne se doutent de rien ou ne nous traquent jusqu'à un point de convergence commun.
+[i](You assume the elaborate, glowing shape below is an Ogric equivalent to a signature.)[/i] ]], [[Le réseau anti-divination que vous avez mis en place ici est sacrément impressionnant, tout comme la pseudo-rune à libération différée qu'il alimente — j'ai du mal à trouver un endroit libre sur ma peau pour la placer, mais je sens qu'elle continue d'agir pendant quelques jours après mon retour à Maj'Eyal. C'est parfait pour s'assurer que nous pouvons nous éloigner du portail Ouest et nous disperser sans que les R.A. ne se doutent de rien ou ne nous traquent jusqu'à un point de convergence commun.
 
 J'ai une proposition, cependant. Avec quelques petits ajustements, je pourrais en fabriquer une qui ne nécessite pas le consentement du porteur. Vous n'êtes pas les seuls à m'acheter des esclaves, et quand j'ai un client qui veut qu'ils soient ramenés directement à l'Ouest, nous devons faire les enchantements anti-divination nous-mêmes. Je ne sais pas si vous avez remarqué, mais les mages compétents ne courent pas les rues — j'ai à peine fait de bénéfice la dernière fois.
 
-Dites le moi, et je vous enverrai le modèle de rune temporaire pour que vous puissiez configurer le Nexus afin qu'il la reconnaisse. Je ne vous facturerai rien : si vous l'acceptez, cela s'autofinancera.
+Dites le moi, et je vous enverrai le modèle de rune temporaire pour que vous puissiez configurer le Nexus afin qu'il la reconnaisse. Je ne vous facturerai rien : si vous l'acceptez, cela s'autofinancera.
 
 [i](Vous supposez que la forme élaborée et lumineuse ci-dessous est un équivalent ogre d'une signature.)[/i] ]], "_t")
 t("STOP BLOWING OUR COVER", "ARRÊTEZ DE GRILLER NOTRE COUVERTURE", "_t")
@@ -2620,15 +2620,15 @@ My point is, when you're writing those letters, write them like King Tolak's loo
 
 -Korbek
 
-PS: Yes, I'm breaking my own rules with this letter - you idiots clearly don't understand subtlety, so I can't assume you'd understand a subtly-written letter.  Yes, I'm aware there's a chance this letter could end up in enemy hands.  No, the irony of that situation would not be lost on me.  Yes, I will hurt whoever thinks they're clever by bringing up any of the preceding.]], [[On a compris : c'est notre faute si le système postal des lointains-portails n'est pas parfait. Nos gars travaillent toujours à défaire cette configuration de fortune qui empêche votre portail de transporter tout ce qui n'est pas vivant — et si on se rate, ça signifie que les gens recommencent à être téléportés dans des murs. C'est déjà un sacré miracle que vous puissiez traverser le portail sans ressortir à poil de l'autre côté, et encore moins avec vos sacs à dos et tout leur contenu.
+PS: Yes, I'm breaking my own rules with this letter - you idiots clearly don't understand subtlety, so I can't assume you'd understand a subtly-written letter.  Yes, I'm aware there's a chance this letter could end up in enemy hands.  No, the irony of that situation would not be lost on me.  Yes, I will hurt whoever thinks they're clever by bringing up any of the preceding.]], [[On a compris : c'est notre faute si le système postal des lointains-portails n'est pas parfait. Nos gars travaillent toujours à défaire cette configuration de fortune qui empêche votre portail de transporter tout ce qui n'est pas vivant — et si on se rate, ça signifie que les gens recommencent à être téléportés dans des murs. C'est déjà un sacré miracle que vous puissiez traverser le portail sans ressortir à poil de l'autre côté, et encore moins avec vos sacs à dos et tout leur contenu.
 
-En attendant : on perd encore quelques lettres dans le système postal, et les lettres perdues peuvent finir téléportées n'importe où. Elles peuvent atterrir à trois mètres du portail, dans les mains d'un fouineur des R.A., ou même se retrouver en plein dans le nez d'Urh'Rok pour ce qu'on en sait. De même, tout ce qui est écrit sur ces notes peut finir exactement là où vous ne voulez pas, où que ce soit.
+En attendant : on perd encore quelques lettres dans le système postal, et les lettres perdues peuvent finir téléportées n'importe où. Elles peuvent atterrir à trois mètres du portail, dans les mains d'un fouineur des R.A., ou même se retrouver en plein dans le nez d'Urh'Rok pour ce qu'on en sait. De même, tout ce qui est écrit sur ces notes peut finir exactement là où vous ne voulez pas, où que ce soit.
 
-Ce que je veux dire, c'est que quand vous écrivez ces lettres, écrivez-les comme si le Roi Tolak regardait par-dessus votre épaule gauche et votre grand-mère par-dessus la droite — ou montrez au moins QUELQUE semblant de subtilité. Ne vous plaignez pas des prix des "potions illégales", plaignez-vous des "médicaments extra-forts". Ne demandez pas de conditions de sécurité pour des "esclaves", demandez pour des "serviteurs privés". Et s'il vous plaît, pour l'amour de Linaniil, [i]arrêtez d'appeler le lointain-portail un lointain-portail ![/i] Les R.A. ne savent même pas encore que nous [i]avons[/i] cette chose, et nous ne voulons pas leur donner d'idées sur où ou comment commencer à chercher. Appelez-le un courrier, ou un golem de bât, ou un uruivellas dressé, je m'en fiche.
+Ce que je veux dire, c'est que quand vous écrivez ces lettres, écrivez-les comme si le Roi Tolak regardait par-dessus votre épaule gauche et votre grand-mère par-dessus la droite — ou montrez au moins QUELQUE semblant de subtilité. Ne vous plaignez pas des prix des "potions illégales", plaignez-vous des "médicaments extra-forts". Ne demandez pas de conditions de sécurité pour des "esclaves", demandez pour des "serviteurs privés". Et s'il vous plaît, pour l'amour de Linaniil, [i]arrêtez d'appeler le lointain-portail un lointain-portail ![/i] Les R.A. ne savent même pas encore que nous [i]avons[/i] cette chose, et nous ne voulons pas leur donner d'idées sur où ou comment commencer à chercher. Appelez-le un courrier, ou un golem de bât, ou un uruivellas dressé, je m'en fiche.
 
 -Korbek
 
-PS : Oui, je casse mes propres règles avec cette lettre — vous êtes des idiots qui ne comprenez clairement rien à la subtilité, donc je ne peux pas supposer que vous comprendriez une lettre écrite avec subtilité. Oui, je suis conscient qu'il y a une chance que cette lettre tombe entre les mains de l'ennemi. Non, l'ironie de cette situation ne m'échappe pas. Oui, je ferai mal à quiconque se croira assez malin pour évoquer l'un des points précédents.]], "_t")
+PS : Oui, je casse mes propres règles avec cette lettre — vous êtes des idiots qui ne comprenez clairement rien à la subtilité, donc je ne peux pas supposer que vous comprendriez une lettre écrite avec subtilité. Oui, je suis conscient qu'il y a une chance que cette lettre tombe entre les mains de l'ennemi. Non, l'ironie de cette situation ne m'échappe pas. Oui, je ferai mal à quiconque se croira assez malin pour évoquer l'un des points précédents.]], "_t")
 t("severed hand", "Main coupée", "_t")
 t([[[i](You see here a rotting human hand in a black leather glove, severed at the wrist.  It is still clutching a cracked artifact resembling an Orb of Many Ways, with a note folded up between the orb and its palm.)[/i]
 
@@ -2645,7 +2645,7 @@ Seriously, though, I'm writing this note so even if I get killed from this, I'm 
 
 "Tirer à la courte paille" pour la calibration, [i]mon cul ouais.[/i] Ce tricheur a utilisé la magie de translocation et tout le monde là-bas le savait. S'il y a une chose qui me manque chez les Ziguranths, c'est qu'avec eux, il suffisait de surveiller les tours de passe-passe et de porter un capuchon anti-mental pour éviter de se faire arnaquer.
 
-En parlant d'arnaques, pourquoi on fait confiance à ce baiseur de cadavres d'ailleurs ? J'imagine que ça coûterait PLUS cher de fabriquer un faux aussi convaincant que ce qu'on a payé, mais... pourquoi Tannen aurait-il fait un portail qui ne fonctionne que sur les vivants, pour ensuite l'utiliser pour payer un nécromancien, [i]le seul type de personne qui appellerait ça un inconvénient ?[/i]
+En parlant d'arnaques, pourquoi on fait confiance à ce baiseur de cadavres d'ailleurs ? J'imagine que ça coûterait PLUS cher de fabriquer un faux aussi convaincant que ce qu'on a payé, mais... pourquoi Tannen aurait-il fait un portail qui ne fonctionne que sur les vivants, pour ensuite l'utiliser pour payer un nécromancien, [i]le seul type de personne qui appellerait ça un inconvénient ?[/i]
 
 Eh bien, je suppose que c'est ce qui faisait de lui un alchimiste [i]fou[/i], et pas un riche fabricant de potions vivant confortablement. Ce n'est pas comme si quelqu'un pouvait lui demander maintenant, sauf ceux à qui on a pris cet autel.
 
@@ -2653,7 +2653,7 @@ Bref... Korbek, si tu lis ceci, ça veut dire que ces nains de jardin ont encore
 
 Sérieusement, j'écris cette note pour que, même si je me fais tuer là-dedans, je vous rende service. Si je suis mort, j'apprécierais que vous montriez votre gratitude en vous assurant que ce fils de traînée mordu aux chevilles ait joué sa dernière partie de chaises musicales avec les pailles.
 ]], "_t")
-t("stnaiG maetS :84 retpahC ,seicepS eht fo tnemssessA s'tonyarG ralohcS", "Ruepav ed stnaéG : 84 ertipahc ,tonyarG tiduré'l rap secèpse sed noitaulavÉ", "_t")
+t("stnaiG maetS :84 retpahC ,seicepS eht fo tnemssessA s'tonyarG ralohcS", "Ruepav ed stnaéG : 84 ertipahc ,tonyarG tiduré'l rap secèpse sed noitaulavÉ", "_t")
 t([[.elpoep sih yduts ot ecneserp ym detseuqer eh dna ,htiw railimafnu erew elpoep sih seiceps eht lla fo weivrevo cisab a mih evig ot sgnitirw ym nwohs saw flesmih sorysaK rolicnuoC dnarG ,yletanutroF  .tsaE eht ot latrop eht esu ot nailivic a rof elbissopmi ylraen s'ti ,yaw rehto eht kool ot sdraug eht ebirb ot dlog hguone htiw tnahcrem a ro ,kaloT gniK fo evitaler doolb a ,nezitic llawnuS a er'uoy sselnu taht smees ti - hcraeser ym tcudnoc ot em rof reisae yna ti edam ytimixorp eht taht toN  !seson ruo rednu thgir ylraen gnidih saw noitazilivic decnavda na hcus kniht oT
 
 .maets dezirusserp fo tsrub ro maerts a stime ,hctaw ot gnitrecnocsid rehtar gnieb ot noitidda ni ,hcihw ,ylediw dnetsid ro tuhs laes ot meht lliw nac yeht tub ,lla ta gnihton ro tsim eltneg a rehtie time dna elbisivni ylraen era yeht tser ta ;siht revo lortnoc suoicsnoc detimil evah yehT  .maets dezirusserp gnittime fo elbapac era hcihw stnev dna serop suoremun sah niks rieht - deman era yeht hcihw rof ,maets rieht ylniatrec tsomla si tiart lacisyhp gnihsiugnitsid tsom riehT  .(arakiaD fo stnaig gnorts ylevitpeced tey ,ylgnag eht ot tsartnoc ni) edis ykcots eht no ylthgils dna llat teef 01-8 yeht erew ,ekil kool dluow snamuh tahw ot ralimis ylgnikirts era stnaiG maetS
@@ -2664,19 +2664,19 @@ t([[.elpoep sih yduts ot ecneserp ym detseuqer eh dna ,htiw railimafnu erew elpo
 
 .detsat reve evah I ehtnisba tseb eht ekam ot woh denrael evah yeht taht eton laiceps ekam tsum I leef I ,esnes retaerg a ni elpoep somtA eht no stcelfer ti woh yas tonnac I hguohtlA  .("devlovni lla rof gnissarabme ylpeed saw" em llet ylno dluow sorysaK hcihw ,ramalgarT gniK rednu doirep feirb a morf edisa) tropsdoolb dna ycarcomed neewteb esimorpmoc tnerappa na yb nesohc si ,ylgnidrocca ,tnemnrevog riehT  .stnev s'eno morf maets erom tuo ecrof ot elba gnieb ylpmis RO noitcurtsnoc tneiciffe erom hguorht lufrewop erom edam eb nac hcet-maets taht tcaf eht ot gniwo spahrep ,stiusrup lautcelletni sa hcum sa yltcaxe tsomla ssentif lacisyhp eulav yeht taht si ees ot elba saw I gniton htrow thgisni repeed ylno eht ;yats feirb ym gnirud yteicos siht ezylana ylluf ot epoh ton dluoc I  .evitcepsrep hserf emos snezitic sih tnarg ot smodgniK deillA dna llawnuS eht htiw edart nepo nugeb sah ohw ,sorysaK ot gnidrocca ,ytilaer ot noitcennocsid dna yrtsihpos fo niarts a deretsof osla sah ti ,poleved yteicos rieht tel ot ecaep meht nevig sah noitalosi siht elihW
 
-.emoc ot ega na rof su htiw seilla gnirudne eb lliw yeht taht derusne sah [b]SNEVAEH EHT FO REGAVAR TNEDUPMI ,SUTALOMMI[/b] reednammoc ot stpmetta s'redael rieht gnitrawht dna noillebeR kurK eht gnihsurc ni pleh riehT  .sevlesmeht rof seitic rieht ees ot dewolla eb noos lliw flesym naht rehto sredistuo spahrep dna ,nosrep ni meht fo erom teem ot ytinutroppo eht niag noos lliw ew ,spihsria morf deppord stcurtsnoc aiv enod llits si somtA eht htiw tcatnoc ruo fo tsom hguohtla ,esac eht revetahW  ?sesoprup lasopsid rof latropraf yrotarolpxe na gnisu tuoba gnihtemos - layE'jaM fo oreH eht htiw gniteem a degnarra sah eh rof ,regnol yna em ynapmocca tonnac eh em sllet sorysaK  .siht naht erom nrael ot hguone gnol rof meht yduts ot elba ton saw I ,salA]], [[.elpuep nos reiduté ruop ecnesérp am édnamed a li te ,sap tiassiannoc en elpuep nos euq secèpse sel setuot ed larénég uçrepa nu riova'd nifa stircé sem erttemer uv tse's sorysaK relliesnoC dnarG el ,tnemesuerueH .tsE'l srev liatrop el retnurpme'd livic nu à elbissopmi tnemisauq tios li ,sruellia redrager eriaf ruel te sedrag sel reyoduos ruop ro'd zessa ceva dnahcram nu uo kaloT ior ud tnerap nu ,erialoS ruM ud neyotic nu ertê'd sniom à'uq elbmes li - sehcrehcer sem renem ruop ehcât al étilicaf tia'm étimixorp ettec euq sap noN ! zen erton suos euqserp tiahcac es eécnava issua noitasilivic enu'uq eriD
+.emoc ot ega na rof su htiw seilla gnirudne eb lliw yeht taht derusne sah [b]SNEVAEH EHT FO REGAVAR TNEDUPMI ,SUTALOMMI[/b] reednammoc ot stpmetta s'redael rieht gnitrawht dna noillebeR kurK eht gnihsurc ni pleh riehT  .sevlesmeht rof seitic rieht ees ot dewolla eb noos lliw flesym naht rehto sredistuo spahrep dna ,nosrep ni meht fo erom teem ot ytinutroppo eht niag noos lliw ew ,spihsria morf deppord stcurtsnoc aiv enod llits si somtA eht htiw tcatnoc ruo fo tsom hguohtla ,esac eht revetahW  ?sesoprup lasopsid rof latropraf yrotarolpxe na gnisu tuoba gnihtemos - layE'jaM fo oreH eht htiw gniteem a degnarra sah eh rof ,regnol yna em ynapmocca tonnac eh em sllet sorysaK  .siht naht erom nrael ot hguone gnol rof meht yduts ot elba ton saw I ,salA]], [[.elpuep nos reiduté ruop ecnesérp am édnamed a li te ,sap tiassiannoc en elpuep nos euq secèpse sel setuot ed larénég uçrepa nu riova'd nifa stircé sem erttemer uv tse's sorysaK relliesnoC dnarG el ,tnemesuerueH .tsE'l srev liatrop el retnurpme'd livic nu à elbissopmi tnemisauq tios li ,sruellia redrager eriaf ruel te sedrag sel reyoduos ruop ro'd zessa ceva dnahcram nu uo kaloT ior ud tnerap nu ,erialoS ruM ud neyotic nu ertê'd sniom à'uq elbmes li - sehcrehcer sem renem ruop ehcât al étilicaf tia'm étimixorp ettec euq sap noN ! zen erton suos euqserp tiahcac es eécnava issua noitasilivic enu'uq eriD
 
-.noisserp suos ruepav ed eéffuob enu uo tej nu ettejorp ,revresbo à tnatrecnocéd zessa ertê'd sulp ne ,iuq ec ,tnemegral retalid sel uo rerutbo sel tnevuep sli siam ,tuot ud neir eriov ,emurb erègél enu'uq tnettemé'n te selbisivni euqserp tnos sli ,soper ua ; sussed-àl étimil tneicsnoc elôrtnoc nu'uq tno'n slI .noisserp suos ruepav al ed erttemé'd selbapac secifiro te serop xuerbmon ed etropmoc uaep ruel - mon ruel tnerit sli tnod ,ruepav ruel tnemeniatrec euqserp tse fitcnitsid sulp el euqisyhp tiart rueL .(araikaD ed eénnoçpuosni ecrof enu'd siam sédnagnigéd stnaég xua tnemeriartnoc) supart sulp uep nu tneiaté te sertèm 3 te 5,2 ertne tneiarusem sli's sniamuh sed tneiares euq ec à tnemegnarté tnelbmesser ruepav ed stnaéG seL
+.noisserp suos ruepav ed eéffuob enu uo tej nu ettejorp ,revresbo à tnatrecnocéd zessa ertê'd sulp ne ,iuq ec ,tnemegral retalid sel uo rerutbo sel tnevuep sli siam ,tuot ud neir eriov ,emurb erègél enu'uq tnettemé'n te selbisivni euqserp tnos sli ,soper ua ; sussed-àl étimil tneicsnoc elôrtnoc nu'uq tno'n slI .noisserp suos ruepav al ed erttemé'd selbapac secifiro te serop xuerbmon ed etropmoc uaep ruel - mon ruel tnerit sli tnod ,ruepav ruel tnemeniatrec euqserp tse fitcnitsid sulp el euqisyhp tiart rueL .(araikaD ed eénnoçpuosni ecrof enu'd siam sédnagnigéd stnaég xua tnemeriartnoc) supart sulp uep nu tneiaté te sertèm 3 te 5,2 ertne tneiarusem sli's sniamuh sed tneiares euq ec à tnemegnarté tnelbmesser ruepav ed stnaéG seL
 
-.ceva sesohc ed tnatua rilpmocca'd simrep a ruel iuq evitiutni étilauq ettec ertê-tuep tse'c ; noitaripser al euq ruepav ed stnaéG xua tnemellerutan issua tnenneiv iuq stnemetsuja sed te noitnetta enu egixe edohtém ettec siam ,uaenruof nu snad uae'l ed rilliuob tnasiaf ne unetbo ertê tnemeuqiroéht tiarruop erialimis teffe nU .sexelpmoc sulp sruojuot semsinacém sed ,àl ed ,siup ,noisserp suos erreip ed rueyotten ed etros enu trevuocéd tno sli ,àl ed ; telffis elpmis nu tiaté "hcetopav" ed tnemélé reimerp tuot el euq tnemriffa sli ,sehportsatac sertua'd te slennoisacco seidnecni'd srol sudrep été tneia stnaég sed setxet sneicna sulp sel euq neiB .seuqillatém semsinacém ed liatnevé nu tuot rennoitcnof eriaf te retnemila ruop ruepav ettec resilitu tnemmoc évuort tno sli ,esueinégni zessa noçaf eD
+.ceva sesohc ed tnatua rilpmocca'd simrep a ruel iuq evitiutni étilauq ettec ertê-tuep tse'c ; noitaripser al euq ruepav ed stnaéG xua tnemellerutan issua tnenneiv iuq stnemetsuja sed te noitnetta enu egixe edohtém ettec siam ,uaenruof nu snad uae'l ed rilliuob tnasiaf ne unetbo ertê tnemeuqiroéht tiarruop erialimis teffe nU .sexelpmoc sulp sruojuot semsinacém sed ,àl ed ,siup ,noisserp suos erreip ed rueyotten ed etros enu trevuocéd tno sli ,àl ed ; telffis elpmis nu tiaté "hcetopav" ed tnemélé reimerp tuot el euq tnemriffa sli ,sehportsatac sertua'd te slennoisacco seidnecni'd srol sudrep été tneia stnaég sed setxet sneicna sulp sel euq neiB .seuqillatém semsinacém ed liatnevé nu tuot rennoitcnof eriaf te retnemila ruop ruepav ettec resilitu tnemmoc évuort tno sli ,esueinégni zessa noçaf eD
 
- (.scrO sed tneiaté tnemmecér sèrt à'uqsuj snisiov slues sruel euqsiup ,elbisnehérpmoc tiaf à tuot tse euv ed tniop eC) .selbaérgaséd te serèissorg "serueiréfni secar" sel revuort tnemelpmis tneiasid élrap ia'j iuq à somtA sed trapulp al ,sregnarté xua eriaf tiarruop eihcélférri noitnevretni ruel euq ec ed te ,eriaf ruel tiarruop rueirétxe ednom el euq ec ed etniarc rap tiaté'c euq dnetérp sorysaK relliesnoC dnarG el is ; secar sertua sel ceva snoitcaretni sruel muminim ua tiudér tno slI .séuqidaré tnemerûs tiarua sel elle'uq xuerbmon uep is te sértnecnoc is tneiaté sli rac ,séuqnam tnemetèlpmoc tia sel euqigaM erulûrB al euq xue ruop ecnahc elbatirév enu tse'c ; selcèis sed siuped krolC ed sengatnom sel snad tnehcac es somtA sed ubirt al ed ruepav ed stnaéG seL
+ (.scrO sed tneiaté tnemmecér sèrt à'uqsuj snisiov slues sruel euqsiup ,elbisnehérpmoc tiaf à tuot tse euv ed tniop eC) .selbaérgaséd te serèissorg "serueiréfni secar" sel revuort tnemelpmis tneiasid élrap ia'j iuq à somtA sed trapulp al ,sregnarté xua eriaf tiarruop eihcélférri noitnevretni ruel euq ec ed te ,eriaf ruel tiarruop rueirétxe ednom el euq ec ed etniarc rap tiaté'c euq dnetérp sorysaK relliesnoC dnarG el is ; secar sertua sel ceva snoitcaretni sruel muminim ua tiudér tno slI .séuqidaré tnemerûs tiarua sel elle'uq xuerbmon uep is te sértnecnoc is tneiaté sli rac ,séuqnam tnemetèlpmoc tia sel euqigaM erulûrB al euq xue ruop ecnahc elbatirév enu tse'c ; selcèis sed siuped krolC ed sengatnom sel snad tnehcac es somtA sed ubirt al ed ruepav ed stnaéG seL
 
-.eétûog siamaj eia'j euq ehtnisba eruelliem al eriaf à sirppa tno sli'uq tnemerèilucitrap tuot reton à sneit ej ,egral sulp snes nu snad somtA elpuep ud elèvér alec euq ec erid essiup en ej euq neiB .("sésserétni sel suot ruop etnassarrabme tnemédnoforp tuf" elle'uq tid tnemelues a'm sorysaK tnod ,ramlagarT ior el suos edoirép evèrb enu trap à sim) tnalgnas trops te eitarcoméd ertne tnerappa simorpmoc nu noles isiohc tse ,ecneuqésnoc ne ,tnemenrevuog rueL .secifiro ses rap ruepav ed egatnavad rerébil ed elbapac tnaté ne tnemelpmis UO ecaciffe sulp noitcurtsnoc enu à ecârg ecnassiup ne rengag tuep hcetopav al euq ecrap ertê-tuep ,selleutcelletni sétivitca xua'uq ruelav ed tnatua euqserp euqisyhp emrof al à tnedrocca sli'uq tse reton up ia'j euq dnoforp sulp uep nu uçrepa lues el ; ruojés ferb nom tnarud étéicos ettec tnemenielp resylana rerépse siavuop en eJ .fuen drager nu sneyotic ses à rirffo'd nifa séillA semuayoR sel te erialoS ruM el ceva tnemetrevuo recremmoc à écnemmoc a iuq ,sorysaK sèrpa'd ,étilaér al ed tnemehcatéd nu te euqitsihpos al à ecnadnet enu irruon issua a li ,étéicos ruel reppolevéd ruop eriassecén xiap al énnod a ruel tnemelosi tec iS
+.eétûog siamaj eia'j euq ehtnisba eruelliem al eriaf à sirppa tno sli'uq tnemerèilucitrap tuot reton à sneit ej ,egral sulp snes nu snad somtA elpuep ud elèvér alec euq ec erid essiup en ej euq neiB .("sésserétni sel suot ruop etnassarrabme tnemédnoforp tuf" elle'uq tid tnemelues a'm sorysaK tnod ,ramlagarT ior el suos edoirép evèrb enu trap à sim) tnalgnas trops te eitarcoméd ertne tnerappa simorpmoc nu noles isiohc tse ,ecneuqésnoc ne ,tnemenrevuog rueL .secifiro ses rap ruepav ed egatnavad rerébil ed elbapac tnaté ne tnemelpmis UO ecaciffe sulp noitcurtsnoc enu à ecârg ecnassiup ne rengag tuep hcetopav al euq ecrap ertê-tuep ,selleutcelletni sétivitca xua'uq ruelav ed tnatua euqserp euqisyhp emrof al à tnedrocca sli'uq tse reton up ia'j euq dnoforp sulp uep nu uçrepa lues el ; ruojés ferb nom tnarud étéicos ettec tnemenielp resylana rerépse siavuop en eJ .fuen drager nu sneyotic ses à rirffo'd nifa séillA semuayoR sel te erialoS ruM el ceva tnemetrevuo recremmoc à écnemmoc a iuq ,sorysaK sèrpa'd ,étilaér al ed tnemehcatéd nu te euqitsihpos al à ecnadnet enu irruon issua a li ,étéicos ruel reppolevéd ruop eriassecén xiap al énnod a ruel tnemelosi tec iS
 
-.rinev à segâ sed ruop selèdif séilla sed xue'd tiaf a [b]XUEIC SED RUEGAVAR TNEDUPMI ,SUTALOMMI[/b] ed rerapme's ed fehc ruel ed sevitatnet sel reuojéd te kurK noillebér al resarcé ruop edia rueL .semêm-xue rap sétic sruel riov à sésirotua tôtneib tnores iom euq sregnarté sertua'd euq ertê-tuep te ,ennosrep ne egatnavad rertnocner ne'd noisacco'l tôtneib snorua suon ,selbaegirid sed siuped seéugral selleicifitra serutaérc sed rap erocne tnessap somtA sel ceva stcatnoc son ed trapulp al euq neib ,tios ne li'uq iouQ ? noitanimilé'd snif sed à erioratolpxe niatniol liatrop nu'd noitasilitu'l ed soporp à esohc euqleuq - layE'jaM ed soréH el ceva ertnocner enu ésinagro a li rac ,rengapmocca'm sulp tuep en li'uq tid em sorysaK .egatnavad erdnerppa ne ruop spmetgnol zessa reiduté sel up sap ia'n ej ,saléH]], "_t")
+.rinev à segâ sed ruop selèdif séilla sed xue'd tiaf a [b]XUEIC SED RUEGAVAR TNEDUPMI ,SUTALOMMI[/b] ed rerapme's ed fehc ruel ed sevitatnet sel reuojéd te kurK noillebér al resarcé ruop edia rueL .semêm-xue rap sétic sruel riov à sésirotua tôtneib tnores iom euq sregnarté sertua'd euq ertê-tuep te ,ennosrep ne egatnavad rertnocner ne'd noisacco'l tôtneib snorua suon ,selbaegirid sed siuped seéugral selleicifitra serutaérc sed rap erocne tnessap somtA sel ceva stcatnoc son ed trapulp al euq neib ,tios ne li'uq iouQ ? noitanimilé'd snif sed à erioratolpxe niatniol liatrop nu'd noitasilitu'l ed soporp à esohc euqleuq - layE'jaM ed soréH el ceva ertnocner enu ésinagro a li rac ,rengapmocca'm sulp tuep en li'uq tid em sorysaK .egatnavad erdnerppa ne ruop spmetgnol zessa reiduté sel up sap ia'n ej ,saléH]], "_t")
 t("races...?", "Races...?", "newLore category")
-t("Scholar Graynot's Assessment of the Species, Chapter 48: Steam Giants", "Évaluation des Espèces par l'Érudit Graynot, Chapitre 48 : Géants Vaporeux", "_t")
+t("Scholar Graynot's Assessment of the Species, Chapter 48: Steam Giants", "Évaluation des Espèces par l'Érudit Graynot, Chapitre 48 : Géants Vaporeux", "_t")
 t([[To think such an advanced civilization was hiding nearly right under our noses!  Not that the proximity made it any easier for me to conduct my research - it seems that unless you're a Sunwall citizen, a blood relative of King Tolak, or a merchant with enough gold to bribe the guards to look the other way, it's nearly impossible for a civilian to use the portal to the East.  Fortunately, Grand Councilor Kasyros himself was shown my writings to give him a basic overview of all the species his people were unfamiliar with, and he requested my presence to study his people.
 
 Steam Giants are strikingly similar to what humans would look like, were they 8-10 feet tall and slightly on the stocky side (in contrast to the gangly, yet deceptively strong giants of Daikara).  Their most distinguishing physical trait is almost certainly their steam, for which they are named - their skin has numerous pores and vents which are capable of emitting pressurized steam.  They have limited conscious control over this; at rest they are nearly invisible and emit either a gentle mist or nothing at all, but they can will them to seal shut or distend widely, which, in addition to being rather disconcerting to watch, emits a stream or burst of pressurized steam.
@@ -2687,18 +2687,18 @@ The Steam Giants of the Atmos Tribe have hidden in the Clork mountains for ages;
 
 While this isolation has given them peace to let their society develop, it has also fostered a strain of sophistry and disconnection to reality, according to Kasyros, who has begun open trade with the Sunwall and Allied Kingdoms to grant his citizens some fresh perspective.  I could not hope to fully analyze this society during my brief stay; the only deeper insight worth noting I was able to see is that they value physical fitness almost exactly as much as intellectual pursuits, perhaps owing to the fact that steam-tech can be made more powerful through more efficient construction OR simply being able to force out more steam from one's vents.  Their government, accordingly, is chosen by an apparent compromise between democracy and bloodsport (aside from a brief period under King Traglamar, which Kasyros would only tell me "was deeply embarassing for all involved").  Although I cannot say how it reflects on the Atmos people in a greater sense, I feel I must make special note that they have learned how to make the best absinthe I have ever tasted.
 
-Alas, I was not able to study them for long enough to learn more than this.  Kasyros tells me he cannot accompany me any longer, for he has arranged a meeting with the Hero of Maj'Eyal - something about using an exploratory farportal for disposal purposes?  Whatever the case, although most of our contact with the Atmos is still done via constructs dropped from airships, we will soon gain the opportunity to meet more of them in person, and perhaps outsiders other than myself will soon be allowed to see their cities for themselves.  Their help in crushing the Kruk Rebellion and thwarting their leader's attempts to commandeer [b]IMMOLATUS, IMPUDENT RAVAGER OF THE HEAVENS[/b] has ensured that they will be enduring allies with us for an age to come.]], [[Penser qu'une civilisation aussi avancée se cachait presque sous notre nez ! Non pas que la proximité ait facilité mes recherches - il semble qu'à moins d'être citoyen du Mur Solaire, parent de sang du Roi Tolak ou marchand avec assez d'or pour soudoyer les gardes pour qu'ils regardent ailleurs, il est presque impossible pour un civil d'utiliser le portail vers l'Est. Heureusement, le Grand Conseiller Kasyros lui-même a pu consulter mes écrits pour lui donner un aperçu de base de toutes les espèces que son peuple ne connaissait pas, et il a sollicité ma présence pour étudier son peuple.
+Alas, I was not able to study them for long enough to learn more than this.  Kasyros tells me he cannot accompany me any longer, for he has arranged a meeting with the Hero of Maj'Eyal - something about using an exploratory farportal for disposal purposes?  Whatever the case, although most of our contact with the Atmos is still done via constructs dropped from airships, we will soon gain the opportunity to meet more of them in person, and perhaps outsiders other than myself will soon be allowed to see their cities for themselves.  Their help in crushing the Kruk Rebellion and thwarting their leader's attempts to commandeer [b]IMMOLATUS, IMPUDENT RAVAGER OF THE HEAVENS[/b] has ensured that they will be enduring allies with us for an age to come.]], [[Penser qu'une civilisation aussi avancée se cachait presque sous notre nez ! Non pas que la proximité ait facilité mes recherches - il semble qu'à moins d'être citoyen du Mur Solaire, parent de sang du Roi Tolak ou marchand avec assez d'or pour soudoyer les gardes pour qu'ils regardent ailleurs, il est presque impossible pour un civil d'utiliser le portail vers l'Est. Heureusement, le Grand Conseiller Kasyros lui-même a pu consulter mes écrits pour lui donner un aperçu de base de toutes les espèces que son peuple ne connaissait pas, et il a sollicité ma présence pour étudier son peuple.
 
-Les Géants Vaporeux ressemblent étrangement à ce à quoi ressembleraient des humains s'ils mesuraient 2,5 à 3 mètres et étaient un peu trapus (contrairement aux géants de Daikara, dégingandés mais trompeusement forts). Leur trait physique le plus distinctif est presque certainement leur vapeur, d'où leur nom - leur peau possède de nombreux pores et évents capables d'émettre de la vapeur pressurisée. Ils ont un contrôle conscient limité sur cela ; au repos, ils sont presque invisibles et émettent une légère brume ou rien du tout, mais ils peuvent choisir de les sceller ou de les ouvrir largement, ce qui, en plus d'être assez déconcertant à regarder, émet un jet ou une bouffée de vapeur pressurisée.
+Les Géants Vaporeux ressemblent étrangement à ce à quoi ressembleraient des humains s'ils mesuraient 2,5 à 3 mètres et étaient un peu trapus (contrairement aux géants de Daikara, dégingandés mais trompeusement forts). Leur trait physique le plus distinctif est presque certainement leur vapeur, d'où leur nom - leur peau possède de nombreux pores et évents capables d'émettre de la vapeur pressurisée. Ils ont un contrôle conscient limité sur cela ; au repos, ils sont presque invisibles et émettent une légère brume ou rien du tout, mais ils peuvent choisir de les sceller ou de les ouvrir largement, ce qui, en plus d'être assez déconcertant à regarder, émet un jet ou une bouffée de vapeur pressurisée.
 
-De manière ingénieuse, ils ont trouvé comment utiliser cette vapeur pour alimenter et faire fonctionner un large éventail de mécanismes métalliques. Bien que les textes les plus anciens des géants aient été perdus lors d'incendies occasionnels et d'autres désastres, ils prétendent que la première "vapotech" était un simple sifflet ; à partir de là, ils ont découvert une sorte de nettoyeur de pierre pressurisé, puis des mécanismes de plus en plus complexes. Un effet similaire peut théoriquement être obtenu en utilisant une fournaise pour faire bouillir l'eau, mais cette méthode nécessite une attention et des ajustements qui viennent aussi naturellement aux Géants Vaporeux que la respiration ; c'est peut-être cette qualité intuitive qui leur a rendu si facile d'accomplir autant de choses avec.
+De manière ingénieuse, ils ont trouvé comment utiliser cette vapeur pour alimenter et faire fonctionner un large éventail de mécanismes métalliques. Bien que les textes les plus anciens des géants aient été perdus lors d'incendies occasionnels et d'autres désastres, ils prétendent que la première "vapotech" était un simple sifflet ; à partir de là, ils ont découvert une sorte de nettoyeur de pierre pressurisé, puis des mécanismes de plus en plus complexes. Un effet similaire peut théoriquement être obtenu en utilisant une fournaise pour faire bouillir l'eau, mais cette méthode nécessite une attention et des ajustements qui viennent aussi naturellement aux Géants Vaporeux que la respiration ; c'est peut-être cette qualité intuitive qui leur a rendu si facile d'accomplir autant de choses avec.
 
-Les Géants Vaporeux de la Tribu Atmos se sont cachés dans les montagnes Clork pendant des lustres ; il est vraiment heureux pour eux que le cataclysme magique les ait totalement manqués, car ils étaient si concentrés et si peu nombreux qu'il les aurait sûrement éradiqués. Ils ont maintenu leurs interactions avec les autres races au minimum ; bien que le Grand Conseiller Kasyros affirme que cela était dû à la peur de ce que le monde extérieur pourrait leur faire, et de ce que leur intervention négligente pourrait faire aux étrangers, la plupart des autres Atmos avec qui j'ai parlé prétendaient simplement trouver les "races inférieures" grossières et désagréables. (C'est un point de vue tout à fait compréhensible, étant donné que leurs seuls voisins jusqu'à récemment étaient des Orcs.)
+Les Géants Vaporeux de la Tribu Atmos se sont cachés dans les montagnes Clork pendant des lustres ; il est vraiment heureux pour eux que le cataclysme magique les ait totalement manqués, car ils étaient si concentrés et si peu nombreux qu'il les aurait sûrement éradiqués. Ils ont maintenu leurs interactions avec les autres races au minimum ; bien que le Grand Conseiller Kasyros affirme que cela était dû à la peur de ce que le monde extérieur pourrait leur faire, et de ce que leur intervention négligente pourrait faire aux étrangers, la plupart des autres Atmos avec qui j'ai parlé prétendaient simplement trouver les "races inférieures" grossières et désagréables. (C'est un point de vue tout à fait compréhensible, étant donné que leurs seuls voisins jusqu'à récemment étaient des Orcs.)
 
-Bien que cet isolement leur ait donné la paix pour laisser leur société se développer, il a aussi favorisé une forme de sophisme et de déconnexion de la réalité, selon Kasyros, qui a commencé un commerce ouvert avec le Mur Solaire et les Royaumes Alliés pour donner à ses citoyens une perspective nouvelle. Je ne pouvais espérer analyser pleinement cette société lors de mon bref séjour ; la seule perspicacité plus profonde digne d'être notée que j'ai pu voir est qu'ils valorisent la condition physique presque autant que les activités intellectuelles, peut-être parce que la vapeur-tech peut être rendue plus puissante grâce à une construction plus efficace OU simplement par la capacité de forcer plus de vapeur hors de ses évents. Leur gouvernement, par conséquent, est choisi par un compromis apparent entre démocratie et sport de combat (mis à part une brève période sous le Roi Traglamar, dont Kasyros m'a seulement dit qu'elle "fut profondément embarrassante pour toutes les personnes impliquées"). Bien que je ne puisse pas dire comment cela se reflète sur le peuple Atmos dans un sens plus large, je sens que je dois noter spécialement qu'ils ont appris à fabriquer la meilleure absinthe que j'aie jamais goûtée.
+Bien que cet isolement leur ait donné la paix pour laisser leur société se développer, il a aussi favorisé une forme de sophisme et de déconnexion de la réalité, selon Kasyros, qui a commencé un commerce ouvert avec le Mur Solaire et les Royaumes Alliés pour donner à ses citoyens une perspective nouvelle. Je ne pouvais espérer analyser pleinement cette société lors de mon bref séjour ; la seule perspicacité plus profonde digne d'être notée que j'ai pu voir est qu'ils valorisent la condition physique presque autant que les activités intellectuelles, peut-être parce que la vapeur-tech peut être rendue plus puissante grâce à une construction plus efficace OU simplement par la capacité de forcer plus de vapeur hors de ses évents. Leur gouvernement, par conséquent, est choisi par un compromis apparent entre démocratie et sport de combat (mis à part une brève période sous le Roi Traglamar, dont Kasyros m'a seulement dit qu'elle "fut profondément embarrassante pour toutes les personnes impliquées"). Bien que je ne puisse pas dire comment cela se reflète sur le peuple Atmos dans un sens plus large, je sens que je dois noter spécialement qu'ils ont appris à fabriquer la meilleure absinthe que j'aie jamais goûtée.
 
-Hélas, je n'ai pas pu les étudier assez longtemps pour en apprendre davantage. Kasyros me dit qu'il ne peut plus m'accompagner, car il a organisé une rencontre avec le Héros de Maj'Eyal - quelque chose concernant l'utilisation d'un lointain-portail exploratoire à des fins de mise au rebut ? Quoi qu'il en soit, bien que la plupart de nos contacts avec les Atmos se fassent encore via des constructions lâchées depuis des dirigeables, nous aurons bientôt l'opportunité de rencontrer davantage d'entre eux en personne, et peut-être que d'autres étrangers que moi seront bientôt autorisés à voir leurs cités par eux-mêmes. Leur aide pour écraser la Rébellion Kruk et contrecarrer les tentatives de leur chef de réquisitionner [b]IMMOLATUS, IMPUDENT DÉVASTATEUR DES CIEUX[/b] a assuré qu'ils seront des alliés durables avec nous pour une ère à venir.]], "_t")
-t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "Évaluation des Espèces par l'Érudit Graynot, Chapitre 83 : Wei...", "_t")
+Hélas, je n'ai pas pu les étudier assez longtemps pour en apprendre davantage. Kasyros me dit qu'il ne peut plus m'accompagner, car il a organisé une rencontre avec le Héros de Maj'Eyal - quelque chose concernant l'utilisation d'un lointain-portail exploratoire à des fins de mise au rebut ? Quoi qu'il en soit, bien que la plupart de nos contacts avec les Atmos se fassent encore via des constructions lâchées depuis des dirigeables, nous aurons bientôt l'opportunité de rencontrer davantage d'entre eux en personne, et peut-être que d'autres étrangers que moi seront bientôt autorisés à voir leurs cités par eux-mêmes. Leur aide pour écraser la Rébellion Kruk et contrecarrer les tentatives de leur chef de réquisitionner [b]IMMOLATUS, IMPUDENT DÉVASTATEUR DES CIEUX[/b] a assuré qu'ils seront des alliés durables avec nous pour une ère à venir.]], "_t")
+t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "Évaluation des Espèces par l'Érudit Graynot, Chapitre 83 : Wei...", "_t")
 t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "(Cette note avait déjà pris feu quand l'anomalie paradoxale l'a extraite d'une autre ligne temporelle. Vous n'avez eu que le temps de lire une partie du titre avant qu'elle ne soit complètement consumée.)", "_t")
 -- texte non traduit
 --[==[
@@ -2727,23 +2727,23 @@ We held strong when the other Prides came for us, and we were fighting with weap
 
 The Atmos, however, did not see the dire circumstances we were in.  They did not see the threat we faced, and I doubt that even if the Grand Architect of the Pride had told them what she knew, they would have listened.  All they saw was their tools of creation being used to destroy, their beautiful inventions being used for something so monstrous, their darling clever "children" causing bloody carnage on a scale hundreds of times greater than they'd ever seen.  They denounced us, and those who had begun to mingle with us promptly retreated back to the mountains.  We were no longer welcome using their technology, and perhaps not even living near their mountains.
 
-We will miss their company, their ancient wisdom, and their cautious kindness.  We will not miss their squeamish ignorance and pompous self-righteousness.]], [[Notre fierté n'a jamais été tenue en haute estime par les autres. Nous étions l'épine dorsale de l'armée de Garkul : les convoyeurs de ravitaillement, les constructeurs de routes, les médecins soignant les blessés — toutes les fonctions nécessaires pour soutenir ceux qui combattaient glorieusement au coeur de la mêlée... Hélas, tout cela signifiait simplement que les autres acceptaient à peine notre utilité, dissimulant mal leur dégoût pour nous, ces "lâches" et ces "mauviettes". Garkul nous défendait chaque fois que l'occasion se présentait, si bien que leurs préjugés demeuraient sans conséquence jusqu'à sa défaite ; malheureusement, dès que les Royaumes Alliés commencèrent à nous repousser et à attaquer les villes fortifiées que nous avions bâties à Maj'Eyal, on nous reprocha de ne pas les avoir rendues assez solides pour résister à tous les assaillants.
+We will miss their company, their ancient wisdom, and their cautious kindness.  We will not miss their squeamish ignorance and pompous self-righteousness.]], [[Notre fierté n'a jamais été tenue en haute estime par les autres. Nous étions l'épine dorsale de l'armée de Garkul : les convoyeurs de ravitaillement, les constructeurs de routes, les médecins soignant les blessés — toutes les fonctions nécessaires pour soutenir ceux qui combattaient glorieusement au coeur de la mêlée... Hélas, tout cela signifiait simplement que les autres acceptaient à peine notre utilité, dissimulant mal leur dégoût pour nous, ces "lâches" et ces "mauviettes". Garkul nous défendait chaque fois que l'occasion se présentait, si bien que leurs préjugés demeuraient sans conséquence jusqu'à sa défaite ; malheureusement, dès que les Royaumes Alliés commencèrent à nous repousser et à attaquer les villes fortifiées que nous avions bâties à Maj'Eyal, on nous reprocha de ne pas les avoir rendues assez solides pour résister à tous les assaillants.
 
-"À quoi servent-ils ?" demanda un jour Rak'Shor. "Même quand ils se cachent derrière nous, ils ne réussissent toujours rien qui vaille !" Lorsqu'il fut révélé que notre chef de l'époque avait tenu tête aux Royaumes Alliés dans l'une de leurs forteresses pour gagner suffisamment de temps afin que la plupart des femmes et des enfants de notre Fierté se retirent vers Var'Eyal, en propulsant d'anciens golems de Nargol dans les rangs humains à l'aide de trébuchets, les accusations de lâcheté cédèrent la place à celles d'égoïsme et de trahison.
+"À quoi servent-ils ?" demanda un jour Rak'Shor. "Même quand ils se cachent derrière nous, ils ne réussissent toujours rien qui vaille !" Lorsqu'il fut révélé que notre chef de l'époque avait tenu tête aux Royaumes Alliés dans l'une de leurs forteresses pour gagner suffisamment de temps afin que la plupart des femmes et des enfants de notre Fierté se retirent vers Var'Eyal, en propulsant d'anciens golems de Nargol dans les rangs humains à l'aide de trébuchets, les accusations de lâcheté cédèrent la place à celles d'égoïsme et de trahison.
 
-Nous restâmes silencieux à ce sujet, espérant leur faire changer d'avis en reconstruisant les villes orcs de Var'Eyal, espérant qu'ils finiraient par entendre raison quand ils auraient un toit sur la tête et des puits pour s'abreuver, grâce à notre Fierté ; cela sembla fonctionner pour un temps. Nous gardâmes nos distances avec les autres, bâtissant nos propres foyers dans un coin reculé du continent, n'envoyant que de petits groupes pour effectuer de menues réparations et constructions. Les murs que nous érigions étaient assez solides pour empêcher les forces du Mur Solaire de simplement les franchir, et cela semblait suffire.
+Nous restâmes silencieux à ce sujet, espérant leur faire changer d'avis en reconstruisant les villes orcs de Var'Eyal, espérant qu'ils finiraient par entendre raison quand ils auraient un toit sur la tête et des puits pour s'abreuver, grâce à notre Fierté ; cela sembla fonctionner pour un temps. Nous gardâmes nos distances avec les autres, bâtissant nos propres foyers dans un coin reculé du continent, n'envoyant que de petits groupes pour effectuer de menues réparations et constructions. Les murs que nous érigions étaient assez solides pour empêcher les forces du Mur Solaire de simplement les franchir, et cela semblait suffire.
 
 Hélas, cette acceptation ne devait ni croître ni durer. Une nuit fatidique, la Grande Architecte Kruk revint en courant d'une réunion avec les autres chefs des Fiertés, nous disant que nous devions partir immédiatement et que les femmes devaient passer en premier. À ce jour, nous ne savons toujours pas avec certitude ce qui la poussa à une telle panique... elle nous dit seulement que nous ne voudrions jamais la paix avec les autres Fiertés si nous savions de quoi nous fuyions, et que nous aurions peut-être besoin de cette paix un jour. En quelques jours, nous construisîmes rapidement un pont vers la Péninsule de Clork, regardant par-dessus notre épaule vers les autres Fiertés pendant que nous travaillions, et la nuit où le dernier Orc traversa, Kruk embrasa le pont avec des flèches enflammées. Sur la rive lointaine, nous ne pouvions voir que les torches de ceux que nous avions tout juste réussi à fuir.
 
-À peine avions-nous eu le temps de soupirer de soulagement qu'un fracas tonnant mugit au-dessus de nous, et une vive lumière descendit du ciel, nous illuminant mais laissant les terres alentour dans l'obscurité. Un curieux golem en tomba, fait de ressorts et d'engrenages plutôt que de runes et de pierre. Il parla d'une voix rauque mais à la sonorité organique, demandant ce qui s'était passé et ce qui avait causé ces lumières et ces bruits au coeur de la nuit ; nous lui dîmes que nous avions fui le continent pour notre propre sécurité, et que nous cherchions seulement un endroit où exister. Des crochets descendirent du dirigeable vrombissant au-dessus, remontant la créature artificielle, et il repartit sans un mot de plus.
+À peine avions-nous eu le temps de soupirer de soulagement qu'un fracas tonnant mugit au-dessus de nous, et une vive lumière descendit du ciel, nous illuminant mais laissant les terres alentour dans l'obscurité. Un curieux golem en tomba, fait de ressorts et d'engrenages plutôt que de runes et de pierre. Il parla d'une voix rauque mais à la sonorité organique, demandant ce qui s'était passé et ce qui avait causé ces lumières et ces bruits au coeur de la nuit ; nous lui dîmes que nous avions fui le continent pour notre propre sécurité, et que nous cherchions seulement un endroit où exister. Des crochets descendirent du dirigeable vrombissant au-dessus, remontant la créature artificielle, et il repartit sans un mot de plus.
 
-Nous trouvâmes un foyer convenable de l'autre côté de la chaîne de montagnes, protégé par les collines environnantes et pourtant suffisamment fertile pour nous nourrir. Une fois installés, les dirigeables et les créatures artificielles commencèrent à nous rendre visite de plus en plus souvent, se contentant d'abord d'observer, puis conversant avec nous et nous aidant même à bâtir des maisons. Il ne fallut pas longtemps avant que l'un des maîtres des créatures artificielles vienne enfin nous parler en personne ; il se présenta comme l'un des Atmos, les Géants Vaporeux que nous avions si longtemps pris pour un simple mythe ancien. C'était un peuple étrange, que nous commençâmes à admirer au fil de notre amitié naissante. Sages et posés tout en valorisant la force, ni trop arrogants ni trop timides... un brin frivoles et excentriques, certes, mais vivre seul pendant d'innombrables ères au sommet d'une montagne ferait cela à n'importe qui, pensions-nous. De même, ils semblaient nous voir comme leurs enfants turbulents mais talentueux, et lorsqu'ils commencèrent à nous enseigner leurs machineries fonctionnant à la vapeur, ils furent impressionnés par la rapidité avec laquelle nous nous y adaptâmes et y apportâmes des améliorations. Ils nous offraient guidance et sagesse, nous leur apportions dynamisme et innovation ; nous aurions pu devenir de véritables alliés, si seulement nous avions eu suffisamment de temps.
+Nous trouvâmes un foyer convenable de l'autre côté de la chaîne de montagnes, protégé par les collines environnantes et pourtant suffisamment fertile pour nous nourrir. Une fois installés, les dirigeables et les créatures artificielles commencèrent à nous rendre visite de plus en plus souvent, se contentant d'abord d'observer, puis conversant avec nous et nous aidant même à bâtir des maisons. Il ne fallut pas longtemps avant que l'un des maîtres des créatures artificielles vienne enfin nous parler en personne ; il se présenta comme l'un des Atmos, les Géants Vaporeux que nous avions si longtemps pris pour un simple mythe ancien. C'était un peuple étrange, que nous commençâmes à admirer au fil de notre amitié naissante. Sages et posés tout en valorisant la force, ni trop arrogants ni trop timides... un brin frivoles et excentriques, certes, mais vivre seul pendant d'innombrables ères au sommet d'une montagne ferait cela à n'importe qui, pensions-nous. De même, ils semblaient nous voir comme leurs enfants turbulents mais talentueux, et lorsqu'ils commencèrent à nous enseigner leurs machineries fonctionnant à la vapeur, ils furent impressionnés par la rapidité avec laquelle nous nous y adaptâmes et y apportâmes des améliorations. Ils nous offraient guidance et sagesse, nous leur apportions dynamisme et innovation ; nous aurions pu devenir de véritables alliés, si seulement nous avions eu suffisamment de temps.
 
 Toute bonne chose a une fin, semble-t-il. Un jour, un éclaireur affolé courut jusqu'à notre camp et annonça qu'une armée orc était arrivée par bateau sur les rivages de la Péninsule de Clork, et fondait sur nous avec des intentions hostiles. Quoi qu'ils aient voulu à l'origine, ce qui avait poussé la Grande Architecte Kruk à fuir, ils n'étaient plus disposés à s'en passer.
 
-Nous le signalâmes aux Atmos, qui nous dirent simplement de leur parler raison ; ils n'avaient manifestement jamais été attaqués ! Nous n'obtiendrions aucune aide de leur part, pas même quand nos vies en dépendaient manifestement. À la place, la Grande Architecte Kruk nous présenta une série de plans qu'elle avait conçus, qu'elle n'avait osé révéler jusqu'alors par crainte que les Atmos ne les voient — des plans montrant comment transformer nos utiles engins à vapeur en armements d'une redoutable efficacité. Un harnais pour manier les grandes scies circulaires tournoyantes comme des armes, des générateurs de vapeur portables pour alimenter nos machines comme le faisaient les Atmos sans être reliés à un tuyau ou une conduite, un moyen de supprimer les mécanismes de sécurité des pistolets à clous et d'en remplacer les canons pour qu'ils tirent des balles de fronde à des vitesses incroyables, et une version géante de l'appareil de galvanoplastie qu'ils nous avaient offert, capable d'électrocuter des dizaines d'envahisseurs à la fois...
+Nous le signalâmes aux Atmos, qui nous dirent simplement de leur parler raison ; ils n'avaient manifestement jamais été attaqués ! Nous n'obtiendrions aucune aide de leur part, pas même quand nos vies en dépendaient manifestement. À la place, la Grande Architecte Kruk nous présenta une série de plans qu'elle avait conçus, qu'elle n'avait osé révéler jusqu'alors par crainte que les Atmos ne les voient — des plans montrant comment transformer nos utiles engins à vapeur en armements d'une redoutable efficacité. Un harnais pour manier les grandes scies circulaires tournoyantes comme des armes, des générateurs de vapeur portables pour alimenter nos machines comme le faisaient les Atmos sans être reliés à un tuyau ou une conduite, un moyen de supprimer les mécanismes de sécurité des pistolets à clous et d'en remplacer les canons pour qu'ils tirent des balles de fronde à des vitesses incroyables, et une version géante de l'appareil de galvanoplastie qu'ils nous avaient offert, capable d'électrocuter des dizaines d'envahisseurs à la fois...
 
-Nous tînmes bon lorsque les autres Fiertés vinrent nous chercher, et nous combattîmes avec des armes qu'ils n'avaient jamais rencontrées, infligeant des blessures qu'ils n'avaient jamais appris à endurer ni à soigner, maniant des forces qu'ils ne pouvaient espérer ni comprendre ni affronter. Le vacarme strident des scies circulaires déchirant les armures et tranchant les membres, les cris des chevaucheurs d'anciens dragons de Gorbat arrachés du ciel par de gigantesques grappins, l'odeur de chair orcique grillée jusqu'aux os par la foudre ou ébouillantée par des jets de vapeur, le crépitement des fusils à vapeur transformant des formations d'assaut en tas de cadavres — ces sensations pourraient hanter les cauchemars des Atmos et des autres Fiertés, mais pour nous, c'étaient les doux sons, images et odeurs de la victoire et de la sécurité. Nous l'avions emporté, avec seulement une poignée de morts dans nos rangs avant qu'ils ne s'enfuient. La Fierté Kruk ne serait pas conquise.
+Nous tînmes bon lorsque les autres Fiertés vinrent nous chercher, et nous combattîmes avec des armes qu'ils n'avaient jamais rencontrées, infligeant des blessures qu'ils n'avaient jamais appris à endurer ni à soigner, maniant des forces qu'ils ne pouvaient espérer ni comprendre ni affronter. Le vacarme strident des scies circulaires déchirant les armures et tranchant les membres, les cris des chevaucheurs d'anciens dragons de Gorbat arrachés du ciel par de gigantesques grappins, l'odeur de chair orcique grillée jusqu'aux os par la foudre ou ébouillantée par des jets de vapeur, le crépitement des pistolets à vapeur transformant des formations d'assaut en tas de cadavres — ces sensations pourraient hanter les cauchemars des Atmos et des autres Fiertés, mais pour nous, c'étaient les doux sons, images et odeurs de la victoire et de la sécurité. Nous l'avions emporté, avec seulement une poignée de morts dans nos rangs avant qu'ils ne s'enfuient. La Fierté Kruk ne serait pas conquise.
 
 Les Atmos, cependant, ne virent pas la situation désespérée dans laquelle nous nous trouvions. Ils ne virent pas la menace à laquelle nous faisions face, et je doute que même si la Grande Architecte de la Fierté leur avait dit ce qu'elle savait, ils l'auraient écoutée. Tout ce qu'ils voyaient, c'étaient leurs outils de création utilisés pour détruire, leurs belles inventions employées à quelque chose d'aussi monstrueux, leurs chers et ingénieux "enfants" causant un carnage sanglant à une échelle des centaines de fois supérieure à tout ce qu'ils avaient jamais vu. Ils nous renièrent, et ceux qui avaient commencé à se mêler à nous se retirèrent promptement vers les montagnes. Nous n'étions plus les bienvenus pour utiliser leur technologie, ni peut-être même pour vivre près de leurs montagnes.
 
@@ -2756,9 +2756,9 @@ t("palace of fumes", "Palais des Fumées", "newLore category")
 t("a reminder", "Un rappel", "_t")
 t([[A Reminder to Our Constituents:
 
-Any votes for an individual candidate for office cease to be valid once the primaries are over, and the field has been narrowed down to two (or rarely three, in a close race) candidates.  At this point, you cannot vote for your candidate; instead, a competition will be held, after which its victor will be awarded with the position.  The vote you are submitting now determines how they will be competing.  While we cannot enforce how or why you vote, we request that you respect the spirit of our system, and select a competition which reflects the candidates' capability to handle the responsibilities of the Chief Councilor position.]], [[Un rappel à nos électeurs :
+Any votes for an individual candidate for office cease to be valid once the primaries are over, and the field has been narrowed down to two (or rarely three, in a close race) candidates.  At this point, you cannot vote for your candidate; instead, a competition will be held, after which its victor will be awarded with the position.  The vote you are submitting now determines how they will be competing.  While we cannot enforce how or why you vote, we request that you respect the spirit of our system, and select a competition which reflects the candidates' capability to handle the responsibilities of the Chief Councilor position.]], [[Un rappel à nos électeurs :
 
-Tout vote en faveur d'un candidat individuel à un poste cesse d'être valable une fois les primaires terminées et le nombre de candidats réduit à deux (ou, rarement, trois, lors d'une compétition serrée). À ce stade, vous ne pouvez plus voter pour votre candidat ; à la place, une compétition sera organisée, à l'issue de laquelle son vainqueur se verra attribuer le poste. Le vote que vous soumettez maintenant détermine la nature de cette compétition. Bien que nous ne puissions imposer la manière dont vous votez ni les raisons qui vous y poussent, nous vous demandons de respecter l'esprit de notre système et de choisir une compétition qui reflète la capacité des candidats à assumer les responsabilités du poste de Conseiller en Chef.]], "_t")
+Tout vote en faveur d'un candidat individuel à un poste cesse d'être valable une fois les primaires terminées et le nombre de candidats réduit à deux (ou, rarement, trois, lors d'une compétition serrée). À ce stade, vous ne pouvez plus voter pour votre candidat ; à la place, une compétition sera organisée, à l'issue de laquelle son vainqueur se verra attribuer le poste. Le vote que vous soumettez maintenant détermine la nature de cette compétition. Bien que nous ne puissions imposer la manière dont vous votez ni les raisons qui vous y poussent, nous vous demandons de respecter l'esprit de notre système et de choisir une compétition qui reflète la capacité des candidats à assumer les responsabilités du poste de Conseiller en Chef.]], "_t")
 t("a wrinkled pamphlet", "Un pamphlet froissé", "_t")
 t([[A Plea from the Volunteer's Bureau of Gaming:
 
@@ -2768,19 +2768,19 @@ This election, we are formally endorsing the board game [i]Automobiles and Autom
 
 v9.8 uses the "Crumbling Divide" map, providing a barrier that eliminates the possibility of an aggressive player gaining an early victory, tests the players' ability to plan in the long term, and yet due to the presence of non-player foes on either side, they still must be able to make plans in the short-term that will ensure their survival and leave them in an advantageous position when the barrier fades.  Non-player foes follow a predictable set of rules, eliminating luck as a factor, and our necropsychs have found a method of copying the same spiritual consciousness into two figurines, meaning that both players will be using identical sets of Negotiator figurines to demonstrate their diplomatic finesse.  (As always, the figurines are designed to release their spirits after no more than one month, ensuring that this process is as humane as possible to the deceased.)
 
-The consumer edition of this game, v6.0, has won countless awards for its engaging and challenging play, with special attention given to the diverse array of viable strategies and skills tested by it.  Both sides agreed it was a fair game in the Marshall's election, as v1.0; v9.8 is unlikely to disappoint as a method of selecting our next leader.  Vote for [i]Automobiles and Automatons v9.8[/i] this year, and you will not be let down by its winner.]], [[Un appel du Bureau Bénévole du Jeu :
+The consumer edition of this game, v6.0, has won countless awards for its engaging and challenging play, with special attention given to the diverse array of viable strategies and skills tested by it.  Both sides agreed it was a fair game in the Marshall's election, as v1.0; v9.8 is unlikely to disappoint as a method of selecting our next leader.  Vote for [i]Automobiles and Automatons v9.8[/i] this year, and you will not be let down by its winner.]], [[Un appel du Bureau Bénévole du Jeu :
 
-Une fois encore, nous voici confrontés à une élection pour la compétition du Conseiller en Chef. Bien qu'il s'agisse du poste le plus prestigieux de notre gouvernement, il ne faut pas oublier qu'il est aussi le plus complexe et celui qui porte la plus grande responsabilité pour le destin de notre peuple. Les fonctions de Conseiller en Chef requièrent non seulement une prévoyance prudente et raisonnée, mais aussi un esprit vif pour maîtriser les situations d'urgence en peu de temps ; pourtant, il ou elle doit être conscient des précédents établis et des conséquences involontaires de telles actions décisives, sans jamais agir avec précipitation ni sous l'emprise de la mauvaise humeur. Un tel dirigeant manierait nos citoyens et nos forces armées comme un ivrogne avec une bouteille de verre, sans se soucier de briser son arme dans l'opération. Il ou elle doit être capable de développer des solutions créatives aux problèmes tout en restant ouvert aux conseils extérieurs, d'être un juge de caractère capable de choisir ses associés les plus précieux et d'être un persuadeur pour les convaincre d'accomplir les tâches pour lesquelles ils sont le mieux qualifiés... autant dire qu'un grand nombre de compétences intellectuelles sont requises. En conséquence, la compétition devrait être de nature à toutes les mettre à l'épreuve.
+Une fois encore, nous voici confrontés à une élection pour la compétition du Conseiller en Chef. Bien qu'il s'agisse du poste le plus prestigieux de notre gouvernement, il ne faut pas oublier qu'il est aussi le plus complexe et celui qui porte la plus grande responsabilité pour le destin de notre peuple. Les fonctions de Conseiller en Chef requièrent non seulement une prévoyance prudente et raisonnée, mais aussi un esprit vif pour maîtriser les situations d'urgence en peu de temps ; pourtant, il ou elle doit être conscient des précédents établis et des conséquences involontaires de telles actions décisives, sans jamais agir avec précipitation ni sous l'emprise de la mauvaise humeur. Un tel dirigeant manierait nos citoyens et nos forces armées comme un ivrogne avec une bouteille de verre, sans se soucier de briser son arme dans l'opération. Il ou elle doit être capable de développer des solutions créatives aux problèmes tout en restant ouvert aux conseils extérieurs, d'être un juge de caractère capable de choisir ses associés les plus précieux et d'être un persuadeur pour les convaincre d'accomplir les tâches pour lesquelles ils sont le mieux qualifiés... autant dire qu'un grand nombre de compétences intellectuelles sont requises. En conséquence, la compétition devrait être de nature à toutes les mettre à l'épreuve.
 
-Pour cette élection, nous soutenons formellement le jeu de plateau [i]Automobiles et Automates v9.8,[/i] une variante affinée du jeu présenté l'année dernière lors d'une compétition pour le poste de Maréchal de la Garde Municipale. Son univers de science-fantasy "pétro-punk", bien qu'il soit aisé de le rejeter comme non pertinent pour notre réalité, possède ses propres règles internes cohérentes, obligeant ses joueurs à apprendre un nouveau statu quo et à l'accepter, tout comme nos dirigeants doivent être prêts à tirer des leçons des événements en cours et à s'y adapter rapidement ; cependant, comme le jeu est sorti depuis déjà un an et qu'il existe de nombreux ouvrages de stratégies à son sujet, il met aussi à l'épreuve la mémoire à long terme de nos candidats, car nos dirigeants doivent être en mesure de se souvenir de notre histoire, pour reproduire les succès de nos ancêtres sans répéter leurs échecs. Les règles de la v9.8 diffèrent quelque peu, mais pas entièrement, de celles des versions précédentes, rendant ces ouvrages de stratégies seulement partiellement précis, tout comme la sagesse de nos ancêtres ne reflétait que le monde dans lequel ils vivaient, et non le monde présent, de plus en plus différent.
+Pour cette élection, nous soutenons formellement le jeu de plateau [i]Automobiles et Automates v9.8,[/i] une variante affinée du jeu présenté l'année dernière lors d'une compétition pour le poste de Maréchal de la Garde Municipale. Son univers de science-fantasy "pétro-punk", bien qu'il soit aisé de le rejeter comme non pertinent pour notre réalité, possède ses propres règles internes cohérentes, obligeant ses joueurs à apprendre un nouveau statu quo et à l'accepter, tout comme nos dirigeants doivent être prêts à tirer des leçons des événements en cours et à s'y adapter rapidement ; cependant, comme le jeu est sorti depuis déjà un an et qu'il existe de nombreux ouvrages de stratégies à son sujet, il met aussi à l'épreuve la mémoire à long terme de nos candidats, car nos dirigeants doivent être en mesure de se souvenir de notre histoire, pour reproduire les succès de nos ancêtres sans répéter leurs échecs. Les règles de la v9.8 diffèrent quelque peu, mais pas entièrement, de celles des versions précédentes, rendant ces ouvrages de stratégies seulement partiellement précis, tout comme la sagesse de nos ancêtres ne reflétait que le monde dans lequel ils vivaient, et non le monde présent, de plus en plus différent.
 
-La v9.8 utilise la carte "Division Croulante", offrant une barrière qui élimine la possibilité pour un joueur agressif de remporter une victoire prématurée, testant la capacité des joueurs à planifier sur le long terme ; mais en raison de la présence d'adversaires non-joueurs des deux côtés, ils doivent néanmoins être capables d'élaborer des plans à court terme garantissant leur survie et les laissant en position avantageuse lorsque la barrière disparaît. Les adversaires non-joueurs suivent un ensemble de règles prévisibles, éliminant la chance comme facteur, et nos necropsychiques ont trouvé un moyen de copier la même conscience spirituelle dans deux figurines, ce qui signifie que les deux joueurs utiliseront des ensembles identiques de figurines de Négociateur pour démontrer leur finesse diplomatique. (Comme toujours, les figurines sont conçues pour libérer leurs esprits au bout d'un mois au plus, garantissant que ce procédé soit aussi humain que possible pour les défunts.)
+La v9.8 utilise la carte "Division Croulante", offrant une barrière qui élimine la possibilité pour un joueur agressif de remporter une victoire prématurée, testant la capacité des joueurs à planifier sur le long terme ; mais en raison de la présence d'adversaires non-joueurs des deux côtés, ils doivent néanmoins être capables d'élaborer des plans à court terme garantissant leur survie et les laissant en position avantageuse lorsque la barrière disparaît. Les adversaires non-joueurs suivent un ensemble de règles prévisibles, éliminant la chance comme facteur, et nos nécropsychiques ont trouvé un moyen de copier la même conscience spirituelle dans deux figurines, ce qui signifie que les deux joueurs utiliseront des ensembles identiques de figurines de Négociateur pour démontrer leur finesse diplomatique. (Comme toujours, les figurines sont conçues pour libérer leurs esprits au bout d'un mois au plus, garantissant que ce procédé soit aussi humain que possible pour les défunts.)
 
-L'édition grand public de ce jeu, la v6.0, a remporté d'innombrables récompenses pour son jeu engageant et stimulant, avec une attention particulière portée à la grande diversité des stratégies viables et des compétences qu'il met à l'épreuve. Les deux camps ont reconnu qu'il s'agissait d'un jeu équitable lors de l'élection du Maréchal, dans sa version v1.0 ; la v9.8 ne devrait pas décevoir en tant que méthode de sélection de notre prochain dirigeant. Votez pour [i]Automobiles et Automates v9.8[/i] cette année, et le vainqueur ne vous décevra pas.]], "_t")
+L'édition grand public de ce jeu, la v6.0, a remporté d'innombrables récompenses pour son jeu engageant et stimulant, avec une attention particulière portée à la grande diversité des stratégies viables et des compétences qu'il met à l'épreuve. Les deux camps ont reconnu qu'il s'agissait d'un jeu équitable lors de l'élection du Maréchal, dans sa version v1.0 ; la v9.8 ne devrait pas décevoir en tant que méthode de sélection de notre prochain dirigeant. Votez pour [i]Automobiles et Automates v9.8[/i] cette année, et le vainqueur ne vous décevra pas.]], "_t")
 t("a fading poster", "Une affiche délavée", "_t")
 t([[Councilor Tantalos, unlike that cowardly wimp Chief Councilor Kasyros, knows just what to do to solve the steam shortages, and isn't afraid to do it!  Even though he can't reveal his plan yet for security reasons, the Geothermal Authority and our military's highest generals have assured us that his plan would work, without requiring us to ration steam usage or regulate our appliances; let's see Tantalos show that old geezer what-for, and end this drought for good!
 
-VOTE FISTICUFFS]], [[Le Conseiller Tantalos, contrairement à ce froussard lâche de Conseiller en Chef Kasyros, sait exactement ce qu'il faut faire pour résoudre les pénuries de vapeur, et n'a pas peur d'agir ! Même s'il ne peut pas encore révéler son plan pour des raisons de sécurité, l'Autorité Géothermique et les plus hauts généraux de nos forces armées nous ont assurés que son plan fonctionnerait, sans qu'il soit nécessaire de rationner l'utilisation de la vapeur ni de réglementer nos appareils ; voyons Tantalos montrer à ce vieux grincheux ce dont il est capable, et mettre fin à cette disette une bonne fois pour toutes !
+VOTE FISTICUFFS]], [[Le Conseiller Tantalos, contrairement à ce froussard lâche de Conseiller en Chef Kasyros, sait exactement ce qu'il faut faire pour résoudre les pénuries de vapeur, et n'a pas peur d'agir ! Même s'il ne peut pas encore révéler son plan pour des raisons de sécurité, l'Autorité Géothermique et les plus hauts généraux de nos forces armées nous ont assurés que son plan fonctionnerait, sans qu'il soit nécessaire de rationner l'utilisation de la vapeur ni de réglementer nos appareils ; voyons Tantalos montrer à ce vieux grincheux ce dont il est capable, et mettre fin à cette disette une bonne fois pour toutes !
 
 VOTEZ PUGILAT]], "_t")
 t("Kasyros' resignation speech", "Le discours de démission de Kasyros", "_t")
@@ -2810,19 +2810,19 @@ I intend to trust the only advice our ancestors gave us in the Official Historie
 
 En cette période de disette de sources croissante, il est tentant de chercher la solution de facilité. Je comprends qu'à ce stade, je suis impuissant à empêcher les plans de notre nouveau Conseiller en Chef de s'emparer des sources prometteuses situées sous les orcs Kruk, mais si nous venons à échouer, certains d'entre vous pourraient être tentés de compenser en approchant cette... entité qui se désignait sous le nom du "Loyaliste". Je suis d'avis que ce serait là une décision insensée.
 
-Vous souvenez-vous de ce que consignent les Histoires Officielles sur notre première interaction avec les races inférieures ? Elles les décrivaient comme une troupe divertissante et joviale, amis et compagnons de notre propre peuple. Comme nous étions naïfs à cette époque... mais lorsque nos ancêtres virent leur véritable nature, la brutalité dont ils étaient capables, ils consignèrent ces actes en détail. Ils ne nous dirent cependant pas explicitement de ne pas faire confiance aux Orcs. Ils ne nous dirent pas explicitement qu'ils étaient des nuisibles à éviter, ou un fléau à éradiquer, ou un pitoyable et déchu rappel du fait que laisser les races inférieures utiliser nos découvertes ne peut que se terminer en tragédie. Ils consignèrent simplement ce qu'ils apprirent et laissèrent les générations futures parvenir d'elles-mêmes à ces conclusions, en les comparant à leurs propres observations — et dans le cas de nos grands-parents, par une malheureuse expérience personnelle. Même dans la détresse et les sentiments de trahison de l'époque, même si les opinions allaient dans tous les sens, de la fureur à la tristesse face à la barbarie des races inférieures, pas un seul des Conseillers chargés de consigner les événements ne céda à l'éditorialisme. Peut-être serions-nous dans une meilleure situation s'ils l'avaient fait, afin que nous ne répétions pas leur erreur de confiance, mais ils sont restés équitables quoi qu'il en soit.
+Vous souvenez-vous de ce que consignent les Histoires Officielles sur notre première interaction avec les races inférieures ? Elles les décrivaient comme une troupe divertissante et joviale, amis et compagnons de notre propre peuple. Comme nous étions naïfs à cette époque... mais lorsque nos ancêtres virent leur véritable nature, la brutalité dont ils étaient capables, ils consignèrent ces actes en détail. Ils ne nous dirent cependant pas explicitement de ne pas faire confiance aux Orcs. Ils ne nous dirent pas explicitement qu'ils étaient des nuisibles à éviter, ou un fléau à éradiquer, ou un pitoyable et déchu rappel du fait que laisser les races inférieures utiliser nos découvertes ne peut que se terminer en tragédie. Ils consignèrent simplement ce qu'ils apprirent et laissèrent les générations futures parvenir d'elles-mêmes à ces conclusions, en les comparant à leurs propres observations — et dans le cas de nos grands-parents, par une malheureuse expérience personnelle. Même dans la détresse et les sentiments de trahison de l'époque, même si les opinions allaient dans tous les sens, de la fureur à la tristesse face à la barbarie des races inférieures, pas un seul des Conseillers chargés de consigner les événements ne céda à l'éditorialisme. Peut-être serions-nous dans une meilleure situation s'ils l'avaient fait, afin que nous ne répétions pas leur erreur de confiance, mais ils sont restés équitables quoi qu'il en soit.
 
 Remontant encore plus loin dans le temps, ils évoquèrent les relations avec nos proches désormais éloignés, la Tribu Sturmos. Bien que les archives décrivent une relation tendue, les mentions de leur comportement grossier sont consignées de manière factuelle, entremêlées de mentions de leurs techniques métallurgiques avancées et d'autres choses précieuses que nous avons obtenues en coopérant avec eux. Bien que leur état actuel d'exil dans les montagnes de Maj'Eyal, provoqué par la Grande Tempête de Feu, rende la question quelque peu caduque, il reste que si nous étions en mesure de commercer avec eux, nous pourrions nous appuyer sur les Histoires Officielles pour obtenir une indication fiable de la façon dont ils [i]se comportaient[/i] autrefois, à tout le moins.
 
-Les exemples s'enchaînent ; les Histoires Officielles sont restées impartiales et équitables, et constituent une référence fiable pour la prise de décisions. Pas une seule fois nos aïeux ne laissèrent leurs préjugés influencer leurs consignations. Pas une seule fois un mouvement politique fervent ne parvint à compromettre leur intégrité. Pas un seul chapitre de ces textes ne peut être pleinement et sans risque discrédité comme les écrits subjectifs et tendancieux d'un parti politique dominant, ou les divagations illusoires d'un mouvement influencé par quelque lubie philosophique banale.
+Les exemples s'enchaînent ; les Histoires Officielles sont restées impartiales et équitables, et constituent une référence fiable pour la prise de décisions. Pas une seule fois nos aïeux ne laissèrent leurs préjugés influencer leurs consignations. Pas une seule fois un mouvement politique fervent ne parvint à compromettre leur intégrité. Pas un seul chapitre de ces textes ne peut être pleinement et sans risque discrédité comme les écrits subjectifs et tendancieux d'un parti politique dominant, ou les divagations illusoires d'un mouvement influencé par quelque lubie philosophique banale.
 
 (De toute évidence, le règne heureusement bref du Roi Traglamar est une exception, mais il devrait être clair pourquoi il s'agissait là d'un cas particulier ne méritant pas plus ample considération.)
 
 Ce que je veux souligner, c'est que les Histoires Officielles ont un bilan clairement éprouvé. À chaque fois sauf une, elles ont fourni une analyse solide des preuves. À chaque fois sauf une, elles se sont abstenues de suggérer directement un plan d'action. Et une seule fois elles ont permis à quelque chose d'aussi subjectif qu'une intuition de figurer dans leurs rapports.
 
-Savez-vous ce qu'elles relatent sur la rencontre avec le Loyaliste ? Après une brève description des événements de la rencontre — une étrange créature s'approchant du Conseil de l'époque, démontrant son pouvoir en utilisant une petite baguette pour ouvrir un trou jusqu'à mi-chemin vers le coeur d'Eyal (une baguette qu'il leur remit ensuite comme s'il s'agissait d'un jouet d'enfant bon marché), affirmant pouvoir nous offrir une source d'énergie quasi-infinie en échange d'un artefact magique des plus encombrants. Lorsqu'ils refusèrent, la créature prononça un discours consigné mot pour mot : "Cela importe peu. J'ai tout le temps du monde pour attendre que votre peuple trébuche sur sa propre arrogance et se brise. Si vous ne me permettez pas de vous sauver, il me suffira de tamiser les débris de vos villes en ruines pour le trouver."
+Savez-vous ce qu'elles relatent sur la rencontre avec le Loyaliste ? Après une brève description des événements de la rencontre — une étrange créature s'approchant du Conseil de l'époque, démontrant son pouvoir en utilisant une petite baguette pour ouvrir un trou jusqu'à mi-chemin vers le coeur d'Eyal (une baguette qu'il leur remit ensuite comme s'il s'agissait d'un jouet d'enfant bon marché), affirmant pouvoir nous offrir une source d'énergie quasi-infinie en échange d'un artefact magique des plus encombrants. Lorsqu'ils refusèrent, la créature prononça un discours consigné mot pour mot : "Cela importe peu. J'ai tout le temps du monde pour attendre que votre peuple trébuche sur sa propre arrogance et se brise. Si vous ne me permettez pas de vous sauver, il me suffira de tamiser les débris de vos villes en ruines pour le trouver."
 
-Nos aïeux disent que cette créature leur donna un moyen de la contacter à nouveau, mais refusent catégoriquement de dire ce que c'était ; la seule raison pour laquelle nous savons encore comment la joindre, ce sont les messages annuels déposés sur les marches de l'entrée du Palais. Après avoir mentionné cela, ils écrivirent ceci :
+Nos aïeux disent que cette créature leur donna un moyen de la contacter à nouveau, mais refusent catégoriquement de dire ce que c'était ; la seule raison pour laquelle nous savons encore comment la joindre, ce sont les messages annuels déposés sur les marches de l'entrée du Palais. Après avoir mentionné cela, ils écrivirent ceci :
 
 "Ne faites pas confiance à ce Loyaliste. Lorsque nous le regardons, nous ressentons quelque chose de profond en nous, plus ancien que nous-mêmes, qui nous dit qu'il est simplement... [i]mauvais[/i]. Ses intentions concernant l'Oeil, un artefact d'une puissance incroyable que nous n'avons pas encore réussi à maîtriser, ne peuvent être bonnes pour personne, encore moins pour nous. Ne lui remettez jamais l'oeil, et continuez notre travail pour trouver un moyen de le détruire. N'acceptez jamais aucun autre accord qu'il propose. Si jamais vous avez la malchance de le voir à votre tour, vous comprendrez immédiatement pourquoi nous disons cela."
 
@@ -2856,27 +2856,27 @@ TANTALOS: "Such undignified conduct!  All because you can't accept that the publ
 
 [At this time, Councilor Kasyros gave a lengthy speech before officially resigning from the Council.  It has been recorded in a separate document.] ]], [[Le Conseil de la Vapeur ouvre la séance, sous la présidence du Conseiller en Chef Tantalos.
 
-TANTALOS : "Mes salutations, mes chers... heh, désormais [i]inférieurs[/i] Conseillers ! C'est avec plaisir que je préside enfin la séance. L'ordre du jour d'aujourd'hui..." - [i]Feuilletant ses papiers.[/i] - "...Est sans importance, car j'ai une solution à chaque mal qui y est mentionné. Le premier point —"
+TANTALOS : "Mes salutations, mes chers... heh, désormais [i]inférieurs[/i] Conseillers ! C'est avec plaisir que je préside enfin la séance. L'ordre du jour d'aujourd'hui..." - [i]Feuilletant ses papiers.[/i] - "...Est sans importance, car j'ai une solution à chaque mal qui y est mentionné. Le premier point —"
 
-KASYROS : "Avec tout le respect que je vous dois, Conseiller en Chef, l'ordre du jour —"
+KASYROS : "Avec tout le respect que je vous dois, Conseiller en Chef, l'ordre du jour —"
 
-TANTALOS : "Est. [i]Sans importance.[/i] Tormak ? Vous avez scruté les sources potentielles d'énergie géothermique, voudriez-vous informer les autres de l'endroit où vous percevez le plus grand potentiel ?"
+TANTALOS : "Est. [i]Sans importance.[/i] Tormak ? Vous avez scruté les sources potentielles d'énergie géothermique, voudriez-vous informer les autres de l'endroit où vous percevez le plus grand potentiel ?"
 
-TORMAK : [i]Soupire.[/i] "Juste sous les orcs Kruk, malheureusement. C'est certes une source prometteuse, le magma qui l'alimente ne s'est pas épuisé comme c'est le cas sous nos territoires, mais creuser là-bas serait... eh bien, nous savons tous à quelle vitesse ils ont transformé des outils de construction en armes rivales des nôtres. Si nous y entrions avec les équipements miniers de pointe nécessaires pour —"
+TORMAK : [i]Soupire.[/i] "Juste sous les orcs Kruk, malheureusement. C'est certes une source prometteuse, le magma qui l'alimente ne s'est pas épuisé comme c'est le cas sous nos territoires, mais creuser là-bas serait... eh bien, nous savons tous à quelle vitesse ils ont transformé des outils de construction en armes rivales des nôtres. Si nous y entrions avec les équipements miniers de pointe nécessaires pour —"
 
-TANTALOS : [i]Rires.[/i] "Des équipements miniers ! Pour quel genre d'imbécile me prenez-vous ? Palaquie, dites-moi ce qui se passe dans la tête de ces ridicules petits guerriers à hauteur de taille, qui fouillent le continent à la recherche de rebelles orcs." - [i]Levant la main pour faire taire le Conseiller Émérite Kasyros.[/i] - "C'est BIEN pertinent, je vous l'assure."
+TANTALOS : [i]Rires.[/i] "Des équipements miniers ! Pour quel genre d'imbécile me prenez-vous ? Palaquie, dites-moi ce qui se passe dans la tête de ces ridicules petits guerriers à hauteur de taille, qui fouillent le continent à la recherche de rebelles orcs." - [i]Levant la main pour faire taire le Conseiller Émérite Kasyros.[/i] - "C'est BIEN pertinent, je vous l'assure."
 
-PALAQUIE : "Du mécontentement... gravitant autour d'un ressentiment caché et longuement fermenté. Certains veulent l'extermination des Kruk, d'autres leur emprisonnement. Aucun ne peut se permettre une intervention directe, mais une certaine forme de soutien sera assurément disponible."
+PALAQUIE : "Du mécontentement... gravitant autour d'un ressentiment caché et longuement fermenté. Certains veulent l'extermination des Kruk, d'autres leur emprisonnement. Aucun ne peut se permettre une intervention directe, mais une certaine forme de soutien sera assurément disponible."
 
-TANTALOS : "Ainsi, avec la bonne négociation, nous pouvons obtenir de ces minus, qui ont une expérience [i]sans limite[/i] dans le combat contre les Orcs, qu'ils nous assistent et rendent toute action en territoire Kruk plus gérable. Au strict minimum, nous pouvons obtenir des armements qui se sont longtemps révélés suffisants pour trancher les gorges orcs... bien qu'ils nécessitent une adaptation à notre taille, naturellement."
+TANTALOS : "Ainsi, avec la bonne négociation, nous pouvons obtenir de ces minus, qui ont une expérience [i]sans limite[/i] dans le combat contre les Orcs, qu'ils nous assistent et rendent toute action en territoire Kruk plus gérable. Au strict minimum, nous pouvons obtenir des armements qui se sont longtemps révélés suffisants pour trancher les gorges orcs... bien qu'ils nécessitent une adaptation à notre taille, naturellement."
 
-PALAQUIE : "Ils ont une race dont l'armure conviendrait. Plutôt ajustée, mais suffisante."
+PALAQUIE : "Ils ont une race dont l'armure conviendrait. Plutôt ajustée, mais suffisante."
 
-TANTALOS : "Encore mieux ! Et... Kasyros, je vais vous laisser [i]vous-même[/i] me dire ce qui importe le plus au peuple. Je suis certain que vos ecchymoses vous rappellent suffisamment la volonté des citoyens ?"
+TANTALOS : "Encore mieux ! Et... Kasyros, je vais vous laisser [i]vous-même[/i] me dire ce qui importe le plus au peuple. Je suis certain que vos ecchymoses vous rappellent suffisamment la volonté des citoyens ?"
 
-KASYROS : [La déclaration a été jugée excessivement grossière et retirée du procès-verbal par 4 voix contre 2.]
+KASYROS : [La déclaration a été jugée excessivement grossière et retirée du procès-verbal par 4 voix contre 2.]
 
-TANTALOS : "Quelle conduite indigne ! Tout cela parce que vous ne pouvez accepter que le peuple veuille récupérer sa vapeur. Plus qu'il ne veut ces petits peaux-vertes crasseux dans les parages, plus qu'il ne craint de se salir les mains, plus qu'il ne veut [i]votre[/i] façon de faire les choses. Donc ! Il est décidé que nous avons beaucoup à gagner à cela, il est décidé que nous disposons ou pouvons obtenir les moyens de le mener à bien, et il est décidé que c'est ce que le peuple votant désire. Je ne vois aucune raison de débattre davantage. Nashal, j'aimerais vous parler après la séance d'une baguette. Séance levée."
+TANTALOS : "Quelle conduite indigne ! Tout cela parce que vous ne pouvez accepter que le peuple veuille récupérer sa vapeur. Plus qu'il ne veut ces petits peaux-vertes crasseux dans les parages, plus qu'il ne craint de se salir les mains, plus qu'il ne veut [i]votre[/i] façon de faire les choses. Donc ! Il est décidé que nous avons beaucoup à gagner à cela, il est décidé que nous disposons ou pouvons obtenir les moyens de le mener à bien, et il est décidé que c'est ce que le peuple votant désire. Je ne vois aucune raison de débattre davantage. Nashal, j'aimerais vous parler après la séance d'une baguette. Séance levée."
 
 [À ce moment, le Conseiller Kasyros prononça un long discours avant de démissionner officiellement du Conseil. Il a été consigné dans un document séparé.] ]], "_t")
 t("excerpts from a Council meeting transcript (2)", "Extraits du procès-verbal d'une réunion du Conseil (2)", "_t")
@@ -2914,13 +2914,13 @@ PALAQUIE: "Additional options?"
 
 TANTALOS: "The meeting has been adjourned.  You should be training our necropsychs, Councilor."]], [[(De l'encre a été renversée sur ce procès-verbal — vous ne pouvez lire que certains passages.)
 
-??? : "[...]mez-moi pour ça ! VOS mécaniciens ont inspecté ce dirigeable, VOTRE équipement a été utilisé pour le réparer, et c'est VOTRE faute s'il s'est écrasé !"
+? ?? : "[...]mez-moi pour ça ! VOS mécaniciens ont inspecté ce dirigeable, VOTRE équipement a été utilisé pour le réparer, et c'est VOTRE faute s'il s'est écrasé !"
 
-NASHAL : "Oui, et je vous ai dit d'annuler l'attaque dès que j'ai appris la nouvelle — la baguette du Loyaliste comme outil de soutien de feu était beaucoup trop précieuse pour conduire l'invasion sans elle. Mais non, Palaquie a tenu à y aller à ce moment précis —"
+NASHAL : "Oui, et je vous ai dit d'annuler l'attaque dès que j'ai appris la nouvelle — la baguette du Loyaliste comme outil de soutien de feu était beaucoup trop précieuse pour conduire l'invasion sans elle. Mais non, Palaquie a tenu à y aller à ce moment précis —"
 
-PALAQUIE : "Mes visions ne mentent pas. C'était la meilleure voie à suivre. Nos chances de succès à ce moment-là, aussi faibles qu'elles fussent, étaient toujours meilleures que si nous avions laissé le plan inflexible et dépendant du temps de Pendor s'étirer et —"
+PALAQUIE : "Mes visions ne mentent pas. C'était la meilleure voie à suivre. Nos chances de succès à ce moment-là, aussi faibles qu'elles fussent, étaient toujours meilleures que si nous avions laissé le plan inflexible et dépendant du temps de Pendor s'étirer et —"
 
-PENDOR : "NE COMMENCEZ MÊME PAS, ESPÈCE D'AMOUREUX-DES-YÉTIS, FILS D'UNE — [...]»
+PENDOR : "NE COMMENCEZ MÊME PAS, ESPÈCE D'AMOUREUX-DES-YÉTIS, FILS D'UNE — [...]"
 
 [...]
 
@@ -2932,19 +2932,19 @@ Motion pour entamer une enquête officielle approuvée 3-1, avec l'abstention du
 
 [...]
 
-TANTALOS : "Si vous avez tous bien terminé avec ces sottises... À quel point la situation est-elle grave, exactement ? Je veux des détails et des faits, pas des accusations."
+TANTALOS : "Si vous avez tous bien terminé avec ces sottises... À quel point la situation est-elle grave, exactement ? Je veux des détails et des faits, pas des accusations."
 
-TORMAK : "Vous ne voulez pas d'accusations parce que tout cela était VOTRE idée ! C'est VOTRE faute si nous —"
+TORMAK : "Vous ne voulez pas d'accusations parce que tout cela était VOTRE idée ! C'est VOTRE faute si nous —"
 
 Motion pour censurer le Conseiller Tantalos pour avoir défenestré le Conseiller Tormak rejetée, 1-1 (égalité brisée par le statut de Conseiller en Chef), avec l'abstention de Palaquie, Nashal et Pendor.
 
 [...]
 
-TANTALOS : "Ainsi, quelques vauriens du marché ont disparu, et les Kruk sont partis vers le continent. En ce qui me concerne, ils ne sont pas de notre responsabilité pour l'instant — ces gens des "Royaumes Alliés" et du "Mur Solaire" peuvent s'en occuper. Grâce aux éclaireurs de Pendor, nous avons une arme que nous pouvons pointer vers la terre natale de la Fierté Kruk comme moyen de dissuasion, ce qui devrait nous faire gagner encore plus de temps. Nous devrions mettre ce temps à profit pour renforcer nos défenses... et envisager des options supplémentaires. Séance levée."
+TANTALOS : "Ainsi, quelques vauriens du marché ont disparu, et les Kruk sont partis vers le continent. En ce qui me concerne, ils ne sont pas de notre responsabilité pour l'instant — ces gens des "Royaumes Alliés" et du "Mur Solaire" peuvent s'en occuper. Grâce aux éclaireurs de Pendor, nous avons une arme que nous pouvons pointer vers la terre natale de la Fierté Kruk comme moyen de dissuasion, ce qui devrait nous faire gagner encore plus de temps. Nous devrions mettre ce temps à profit pour renforcer nos défenses... et envisager des options supplémentaires. Séance levée."
 
-PALAQUIE : "Des options supplémentaires ?"
+PALAQUIE : "Des options supplémentaires ?"
 
-TANTALOS : "La séance a été levée. Vous devriez entraîner nos necropsychiques, Conseiller."]], "_t")
+TANTALOS : "La séance a été levée. Vous devriez entraîner nos nécropsychiques, Conseiller."]], "_t")
 t("excerpts from a Council meeting transcript (3)", "Extraits du procès-verbal d'une réunion du Conseil (3)", "_t")
 t([[TANTALOS: "Tell the others of the unfortunate developments, Palaquie."
 
@@ -2980,43 +2980,43 @@ TANTALOS: "Would everyone who doesn't have any #{italic}#better#{normal}# ideas 
 
 [Silence.]
 
-TANTALOS: "As I thought.  Nashal, prepare the G.E.M. and a retinue of guards and mechanics.  There is business I must attend to.  Meeting adjourned."]], [[TANTALOS : "Informez les autres des développements malheureux, Palaquie."
+TANTALOS: "As I thought.  Nashal, prepare the G.E.M. and a retinue of guards and mechanics.  There is business I must attend to.  Meeting adjourned."]], [[TANTALOS : "Informez les autres des développements malheureux, Palaquie."
 
-PALAQUIE : "Les orcs Kruk, sous le commandement de %s, semblent avoir avancé jusqu'au dernier bastion des forces du Mur Solaire... aucune de mes visions ne prédit une issue favorable pour quiconque n'est pas d'origine orc. Avec la disparition du Mur Solaire, il n'y aura plus de distractions pour les Kruk. En bref, le Mur Solaire est condamné — et nous sommes les prochains."
+PALAQUIE : "Les orcs Kruk, sous le commandement de %s, semblent avoir avancé jusqu'au dernier bastion des forces du Mur Solaire... aucune de mes visions ne prédit une issue favorable pour quiconque n'est pas d'origine orc. Avec la disparition du Mur Solaire, il n'y aura plus de distractions pour les Kruk. En bref, le Mur Solaire est condamné — et nous sommes les prochains."
 
-TANTALOS : "Vouloir c'est pouvoir, Palaquie. Qu'en est-il du Léviathan Migratoire ? Nashal, avez-vous une idée de l'endroit où —"
+TANTALOS : "Vouloir c'est pouvoir, Palaquie. Qu'en est-il du Léviathan Migratoire ? Nashal, avez-vous une idée de l'endroit où —"
 
-NASHAL : "À ce sujet... Kasyros l'a volé lorsque tout a commencé à partir en vrille. Nous pourrions le récupérer, mais il l'utilise pour évacuer des civils. Nous finirions par gaspiller trop de munitions sur les nôtres, qui devraient plutôt aller aux orcs Kruk."
+NASHAL : "À ce sujet... Kasyros l'a volé lorsque tout a commencé à partir en vrille. Nous pourrions le récupérer, mais il l'utilise pour évacuer des civils. Nous finirions par gaspiller trop de munitions sur les nôtres, qui devraient plutôt aller aux orcs Kruk."
 
-TANTALOS : "Regrettable, mais nous pourrons certainement le condamner pour trahison une fois que tout cela sera terminé. Pendor, vous avez travaillé avec nos tireurs d'élite — comment s'en sortent-ils ?"
+TANTALOS : "Regrettable, mais nous pourrons certainement le condamner pour trahison une fois que tout cela sera terminé. Pendor, vous avez travaillé avec nos tireurs d'élite — comment s'en sortent-ils ?"
 
-PENDOR : "La trouille jusqu'aux engrenages, Votre Honneur, mais ils apprennent vite. J'ai réussi à mettre la main sur quelques nouveaux fusils Flamboiement de l'excédent de Kaltor, et nos Rétaliateurs sont aussi solides que jamais."
+PENDOR : "La trouille jusqu'aux engrenages, Votre Honneur, mais ils apprennent vite. J'ai réussi à mettre la main sur quelques nouveaux pistolets Flamboiement de l'excédent de Kaltor, et nos Représailleur sont aussi solides que jamais."
 
-TANTALOS : "Ravi de l'apprendre. Et qu'en est-il de cette arme de réserve dont vous aviez parlé — quel était ce nom déjà, #{bold}#DESTRUCTICUS, L'IMPOLI PÉNÉTRATEUR DE-#{normal}#»
+TANTALOS : "Ravi de l'apprendre. Et qu'en est-il de cette arme de réserve dont vous aviez parlé — quel était ce nom déjà, #{bold}#DESTRUCTICUS, L'IMPOLI PÉNÉTRATEUR DE-#{normal}#"
 
-TORMAK : "C'est perdu. Les mages que j'ai envoyés avec les messagers de Pendor... leurs sorts d'invisibilité étaient insuffisants. Les Orcs les ont trouvés... si cela peut consoler, ils ne semblent pas avoir compris à quoi servent les clés, ni de quoi elle est capable. Je suis... je suis désolé."
+TORMAK : "C'est perdu. Les mages que j'ai envoyés avec les messagers de Pendor... leurs sorts d'invisibilité étaient insuffisants. Les Orcs les ont trouvés... si cela peut consoler, ils ne semblent pas avoir compris à quoi servent les clés, ni de quoi elle est capable. Je suis... je suis désolé."
 
 Longue pause.
 
-TANTALOS : "...Je crois qu'il est temps." - [i]Retire une mallette de derrière le pupitre et l'ouvre pour montrer son contenu aux autres Conseillers, avant de la refermer et de la tenir à nouveau. Les Conseillers Palaquie, Tormak et Nashal laissent échapper un soupir audible.[/i]
+TANTALOS : "...Je crois qu'il est temps." - [i]Retire une mallette de derrière le pupitre et l'ouvre pour montrer son contenu aux autres Conseillers, avant de la refermer et de la tenir à nouveau. Les Conseillers Palaquie, Tormak et Nashal laissent échapper un soupir audible.[/i]
 
 Motion pour retirer toute description de son contenu du procès-verbal approuvée, 3-2.
 
-TORMAK : "Vous ne pouvez pas être sérieux ! Comment cela va-t-il améliorer la situation ?"
+TORMAK : "Vous ne pouvez pas être sérieux ! Comment cela va-t-il améliorer la situation ?"
 
-PALAQUIE : "Cela n'est pas possible."
+PALAQUIE : "Cela n'est pas possible."
 
-NASHAL : "Je ne peux pas approuver cela, Conseiller Tantalos, votre prédécesseur n'avait pas tort —"
+NASHAL : "Je ne peux pas approuver cela, Conseiller Tantalos, votre prédécesseur n'avait pas tort —"
 
-TANTALOS : [i]Frappe du poing, brisant le pupitre.[/i] "Ce vieux lâche gâteux ne savait RIEN !" - [i]Pause ; soupire.[/i] - "Aucun de nous non plus. Tout ce que nous savons, c'est que cet Oeil est presque certainement utile à bien plus qu'à la fabrication d'une potion de débouchage à partir de ses larmes, et que la personne qui le veut est du genre à creuser nonchalamment des trous jusqu'au centre d'Eyal. Nous avons tout essayé ; l'heure du dernier recours est venue, et nous avons désespérément besoin d'un miracle. Ce... "Loyaliste" est la seule source possible de miracles aux alentours, et si une énergie infinie et l'ouverture de brèches à travers la planète sont dans ses capacités, alors se débarrasser de ces barbares devrait être fort simple."
+TANTALOS : [i]Frappe du poing, brisant le pupitre.[/i] "Ce vieux lâche gâteux ne savait RIEN !" - [i]Pause ; soupire.[/i] - "Aucun de nous non plus. Tout ce que nous savons, c'est que cet Oeil est presque certainement utile à bien plus qu'à la fabrication d'une potion de débouchage à partir de ses larmes, et que la personne qui le veut est du genre à creuser nonchalamment des trous jusqu'au centre d'Eyal. Nous avons tout essayé ; l'heure du dernier recours est venue, et nous avons désespérément besoin d'un miracle. Ce... "Loyaliste" est la seule source possible de miracles aux alentours, et si une énergie infinie et l'ouverture de brèches à travers la planète sont dans ses capacités, alors se débarrasser de ces barbares devrait être fort simple."
 
-PALAQUIE : "Si l'on en croit nos ancêtres, cela pourrait aboutir à un destin pire que notre propre destruction —"
+PALAQUIE : "Si l'on en croit nos ancêtres, cela pourrait aboutir à un destin pire que notre propre destruction —"
 
-TANTALOS : "Tous ceux qui n'ont pas de #{italic}#meilleures#{normal}# idées pourraient-ils cesser de jacasser avant que je les #{italic}#fasse taire moi-même ?#{normal}#»
+TANTALOS : "Tous ceux qui n'ont pas de #{italic}#meilleures#{normal}# idées pourraient-ils cesser de jacasser avant que je les #{italic}#fasse taire moi-même ?#{normal}#"
 
 [Silence.]
 
-TANTALOS : "Comme je le pensais. Nashal, préparez la T.E.G. et une suite de gardes et de mécaniciens. J'ai des affaires à régler. Séance levée."]], "tformat")
+TANTALOS : "Comme je le pensais. Nashal, préparez la T.E.G. et une suite de gardes et de mécaniciens. J'ai des affaires à régler. Séance levée."]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/pocket-time.lua"
@@ -3050,7 +3050,7 @@ Once upon a time, there was a Doomelf by the name of <?=Lore.pocket_time_winner.
 
 Once upon a time, there was a Shalore Adventurer by the name of <?=Lore.pocket_time_winner.name?>, who was quite certain of what he was doing.  He'd learned an extremely uncommon set of abilities - great talent with unarmed martial arts, some psychic potential to swing a staff in the air while leaving his hands free, stone magic that used his punches as a focus to blast foes with a hailstorm of earthen missiles - and once he had enough practice to master a few of these, he started effortlessly destroying any foe he faced... until he encountered the Weirdling Beast.  The battle was intense, and soon, both were on the verge of death, on opposite sides of the fortress's foyer; the Adventurer knew he couldn't afford to rush in close to finish the beast off, so he launched a pair of earthen missiles at it instead.  However, the moment they left his hands, he felt the grip of hard bone around his waist, legs, and back, pulling him at an incomprehensible speed into the Weirdling Beast's grasp.  Perhaps <?=Lore.pocket_time_winner.name?> could have survived an ensuing fistfight, but he had been pulled faster than his own missiles could fly, and now he found himself between the stony projectiles and their original target--
 
-Once upon a time, a great spirit put down its pen and closed its notebook, sighing in frustration.]], [[<? Lore.init_pocket_time_data() ?>Il était une fois une alchimiste halefelin nommée <?=Lore.pocket_time_winner.name?>. Accompagnée de son fidèle golem, elle marcha vers le Bourbier Troll, éliminant tous les ennemis sur son passage. Mais lorsqu'elle rencontra Prox, qui s'accroupit pour rugir à quelques centimètres de son visage, en plein dans le rayon d'explosion d'une bombe, elle paniqua et sortit une fiole explosive de sa ceinture...
+Once upon a time, a great spirit put down its pen and closed its notebook, sighing in frustration.]], [[<? Lore.init_pocket_time_data()?>Il était une fois une alchimiste halfelin nommée <?=Lore.pocket_time_winner.name?>. Accompagnée de son fidèle golem, elle marcha vers le Bourbier Troll, éliminant tous les ennemis sur son passage. Mais lorsqu'elle rencontra Prox, qui s'accroupit pour rugir à quelques centimètres de son visage, en plein dans le rayon d'explosion d'une bombe, elle paniqua et sortit une fiole explosive de sa ceinture...
 
 Il était une fois un nain berserker nommé <?=Lore.pocket_time_winner.name?>. Fuyant à travers les couloirs de Reknor tandis que son ami était massacré par des guerriers orcs, il en rencontra certains et...
 
@@ -3058,15 +3058,15 @@ Il était une fois un Brigand Cornac nommé <?=Lore.pocket_time_winner.name?>. S
 
 Il était une fois...
 
-Il était une fois une grande héroïne, une Naine Gardienne de Pierre nommée <?=Lore.pocket_time_winner.name?>, qui commença son périple en déplorant de manière incompréhensible les injustices du monde, avant de hausser les épaules et de poursuivre sa route. Elle s'échappa de Reknor avec son plus fidèle compagnon, utilisant ses pouvoirs naturels pour purifier l'Abîme Profond et le Labyrinthe des forces corruptrices qui y résidaient. Au cours de son voyage, elle sauva une étrange créature nommée "yeek" des griffes du redoutable assassin, le Sujet d'Expérience Z, et esquiva les rochers lancés par les géants de Daikara, progressant inexorablement, éliminant les menaces et surmontant les obstacles qui avaient arrêté tant d'autres avant elle. Elle découvrit le refuge perdu du Conclave et détruisit le dernier des ogres originaux. Elle libéra une jeune fille des griffes du Culte Kryl-Feijan et se retrouva finalement devant les portes de la Tour de l'Épouvante. Grâce à ses compétences affûtées par les épreuves précédentes et équipée d'un matériel exotique acquis au cours de ses voyages, elle se fraya un chemin à travers des vagues de morts-vivants titubants. Cependant, lorsqu'elle se retrouva enfin face au Maître, elle fut surprise par un coup traître porté dans le dos par un guerrier squelette. Un coup dévastateur de son marteau de guerre atteignit l'endroit précis où elle avait appliqué sa seule essences sauvage. Hébétée et titubante, elle lutta pour rassembler ses forces, mais ne reprit conscience que lorsqu'un froid terrible la parcourut, l'enveloppant de glace…
+Il était une fois une grande héroïne, une Naine Gardienne de Pierre nommée <?=Lore.pocket_time_winner.name?>, qui commença son périple en déplorant de manière incompréhensible les injustices du monde, avant de hausser les épaules et de poursuivre sa route. Elle s'échappa de Reknor avec son plus fidèle compagnon, utilisant ses pouvoirs naturels pour purifier l'Abîme Profond et le Labyrinthe des forces corruptrices qui y résidaient. Au cours de son voyage, elle sauva une étrange créature nommée "yeek" des griffes du redoutable assassin, le Sujet d'Expérience Z, et esquiva les rochers lancés par les géants de Daikara, progressant inexorablement, éliminant les menaces et surmontant les obstacles qui avaient arrêté tant d'autres avant elle. Elle découvrit le refuge perdu du Conclave et détruisit le dernier des ogres originaux. Elle libéra une jeune fille des griffes du Culte Kryl-Feijan et se retrouva finalement devant les portes de la Tour de l'Épouvante. Grâce à ses compétences affûtées par les épreuves précédentes et équipée d'un matériel exotique acquis au cours de ses voyages, elle se fraya un chemin à travers des vagues de morts-vivants titubants. Cependant, lorsqu'elle se retrouva enfin face au Maître, elle fut surprise par un coup traître porté dans le dos par un guerrier squelette. Un coup dévastateur de son marteau de guerre atteignit l'endroit précis où elle avait appliqué sa seule essences sauvage. Hébétée et titubante, elle lutta pour rassembler ses forces, mais ne reprit conscience que lorsqu'un froid terrible la parcourut, l'enveloppant de glace...
 
 Il était une fois un invocateur Thalore nommé <?=Lore.pocket_time_winner.name?>, qui commença son aventure aux côtés d'un serpent exceptionnellement doué en magie temporelle.
 
-Il était une fois un redoutable méchant, un ogre dévastateur appelé <?=Lore.pocket_time_winner.name?>, qui fut fasciné par les structures cristallines corrompues des Grottes Scintillantes. D'abord, il tendit une embuscade à un garde du Dernier Espoir en pleine nuit, lui dérobant son anneau enchanté. Puis, il sema la destruction sur son passage, se nourrissant de la force de tous ceux qui tombaient sous sa hache de guerre ou étaient transpercés par son épée longue, devenant toujours plus puissant à chaque mort. Il s'allia au Grand Corrupteur pour attaquer Zigur, s'assurant que rien ne puisse entraver la propagation de ses fléaux arcaniques. Ensuite, il emporta le Coeur de la Reine des Ver des Sables vers des terres souillées par la Conflagration Magique, cherchant à pervertir sa bénédiction naturelle en une source de souffrance. Il assista, impuissant, au sacrifice d'une jeune fille par un culte pour invoquer leur maître démoniaque, avant de le tuer lui-même, se délectant à l'idée de voyager en Extrême-Orient, où quatre armées d'orcs brisés et ensanglantés gisaient, infestées de tumeurs et de furoncles, tandis que la vie s'échappait lentement de leurs yeux. Les meilleurs soldats de la Fierté Vor furent impuissants face à son assaut contre leur arsenal, mais un orc infirme et malade s'appuya contre les portes scellées, le suppliant de ne pas les ouvrir. Il se contenta de rire avant d'écraser le crâne du malheureux sous sa botte en s'avançant vers la porte. D'un coup de pied, il la défonça, pour aussitôt sentir son armure d'os se désintégrer sous le souffle d'une armée d'anciens dragons multicolores d'une puissance inouïe.<?=Lore.pocket_time_winner.name?> Il savait quand se retirer d'un combat. Il serra le poing tout en agrippant sa Rune de Téléportation ; lorsque l'éclair aveuglant se dissipa, il se retrouva à quelques centimètres de…
+Il était une fois un redoutable méchant, un ogre dévastateur appelé <?=Lore.pocket_time_winner.name?>, qui fut fasciné par les structures cristallines corrompues des Grottes Scintillantes. D'abord, il tendit une embuscade à un garde du Dernier Espoir en pleine nuit, lui dérobant son anneau enchanté. Puis, il sema la destruction sur son passage, se nourrissant de la force de tous ceux qui tombaient sous sa hache de guerre ou étaient transpercés par son épée longue, devenant toujours plus puissant à chaque mort. Il s'allia au Grand Corrupteur pour attaquer Zigur, s'assurant que rien ne puisse entraver la propagation de ses fléaux arcaniques. Ensuite, il emporta le Coeur de la Reine des Vers des Sables vers des terres souillées par la Brûlure Magique, cherchant à pervertir sa bénédiction naturelle en une source de souffrance. Il assista, impuissant, au sacrifice d'une jeune fille par un culte pour invoquer leur maître démoniaque, avant de le tuer lui-même, se délectant à l'idée de voyager en Extrême Orient, où quatre armées d'orcs brisés et ensanglantés gisaient, infestées de tumeurs et de furoncles, tandis que la vie s'échappait lentement de leurs yeux. Les meilleurs soldats de la Fierté Vor furent impuissants face à son assaut contre leur arsenal, mais un orc infirme et malade s'appuya contre les portes scellées, le suppliant de ne pas les ouvrir. Il se contenta de rire avant d'écraser le crâne du malheureux sous sa botte en s'avançant vers la porte. D'un coup de pied, il la défonça, pour aussitôt sentir son armure d'os se désintégrer sous le souffle d'une armée d'anciens dragons multicolores d'une puissance inouïe.<?=Lore.pocket_time_winner.name?> savait quand se retirer d'un combat. Il serra le poing tout en agrippant sa Rune de Téléportation ; lorsque l'éclair aveuglant se dissipa, il se retrouva à quelques centimètres de...
 
-Il était une fois un elfe de la ruine nommé <?=Lore.pocket_time_winner.name?>, libérée de l'emprise démoniaque d'une météorite, elle décida d'utiliser ses nouveaux pouvoirs pour s'échapper de l'enfer orbital où elle était prisonnière et se jeta dans la bataille. Les Inspecteurs et les Mutilateurs, conçus pour torturer les prisonniers mais inaptes au combat direct, succombèrent à sa lame infernale presque aussi facilement que les Enfants de Rubis, qui ne possédaient que des compétences cléricales rudimentaires. Bientôt, elle sentit que la magie démoniaque qui l'imprégnait la rendait presque invincible. Lorsqu'une statue démoniaque l'appela, elle n'hésita pas à tenter d'absorber davantage de son pouvoir, remarquant à peine le moment où la statue invoqua un Champion d'Urh'Rok…
+Il était une fois un elfe de la ruine nommé <?=Lore.pocket_time_winner.name?>, libérée de l'emprise démoniaque d'une météorite, elle décida d'utiliser ses nouveaux pouvoirs pour s'échapper de l'enfer orbital où elle était prisonnière et se jeta dans la bataille. Les Inspecteurs et les Mutilateurs, conçus pour torturer les prisonniers mais inaptes au combat direct, succombèrent à sa lame infernale presque aussi facilement que les Enfants de Rubis, qui ne possédaient que des compétences cléricales rudimentaires. Bientôt, elle sentit que la magie démoniaque qui l'imprégnait la rendait presque invincible. Lorsqu'une statue démoniaque l'appela, elle n'hésita pas à tenter d'absorber davantage de son pouvoir, remarquant à peine le moment où la statue invoqua un Champion d'Urh'Rok...
 
-Il était une fois un aventurier Shalore nommé <?=Lore.pocket_time_winner.name?> qui était certain de ses capacités. Il avait développé un ensemble de compétences extrêmement inhabituelles : un talent exceptionnel pour les arts martiaux à mains nues, un potentiel psychique lui permettant de manipuler un bâton dans les airs tout en gardant les mains libres, et une magie de la pierre qui utilisait ses coups de poing comme un faisceau pour déchaîner un barrage de projectiles de terre sur ses ennemis. Après s’être suffisamment entraîné pour maîtriser ces techniques, il commença à éliminer tous les adversaires qui croisaient son chemin… jusqu’à ce qu’il se retrouve face à face avec la redoutable Bête Étrange. Le combat fut intense, et en peu de temps, tous deux étaient au bord de la mort, de part et d’autre de la salle de la forteresse. L’Aventurier savait qu’il ne pouvait pas se permettre de réduire la distance pour en finir. Au lieu de cela, il lança deux projectiles de terre sur la créature. Cependant, à l’instant même où les projectiles quittèrent ses mains, il sentit l’étreinte de griffes d’os l’enserrer à la taille, aux jambes et au dos, le tirant à une vitesse inconcevable vers la Bête Étrange. <?=Lore.pocket_time_winner.name?> aurait pu survivre à l'affrontement qui s'ensuivit, mais il fut emporté plus vite que ses propres missiles ne pouvaient voler, se retrouvant désormais pris entre les projectiles de pierre et sa cible initiale...
+Il était une fois un aventurier Shalore nommé <?=Lore.pocket_time_winner.name?> qui était certain de ses capacités. Il avait développé un ensemble de compétences extrêmement inhabituelles : un talent exceptionnel pour les arts martiaux à mains nues, un potentiel psychique lui permettant de manipuler un bâton dans les airs tout en gardant les mains libres, et une magie de la pierre qui utilisait ses coups de poing comme un faisceau pour déchaîner un barrage de projectiles de terre sur ses ennemis. Après s'être suffisamment entraîné pour maîtriser ces techniques, il commença à éliminer tous les adversaires qui croisaient son chemin... jusqu'à ce qu'il se retrouve face à face avec la redoutable Bête Étrange. Le combat fut intense, et en peu de temps, tous deux étaient au bord de la mort, de part et d'autre de la salle de la forteresse. L'Aventurier savait qu'il ne pouvait pas se permettre de réduire la distance pour en finir. Au lieu de cela, il lança deux projectiles de terre sur la créature. Cependant, à l'instant même où les projectiles quittèrent ses mains, il sentit l'étreinte de griffes d'os l'enserrer à la taille, aux jambes et au dos, le tirant à une vitesse inconcevable vers la Bête Étrange. <?=Lore.pocket_time_winner.name?> aurait pu survivre à l'affrontement qui s'ensuivit, mais il fut emporté plus vite que ses propres missiles ne pouvaient voler, se retrouvant désormais pris entre les projectiles de pierre et sa cible initiale...
 
 Il était une fois un grand esprit qui posa sa plume et ferma son carnet, en soupirant de frustration.]], "_t")
 t("a telepathic message <The Tale of Maj'Eyal>", "Un message télépathique <La Légende de Maj'Eyal>", "_t")
@@ -3095,27 +3095,27 @@ None on Eyal would ever know of <?=Lore.pocket_time_winner.hisher?> sacrifice, o
 <? if Lore.pocket_time_winner.is_yeek then ?>[i]...Well, let's just assume that's how it went, anyway.  The alternative would make it quite difficult to tell the next story.[/i]<? end ?>
 ]], [[Il était une fois un <?=Lore.pocket_time_winner.race?> <?=Lore.pocket_time_winner.class?> du nom de <?=Lore.pocket_time_winner.name?>. <?=Lore.pocket_time_winner.HeShe?> commença son voyage dans l'humilité, affrontant des menaces mineures telles que le fou gardien de la nature Norgos ou une nouvelle incarnation de Kor'Pul. Cependant, en parcourant toutes les terres, <?=Lore.pocket_time_winner.heshe?> devint plus puissant et plus habile, et commença à affronter des adversaires toujours plus redoutables. <?=Lore.pocket_time_winner.HeShe?> purgea les horreurs corrompues de Yiikgur et s'empara de la forteresse volante depuis longtemps oubliée, mais même cela ne fut qu'un tremplin sur la route menant à la tour de Dreadfell. Le Maître, un nécromancien d'un pouvoir terrible et d'un sadisme encore plus terrible, l'attendait là-bas avec une armée de morts-vivants, brandissant une arme ancienne d'une puissance incroyable... mais <?=Lore.pocket_time_winner.name?> avança courageusement, taillant sa route à travers les hordes de squelettes et de goules, triomphant là où tant d'autres avaient échoué. Finalement, <?=Lore.pocket_time_winner.heshe?> triompha du vampire, emportant le Bâton d'Absorption, loin des mains des morts-vivants. Maj'Eyal était sauf une fois de plus.
 
-Malheureusement, ce qui l'attendait ensuite était une quête aux enjeux encore plus grands. Les orcs, une menace que l'on croyait à jamais vaincue, réapparurent en force dans Maj'Eyal ! Malgré les efforts de <?=Lore.pocket_time_winner.name?> pour garder le bâton en lieu sûr, les orcs parvinrent à le voler, et <?=Lore.pocket_time_winner.name?> fut contraint de les suivre à travers un antique et incroyablement avancé portail lointain pour le récupérer. Le portail crépitait et tourbillonnait tandis que <?=Lore.pocket_time_winner.name?> tenait l'Orbe des Nombreux Chemins pour l'activer ; <?=Lore.pocket_time_winner.heshe?> prit une profonde inspiration, ferma les yeux, et un instant plus tard, <?=Lore.pocket_time_winner.heshe?> devint la première personne à voyager de Maj'Eyal à Var'Eyal, le lointain continent du Grand Est, depuis des siècles.
+Malheureusement, ce qui l'attendait ensuite était une quête aux enjeux encore plus grands. Les orcs, une menace que l'on croyait à jamais vaincue, réapparurent en force dans Maj'Eyal ! Malgré les efforts de <?=Lore.pocket_time_winner.name?> pour garder le bâton en lieu sûr, les orcs parvinrent à le voler, et <?=Lore.pocket_time_winner.name?> fut contraint de les suivre à travers un antique et incroyablement avancé portail lointain pour le récupérer. Le portail crépitait et tourbillonnait tandis que <?=Lore.pocket_time_winner.name?> tenait l'Orbe des Nombreux Chemins pour l'activer ; <?=Lore.pocket_time_winner.heshe?> prit une profonde inspiration, ferma les yeux, et un instant plus tard, <?=Lore.pocket_time_winner.heshe?> devint la première personne à voyager de Maj'Eyal à Var'Eyal, le lointain continent de l'Extrême Orient, depuis des siècles.
 
-Une bande d'alliés depuis longtemps perdus, le peuple du Mur Solaire, l'attendait là-bas — tout comme quatre armées d'orcs ! Une fois de plus, cependant, <?=Lore.pocket_time_winner.name?> refusa de reculer alors que le destin du monde était entre ses mains. Béni par la Grande Paladin Solaire Aeryn, <?=Lore.pocket_time_winner.heshe?> se mit en route pour reprendre le Bâton d'Absorption aux Fiertés orcs. Des tempêtes de feu et de glace l'assaillirent sur son chemin vers le grand mage Vor, un adversaire capable de faire tomber les cieux eux-mêmes pour le pulvériser, mais ses météores ne suffirent pas à l'arrêter ; les dompteurs de dragons de la Fierté Gorbat, maîtres draconien au contrôle inégalé sur les forces de la Nature, ne lui offrirent qu'une occasion de devenir le plus grand tueur de dragons du monde. La forteresse d'ossements de la Fierté Rak'Shor s'effondra lorsque <?=Lore.pocket_time_winner.heshe?> mit ses habitants au repos, et même lorsque les orcs se dressèrent sur son passage à la Fierté Grushnak pour faire ce qu'ils font de mieux, leur force brute et leur acier ne furent tout simplement pas suffisants.
-<? if not Lore.pocket_time_winner.sacrifice then ?>
-Mais au moment même où <?=Lore.pocket_time_winner.heshe?> s'apprêtait à gravir la tour, <?=Lore.pocket_time_winner.heshe?> reçut un message urgent de la Grande Paladin Solaire Aeryn ! <?=Lore.pocket_time_winner.HeShe?> traversa les étendues désolées d'Eruan en toute hâte, arrivant à un autre portail lointain. Sans même penser à où cela menait, <?=Lore.pocket_time_winner.name?> s'y engouffra sur ses ordres ; <?=Lore.pocket_time_winner.heshe?> se retrouva dans une vaste plaine de feu et de magma, avec une étroite bande de terre s'étendant au loin. Derrière <?=Lore.pocket_time_winner.himher?>, <?=Lore.pocket_time_winner.heshe?> entendit des fracas et des cliquetis — les orcs étaient à sa poursuite même ici, et les Paladins Solaire tenaient vaillamment la ligne pour les repousser. Ils lui dirent de faire une seule chose : courir ! Et <?=Lore.pocket_time_winner.heshe?> courut, taillant et esquivant d'innombrables grands dragonnets rouges sur son passage, la lave incandescente crachant et bouillonnant de chaque côté du périlleux pont de pierre. Au bout du chemin, <?=Lore.pocket_time_winner.heshe?> aperçut le Bâton pour la première fois depuis Maj'Eyal — et les coupables étaient, à sa grande surprise, un humain et une elfe ! Ces deux sorciers, animés par un mélange de bonnes intentions, de folie pure et d'amour tragique, avaient manipulé les Fiertés orcs pour voler le bâton à leur place — dans quel but, <?=Lore.pocket_time_winner.heshe?> ne le savait pas encore. Néanmoins, le sort qu'ils canalisaient fut contrecarré, et <?=Lore.pocket_time_winner.heshe?> rentra de l'Est victorieux, prêt à donner l'assaut au repaire des sorciers du Pic Supérieur.
+Une bande d'alliés depuis longtemps perdus, le peuple du Mur Solaire, l'attendait là-bas — tout comme quatre armées d'orcs ! Une fois de plus, cependant, <?=Lore.pocket_time_winner.name?> refusa de reculer alors que le destin du monde était entre ses mains. Béni par la Haute Paladine Solaire Aeryn, <?=Lore.pocket_time_winner.heshe?> se mit en route pour reprendre le Bâton d'Absorption aux Fiertés orcs. Des tempêtes de feu et de glace l'assaillirent sur son chemin vers le grand mage Vor, un adversaire capable de faire tomber les cieux eux-mêmes pour le pulvériser, mais ses météores ne suffirent pas à l'arrêter ; les dompteurs de dragons de la Fierté Gorbat, maîtres draconien au contrôle inégalé sur les forces de la Nature, ne lui offrirent qu'une occasion de devenir le plus grand tueur de dragons du monde. La forteresse d'ossements de la Fierté Rak'Shor s'effondra lorsque <?=Lore.pocket_time_winner.heshe?> mit ses habitants au repos, et même lorsque les orcs se dressèrent sur son passage à la Fierté Grushnak pour faire ce qu'ils font de mieux, leur force brute et leur acier ne furent tout simplement pas suffisants.
+<? if not Lore.pocket_time_winner.sacrifice then?>
+Mais au moment même où <?=Lore.pocket_time_winner.heshe?> s'apprêtait à gravir la tour, <?=Lore.pocket_time_winner.heshe?> reçut un message urgent de la Haute Paladine Solaire Aeryn ! <?=Lore.pocket_time_winner.HeShe?> traversa les étendues désolées d'Eruan en toute hâte, arrivant à un autre portail lointain. Sans même penser à où cela menait, <?=Lore.pocket_time_winner.name?> s'y engouffra sur ses ordres ; <?=Lore.pocket_time_winner.heshe?> se retrouva dans une vaste plaine de feu et de magma, avec une étroite bande de terre s'étendant au loin. Derrière <?=Lore.pocket_time_winner.himher?>, <?=Lore.pocket_time_winner.heshe?> entendit des fracas et des cliquetis — les orcs étaient à sa poursuite même ici, et les Paladins Solaires tenaient vaillamment la ligne pour les repousser. Ils lui dirent de faire une seule chose : courir ! Et <?=Lore.pocket_time_winner.heshe?> courut, taillant et esquivant d'innombrables grands dragonnets rouges sur son passage, la lave incandescente crachant et bouillonnant de chaque côté du périlleux pont de pierre. Au bout du chemin, <?=Lore.pocket_time_winner.heshe?> aperçut le Bâton pour la première fois depuis Maj'Eyal — et les coupables étaient, à sa grande surprise, un humain et une elfe ! Ces deux sorciers, animés par un mélange de bonnes intentions, de folie pure et d'amour tragique, avaient manipulé les Fiertés orcs pour voler le bâton à leur place — dans quel but, <?=Lore.pocket_time_winner.heshe?> ne le savait pas encore. Néanmoins, le sort qu'ils canalisaient fut contrecarré, et <?=Lore.pocket_time_winner.heshe?> rentra de l'Est victorieux, prêt à donner l'assaut au repaire des sorciers du Pic Supérieur.
 
-Des menaces encore plus grandes que toutes celles qu'<?=Lore.pocket_time_winner.heshe?> avait affrontées l'attendaient. La tour elle-même tentait de l'arrêter, modifiant les conditions à chaque étage pour attaquer ses défenses, le tout accompagné d'une armée de tous les ennemis imaginables, mais <?=Lore.pocket_time_winner.heshe?> ne se laissa pas entraver et poussa jusqu'à son ascension finale. Au dernier étage, <?=Lore.pocket_time_winner.heshe?> se retrouva enfin face aux sorciers, Argoniel et Elandar. Ils lui révélèrent leurs plans avec le bâton, des plans bien plus dangereux qu'une simple domination mondiale — non, ils cherchaient à ramener une menace que seuls les Sher'Tul depuis longtemps disparus auraient pu affronter. Une menace depuis longtemps oubliée, perdue et errant entre les étoiles : Gerlyk, un dieu rendu fou par l'isolement. Ils devaient être arrêtés !
+Des menaces encore plus grandes que toutes celles qu'<?=Lore.pocket_time_winner.heshe?> avait affrontées l'attendaient. La tour elle-même tentait de l'arrêter, modifiant les conditions à chaque étage pour attaquer ses défenses, le tout accompagné d'une armée de tous les ennemis imaginables, mais <?=Lore.pocket_time_winner.heshe?> ne se laissa pas entraver et poussa jusqu'à son ascension finale. Au dernier étage, <?=Lore.pocket_time_winner.heshe?> se retrouva enfin face aux sorciers, Argoniel et Elandar. Ils lui révélèrent leurs plans avec le bâton, des plans bien plus dangereux qu'une simple domination mondiale — non, ils cherchaient à ramener une menace que seuls les Sher'Tul depuis longtemps disparus auraient pu affronter. Une menace depuis longtemps oubliée, perdue et errant entre les étoiles : Gerlyk, un dieu rendu fou par l'isolement. Ils devaient être arrêtés !
 
-Heureusement, <?=Lore.pocket_time_winner.name?> n'entra pas seul dans ce combat. La Grande Paladin Solaire Aeryn arriva pour combattre à ses côtés, et les quatre s'affrontèrent pour le destin d'Eyal. Même avec la redoutable armure d'os d'Argoniel tourbillonnant autour d'elle, même avec les impressionnants sorts d'Elandar volant dans les airs, même avec les portails invoquant des ennemis de toutes sortes pour rejoindre la bataille... en fin de compte, les forces du bien l'emportèrent. Les sorciers furent vaincus, et le portail fut scellé, pour toujours.
+Heureusement, <?=Lore.pocket_time_winner.name?> n'entra pas seul dans ce combat. La Haute Paladine Solaire Aeryn arriva pour combattre à ses côtés, et les quatre s'affrontèrent pour le destin d'Eyal. Même avec la redoutable armure d'os d'Argoniel tourbillonnant autour d'elle, même avec les impressionnants sorts d'Elandar volant dans les airs, même avec les portails invoquant des ennemis de toutes sortes pour rejoindre la bataille... en fin de compte, les forces du bien l'emportèrent. Les sorciers furent vaincus, et le portail fut scellé, pour toujours.
 
 Eyal avait été sauvé, grâce à <?=Lore.pocket_time_winner.name?>. La plupart du monde n'avait peut-être pas su ce qui s'était passé au sommet du Pic Supérieur, mais ils avaient été en péril, et ils en étaient désormais libres. Nul ne saurait dire ce que notre champion fit ensuite... mais quoi que ce fût, <?=Lore.pocket_time_winner.heshe?>, et toute vie sur Eyal, vécurent heureux pour toujours.
-<? else ?>
-Des menaces encore plus grandes que toutes celles qu'<?=Lore.pocket_time_winner.heshe?> avait affrontées l'attendaient dans la tour du Pic Supérieur. La tour elle-même tentait de l'arrêter, modifiant les conditions à chaque étage pour attaquer ses défenses, le tout accompagné d'une armée de tous les ennemis imaginables, mais <?=Lore.pocket_time_winner.heshe?> ne se laissa pas entraver et poussa jusqu'à son ascension finale. Hélas, l'épreuve la plus difficile l'attendait à l'avant-dernier étage : la Grande Paladin Solaire Aeryn. Les Portes du Matin avaient été détruites parce que <?=Lore.pocket_time_winner.name?> n'avait pas réussi à stopper le rituel de la Plaie Craquelée, malgré les appels à l'aide qu'<?=Lore.pocket_time_winner.heshe?> avait entendus. Elle en tint <?=Lore.pocket_time_winner.name?> pour responsable, et les deux s'affrontèrent... mais Aeryn céda lorsqu'elle réalisa qu'elle avait été vaincue.
+<? else?>
+Des menaces encore plus grandes que toutes celles qu'<?=Lore.pocket_time_winner.heshe?> avait affrontées l'attendaient dans la tour du Pic Supérieur. La tour elle-même tentait de l'arrêter, modifiant les conditions à chaque étage pour attaquer ses défenses, le tout accompagné d'une armée de tous les ennemis imaginables, mais <?=Lore.pocket_time_winner.heshe?> ne se laissa pas entraver et poussa jusqu'à son ascension finale. Hélas, l'épreuve la plus difficile l'attendait à l'avant-dernier étage : la Haute Paladine Solaire Aeryn. Les Portes du Matin avaient été détruites parce que <?=Lore.pocket_time_winner.name?> n'avait pas réussi à stopper le rituel de la Plaie Craquelée, malgré les appels à l'aide qu'<?=Lore.pocket_time_winner.heshe?> avait entendus. Elle en tint <?=Lore.pocket_time_winner.name?> pour responsable, et les deux s'affrontèrent... mais Aeryn céda lorsqu'elle réalisa qu'elle avait été vaincue.
 
-Au dernier étage, <?=Lore.pocket_time_winner.heshe?> se retrouva enfin face aux sorciers, Argoniel et Elandar. Ils lui révélèrent leurs plans avec le bâton, des plans bien plus dangereux qu'une simple domination mondiale — non, ils cherchaient à ramener une menace que seuls les Sher'Tul depuis longtemps disparus auraient pu affronter. Une menace depuis longtemps oubliée, perdue et errant entre les étoiles : Gerlyk, un dieu rendu fou par l'isolement. Ils devaient être arrêtés !
+Au dernier étage, <?=Lore.pocket_time_winner.heshe?> se retrouva enfin face aux sorciers, Argoniel et Elandar. Ils lui révélèrent leurs plans avec le bâton, des plans bien plus dangereux qu'une simple domination mondiale — non, ils cherchaient à ramener une menace que seuls les Sher'Tul depuis longtemps disparus auraient pu affronter. Une menace depuis longtemps oubliée, perdue et errant entre les étoiles : Gerlyk, un dieu rendu fou par l'isolement. Ils devaient être arrêtés !
 
 Les trois s'affrontèrent pour le destin d'Eyal. Même avec la redoutable armure d'os d'Argoniel tourbillonnant autour d'elle, même avec les impressionnants sorts d'Elandar volant dans les airs, même avec les portails invoquant des ennemis de toutes sortes pour rejoindre la bataille... en fin de compte, les forces du bien l'emportèrent. Les sorciers furent vaincus et le portail scellé, pour toujours... mais à un terrible prix. <?=Lore.pocket_time_winner.name?> avait vu le portail lointain — les sorciers avaient réussi à le charger de trop d'énergie, et le Bâton seul n'était pas suffisant pour l'arrêter. <?=Lore.pocket_time_winner.HeShe?> fit le sacrifice ultime, utilisant sa propre vie pour détruire le portail.
 
 Personne sur Eyal ne saurait jamais de son sacrifice, ni qu'ils avaient été en danger... mais grâce à notre champion, ils purent vivre heureux pour toujours.
-<? end ?>
-<? if Lore.pocket_time_winner.is_yeek then ?>[i]...Enfin, supposons que les choses se soient passées ainsi. L'alternative rendrait bien difficile le récit de la prochaine histoire.[/i]<? end ?>
+<? end?>
+<? if Lore.pocket_time_winner.is_yeek then?>[i]...Enfin, supposons que les choses se soient passées ainsi. L'alternative rendrait bien difficile le récit de la prochaine histoire.[/i]<? end?>
 ]], "_t")
 t("a telepathic message <The Eidolon>", "Un message télépathique <L'Eidolon>", "_t")
 t([[<? Lore.init_pocket_time_data() ?>Once upon a time, there was a spirit known as the Eidolon, older than anything on Eyal.  Some called it a savior, a bringer of order and justice; others, a dark god, spreading terror for its own amusement.  Such mortal classifications are hopelessly inadequate to describe the incomprehensibly far-sighted motivations of a being nearly as old as time itself...  but if you were to ask the Eidolon, it would call itself a storyteller.
@@ -3126,16 +3126,16 @@ And what then?  A master of battle has nothing to do once the battle is won.  <?
 
 Of course, a character like that can't simply be thrown away.  The story may be over, but it can be told again and again, and as such there would be as many Heroes of Maj'Eyal as there were people who'd listen to the story, each hearing it and imagining it slightly differently from the next.  Even the storyteller would dream up more situations for the Hero of Maj'Eyal, always wondering - what if I found an even match for this first warrior?  Don't I owe <?=Lore.pocket_time_winner.himher?> the reward of a fight <?=Lore.pocket_time_winner.heshe?> would be eager to participate in, and one that would give <?=Lore.pocket_time_winner.himher?> the challenge <?=Lore.pocket_time_winner.heshe?> craved so dearly?  Wouldn't such a duel be worth writing about?  And so, it kept <?=Lore.pocket_time_winner.name?> in mind, promising to remember <?=Lore.pocket_time_winner.himher?> whenever it found or created a threat worthy of <?=Lore.pocket_time_winner.himher?>.
 
-[b]<?=player.name?>[/b], you crave the thrill and tension of a close fight as much as <?=Lore.pocket_time_winner.heshe?> does.  I owe this opportunity to you in life, and the Scourge from the West in <?=Lore.pocket_time_winner.hisher?> legend; all I ask in return is that the two of you give me a battle that the people of Eyal will sing songs about.]], [[<? Lore.init_pocket_time_data() ?>Il était une fois un esprit connu sous le nom de l’Eidolon, plus ancien que tout ce qui existe sur Eyal. Certains le voyaient comme un sauveur, un porteur d’ordre et de justice ; d’autres, comme un dieu obscur, semant la terreur pour son propre amusement. De telles classifications mortelles sont désespérément inadéquates pour décrire les motivations incompréhensiblement visionnaires d’un être presque aussi vieux que le temps lui-même... mais si vous aviez demandé à l’Eidolon, il se serait simplement décrit comme un conteur.
+[b]<?=player.name?>[/b], you crave the thrill and tension of a close fight as much as <?=Lore.pocket_time_winner.heshe?> does.  I owe this opportunity to you in life, and the Scourge from the West in <?=Lore.pocket_time_winner.hisher?> legend; all I ask in return is that the two of you give me a battle that the people of Eyal will sing songs about.]], [[<? Lore.init_pocket_time_data()?>Il était une fois un esprit connu sous le nom de l'Eidolon, plus ancien que tout ce qui existe sur Eyal. Certains le voyaient comme un sauveur, un porteur d'ordre et de justice ; d'autres, comme un dieu obscur, semant la terreur pour son propre amusement. De telles classifications mortelles sont désespérément inadéquates pour décrire les motivations incompréhensiblement visionnaires d'un être presque aussi vieux que le temps lui-même... mais si vous aviez demandé à l'Eidolon, il se serait simplement décrit comme un conteur.
 
-Que l’histoire n’existe que dans son esprit ou qu’elle se reflète à travers le système de Shandral, nul ne peut le dire – mais l’Eidolon avait besoin de héros pour son récit, comme il en a toujours eu. Ce jour-là, le héros dont il avait besoin était un maître du combat, tel qu’on n’en avait plus vu depuis l’Ère de Garkul le Dévoreur. Il considéra plusieurs options, jugeant beaucoup d’entre elles indignes, certaines potentiellement acceptables avec quelques erreurs pardonnées, et une seule digne d’être finalement choisie. Son protagoniste élu releva tous les défis qui lui furent lancés, parfois avec aisance, souvent avec difficulté, échappant parfois de justesse par la chance seule, mais finissant par se tenir au sommet du **Pic Supérieur**, après avoir sauvé Eyal de la plus grande menace qu’il ait jamais connue<? if Lore.pocket_time_winner.sacrifice then ?> au prix de son propre sacrifice pour sceller le **farportal** des Sorciers<? end ?>.
-<? if not Lore.pocket_time_winner.sacrifice then ?>
-Et ensuite ? Un maître du combat n’a plus rien à faire une fois la bataille gagnée. <?=Lore.pocket_time_winner.HeShe?> aurait pu chercher des ennemis plus redoutables, mais les seuls qu’<?=Lore.pocket_time_winner.heshe?> aurait pu trouver auraient soit été sans intérêt, soit franchement nuisibles aux citoyens d’Eyal ; ils n’auraient rien apporté à l’histoire. L’Eidolon aurait pu introduire un adversaire assez puissant pour enfin vaincre cet être, mais quel genre de fin aurait-ce été ? À la place, l’Eidolon décida de laisser son protagoniste prendre sa retraite comme <?=Lore.pocket_time_winner.heshe?> le souhaitait... qu’<?=Lore.pocket_time_winner.heshe?> choisisse de descendre vers une mort inévitable dans le **Donjon Infini**, d’affronter des ennemis impossibles comme Atamathon et Linaniil, ou simplement de se retirer pour vivre le reste de ses jours dans la forteresse **Sher'Tul** reconquise. Dans tous les cas, l’histoire était terminée ; il n’y avait plus de place pour le reste de la vie de <?=Lore.pocket_time_winner.name?>.
-<? end ?>
+Que l'histoire n'existe que dans son esprit ou qu'elle se reflète à travers le système de Shandral, nul ne peut le dire – mais l'Eidolon avait besoin de héros pour son récit, comme il en a toujours eu. Ce jour-là, le héros dont il avait besoin était un maître du combat, tel qu'on n'en avait plus vu depuis l'Ère de Garkul le Dévoreur. Il considéra plusieurs options, jugeant beaucoup d'entre elles indignes, certaines potentiellement acceptables avec quelques erreurs pardonnées, et une seule digne d'être finalement choisie. Son protagoniste élu releva tous les défis qui lui furent lancés, parfois avec aisance, souvent avec difficulté, échappant parfois de justesse par la chance seule, mais finissant par se tenir au sommet du **Pic Supérieur**, après avoir sauvé Eyal de la plus grande menace qu'il ait jamais connue<? if Lore.pocket_time_winner.sacrifice then?> au prix de son propre sacrifice pour sceller le **farportal** des Sorciers<? end?>.
+<? if not Lore.pocket_time_winner.sacrifice then?>
+Et ensuite ? Un maître du combat n'a plus rien à faire une fois la bataille gagnée. <?=Lore.pocket_time_winner.HeShe?> aurait pu chercher des ennemis plus redoutables, mais les seuls qu'<?=Lore.pocket_time_winner.heshe?> aurait pu trouver auraient soit été sans intérêt, soit franchement nuisibles aux citoyens d'Eyal ; ils n'auraient rien apporté à l'histoire. L'Eidolon aurait pu introduire un adversaire assez puissant pour enfin vaincre cet être, mais quel genre de fin aurait-ce été ? À la place, l'Eidolon décida de laisser son protagoniste prendre sa retraite comme <?=Lore.pocket_time_winner.heshe?> le souhaitait... qu'<?=Lore.pocket_time_winner.heshe?> choisisse de descendre vers une mort inévitable dans le **Donjon Infini**, d'affronter des ennemis impossibles comme Atamathon et Linaniil, ou simplement de se retirer pour vivre le reste de ses jours dans la forteresse **Sher'Tul** reconquise. Dans tous les cas, l'histoire était terminée ; il n'y avait plus de place pour le reste de la vie de <?=Lore.pocket_time_winner.name?>.
+<? end?>
 
-Bien sûr, un personnage comme celui-là ne peut pas être simplement oublié. L’histoire peut être terminée, mais elle peut être racontée encore et encore, et ainsi, il y aurait autant de **Héros de Maj’Eyal** que de personnes pour l’écouter, chacun l’imaginant légèrement différemment. Même le conteur lui-même se prendrait à inventer de nouvelles situations pour le Héros de Maj’Eyal, se demandant toujours : *Et si je trouvais un adversaire à la hauteur de ce premier guerrier ? Ne lui dois-je pas la récompense d’un combat qu’<?=Lore.pocket_time_winner.heshe?> serait impatient de livrer, et qui lui offrirait le défi qu’<?=Lore.pocket_time_winner.heshe?> désirait tant ?* Un tel duel ne vaudrait-il pas la peine d’être écrit ? Ainsi, il garda <?=Lore.pocket_time_winner.name?> en mémoire, promettant de se souvenir de <?=Lore.pocket_time_winner.name?> chaque fois qu’il trouverait ou créerait une menace qui en soit digne.
+Bien sûr, un personnage comme celui-là ne peut pas être simplement oublié. L'histoire peut être terminée, mais elle peut être racontée encore et encore, et ainsi, il y aurait autant de **Héros de Maj'Eyal** que de personnes pour l'écouter, chacun l'imaginant légèrement différemment. Même le conteur lui-même se prendrait à inventer de nouvelles situations pour le Héros de Maj'Eyal, se demandant toujours : *Et si je trouvais un adversaire à la hauteur de ce premier guerrier ? Ne lui dois-je pas la récompense d'un combat qu'<?=Lore.pocket_time_winner.heshe?> serait impatient de livrer, et qui lui offrirait le défi qu'<?=Lore.pocket_time_winner.heshe?> désirait tant ?* Un tel duel ne vaudrait-il pas la peine d'être écrit ? Ainsi, il garda <?=Lore.pocket_time_winner.name?> en mémoire, promettant de se souvenir de <?=Lore.pocket_time_winner.name?> chaque fois qu'il trouverait ou créerait une menace qui en soit digne.
 
-[b]<?=player.name?>[/b], toi aussi, tu as soif de l’adrénaline et de la tension d’un combat serré, tout comme <?=Lore.pocket_time_winner.heshe?>. Je te dois cette opportunité en vie, et le **Fléau de l’Ouest** dans la légende ; tout ce que je demande en retour, c’est que vous deux me donniez une bataille dont les peuples d’Eyal chanteront les louanges pendant des générations.]], "_t")
+[b]<?=player.name?>[/b], toi aussi, tu as soif de l'adrénaline et de la tension d'un combat serré, tout comme <?=Lore.pocket_time_winner.heshe?>. Je te dois cette opportunité en vie, et le **Fléau de l'Ouest** dans la légende ; tout ce que je demande en retour, c'est que vous deux me donniez une bataille dont les peuples d'Eyal chanteront les louanges pendant des générations.]], "_t")
 -- texte non traduit
 --[==[
 t("Maltoth", "Maltoth", "_t")
@@ -3168,28 +3168,28 @@ I wish you luck, and thank you for doing what I cannot.  There are reasons why t
 With unending gratitude,
 (This is where I would sign my name, were I an utter moron.)
 
-PS: If you wouldn't mind doing me a personal favor, please destroy any written articles you find.  They spilled out of my bag as I fled; I'm already a coward, and I'd rather not be a litterer as well.]], [[ATTENTION - LISEZ CECI !
+PS: If you wouldn't mind doing me a personal favor, please destroy any written articles you find.  They spilled out of my bag as I fled; I'm already a coward, and I'd rather not be a litterer as well.]], [[ATTENTION - LISEZ CECI !
 
 ---
-Cette forêt est devenue le théâtre d’un désastre écologique immense et continu. Autant que je sache (et, en tant que Rétablisseur, j’ose dire que j’ai au moins [i]une certaine[/i] idée de ce dont je parle), Eyal lutte contre une infection, et cette infection résiste de toutes ses forces. Étant donné l’hostilité indiscriminée des treants locaux, nous pouvons supposer que l’infection l’emporte, ne serait-ce que légèrement. Elle a concentré la majeure partie de sa puissance dans une poignée d’avatars cristallins, situés au sommet du grand arbre. Dans le meilleur des cas, Eyal tente de les expulser comme des échardes, et les détruire résoudrait le problème. Dans le pire des cas, l’arbre est déjà infecté jusqu’aux racines, et ces avatars sont des spores, grandissant et se préparant à se répandre ailleurs. Je suis venu ici pour détruire ces cristaux, mais je ne m’attendais pas à ce que les treants eux-mêmes se retournent contre moi. Et, puisque vous lisez ces mots, félicitations : la responsabilité vous incombe désormais.
+Cette forêt est devenue le théâtre d'un désastre écologique immense et continu. Autant que je sache (et, en tant que Réparateur, j'ose dire que j'ai au moins [i]une certaine[/i] idée de ce dont je parle), Eyal lutte contre une infection, et cette infection résiste de toutes ses forces. Étant donné l'hostilité indiscriminée des treants locaux, nous pouvons supposer que l'infection l'emporte, ne serait-ce que légèrement. Elle a concentré la majeure partie de sa puissance dans une poignée d'avatars cristallins, situés au sommet du grand arbre. Dans le meilleur des cas, Eyal tente de les expulser comme des échardes, et les détruire résoudrait le problème. Dans le pire des cas, l'arbre est déjà infecté jusqu'aux racines, et ces avatars sont des spores, grandissant et se préparant à se répandre ailleurs. Je suis venu ici pour détruire ces cristaux, mais je ne m'attendais pas à ce que les treants eux-mêmes se retournent contre moi. Et, puisque vous lisez ces mots, félicitations : la responsabilité vous incombe désormais.
 
-Mon conseil ? Traversez le portail vers Shatur et demandez des renforts. Malheureusement, je ne peux pas faire cela, car cela impliquerait de m’incriminer en admettant que j’étais à Var’Eyal sans autorisation (et vous me comprendriez si vous saviez combien les trolls payent cher pour les pétales de bonheur). Cependant, je peux vous assurer que ceux qui s’y trouvent sont bien plus dévoués et compétents que moi, surtout lorsqu’ils travaillent ensemble. Ensemble, ils pourront contenir cette infection et soigner les blessures qu’elle a causées. Si vous décidez d’y aller seul, vous risquez fort d’être déchiré par les treants avant même d’atteindre le tronc de l’arbre — et de plus en plus d’entre eux se réveillent à chaque minute. À moins que vous ne soyez le Héros de Maj’Eyal ou le cadavre réanimé de Garkul, vous marchez droit vers votre propre tombe. Laissez les professionnels s’en occuper ; ils savent comment affronter une menace de cette envergure.
+Mon conseil ? Traversez le portail vers Shatur et demandez des renforts. Malheureusement, je ne peux pas faire cela, car cela impliquerait de m'incriminer en admettant que j'étais à Var'Eyal sans autorisation (et vous me comprendriez si vous saviez combien les trolls payent cher pour les pétales de bonheur). Cependant, je peux vous assurer que ceux qui s'y trouvent sont bien plus dévoués et compétents que moi, surtout lorsqu'ils travaillent ensemble. Ensemble, ils pourront contenir cette infection et soigner les blessures qu'elle a causées. Si vous décidez d'y aller seul, vous risquez fort d'être déchiré par les treants avant même d'atteindre le tronc de l'arbre — et de plus en plus d'entre eux se réveillent à chaque minute. À moins que vous ne soyez le Héros de Maj'Eyal ou le cadavre réanimé de Garkul, vous marchez droit vers votre propre tombe. Laissez les professionnels s'en occuper ; ils savent comment affronter une menace de cette envergure.
 
-Cependant, si vous insistez pour y aller, voici ce que je sais :
+Cependant, si vous insistez pour y aller, voici ce que je sais :
 
-Les treants, malheureusement, ne font plus la différence entre amis et ennemis. Pour eux, toute chose qui ne provient pas de la Nature elle-même est considérée comme une source potentielle d’infection et doit donc être éliminée avant qu’ils ne puissent enfin se rendormir. Je sais qu’un simple "s’il vous plaît" ne suffira pas à les convaincre de cesser leur défense… mais essayez de causer un minimum de dégâts, afin qu’ils puissent un jour guérir cette terre dévastée par cette maladie. Si vous souhaitez les éviter, quittez le niveau du sol et grimpez dans la canopée le plus rapidement possible ; les treants ne s’animeront pas s’ils ne voient rien au sol à attaquer. Et, surtout, **NE PRENEZ PAS D’ÉCHANTILLON DU NOYAU !** Croyez-moi : autant j’aurais aimé découvrir l’étendue de cette infection — si elle s’est déjà répandue dans tout l’arbre ou si elle est concentrée au sommet —, cela attirera les treants vers vous avec la même certitude qu’un Shalore est attiré par une mauvaise décision.
+Les treants, malheureusement, ne font plus la différence entre amis et ennemis. Pour eux, toute chose qui ne provient pas de la Nature elle-même est considérée comme une source potentielle d'infection et doit donc être éliminée avant qu'ils ne puissent enfin se rendormir. Je sais qu'un simple "s'il vous plaît" ne suffira pas à les convaincre de cesser leur défense... mais essayez de causer un minimum de dégâts, afin qu'ils puissent un jour guérir cette terre dévastée par cette maladie. Si vous souhaitez les éviter, quittez le niveau du sol et grimpez dans la canopée le plus rapidement possible ; les treants ne s'animeront pas s'ils ne voient rien au sol à attaquer. Et, surtout, **NE PRENEZ PAS D'ÉCHANTILLON DU NOYAU !** Croyez-moi : autant j'aurais aimé découvrir l'étendue de cette infection — si elle s'est déjà répandue dans tout l'arbre ou si elle est concentrée au sommet —, cela attirera les treants vers vous avec la même certitude qu'un Shalore est attiré par une mauvaise décision.
 
-L’agent destructeur en question est un groupe de cristaux arcaniques animés, similaires à ceux déjà documentés dans les Cavernes Scintillantes. Bien que les processus exacts de leur formation restent mystérieux, il est raisonnable de supposer qu’ils sont liés à l’énorme vague de fléau introduite par la Conflagration Magique. Cela suggère que, même maintenant, les dégâts causés sont sans doute pires que ce que nous imaginons. Préparez-vous à affronter de puissantes explosions de tous types de magie, à moins d’avoir une capacité d’évasion exceptionnelle. Heureusement, bien que ces cristaux se téléportent fréquemment, ils restent totalement immobiles entre leurs téléportations. Si l’un d’eux apparaît près de vous, défendez-vous ou détruisez-le sans hésiter avant qu’il ne puisse se repositionner.
+L'agent destructeur en question est un groupe de cristaux arcaniques animés, similaires à ceux déjà documentés dans les Cavernes Scintillantes. Bien que les processus exacts de leur formation restent mystérieux, il est raisonnable de supposer qu'ils sont liés à l'énorme vague de fléau introduite par la Brûlure Magique. Cela suggère que, même maintenant, les dégâts causés sont sans doute pires que ce que nous imaginons. Préparez-vous à affronter de puissantes explosions de tous types de magie, à moins d'avoir une capacité d'évasion exceptionnelle. Heureusement, bien que ces cristaux se téléportent fréquemment, ils restent totalement immobiles entre leurs téléportations. Si l'un d'eux apparaît près de vous, défendez-vous ou détruisez-le sans hésiter avant qu'il ne puisse se repositionner.
 
-Les conséquences de laisser cette situation sans contrôle seraient désastreuses. Même si la croissance de cet arbre géant est un signe que la planète lutte vaillamment contre l’infection en l’expulsant, les avatars cristallins pourraient très bien descendre, s’enfoncer profondément dans la terre et réinfecter Eyal. Et si Eyal perd effectivement ce combat… aussi douloureux que ce soit à admettre, peut-être que ces pyromanes de Shalore pourraient, pour une fois, accomplir quelque chose de valable et cautériser la zone jusqu’aux racines. À condition, bien sûr, qu’ils trouvent un moyen de le faire sans faire exploser le soleil.
+Les conséquences de laisser cette situation sans contrôle seraient désastreuses. Même si la croissance de cet arbre géant est un signe que la planète lutte vaillamment contre l'infection en l'expulsant, les avatars cristallins pourraient très bien descendre, s'enfoncer profondément dans la terre et réinfecter Eyal. Et si Eyal perd effectivement ce combat... aussi douloureux que ce soit à admettre, peut-être que ces pyromanes de Shalore pourraient, pour une fois, accomplir quelque chose de valable et cautériser la zone jusqu'aux racines. À condition, bien sûr, qu'ils trouvent un moyen de le faire sans faire exploser le soleil.
 
-Je vous souhaite bonne chance et vous exprime ma sincère gratitude pour accomplir ce que je ne peux pas. Il y a des raisons pour lesquelles je ne suis pas prêt à prendre un tel risque, mais il est peut-être préférable pour nous deux que vous me considériez comme un lâche. Après tout, ce n’est pas totalement faux.
+Je vous souhaite bonne chance et vous exprime ma sincère gratitude pour accomplir ce que je ne peux pas. Il y a des raisons pour lesquelles je ne suis pas prêt à prendre un tel risque, mais il est peut-être préférable pour nous deux que vous me considériez comme un lâche. Après tout, ce n'est pas totalement faux.
 
 Avec une infinie gratitude,
-[i](C’est ici que je signerais mon nom, si j’étais un idiot fini.)[/i]
+[i](C'est ici que je signerais mon nom, si j'étais un idiot fini.)[/i]
 
-PS : Si vous pouvez me rendre un service personnel, détruisez tous les documents écrits que vous trouverez. Ils sont tombés de mon sac en fuyant ; je suis déjà un lâche, et je préférerais ne pas être considéré également comme un pollueur.]], "_t")
-t("a pamphlet 'Eyal Needs You!'", "Un pamphlet : \"Eyal a besoin de vous !\"", "_t")
+PS : Si vous pouvez me rendre un service personnel, détruisez tous les documents écrits que vous trouverez. Ils sont tombés de mon sac en fuyant ; je suis déjà un lâche, et je préférerais ne pas être considéré également comme un pollueur.]], "_t")
+t("a pamphlet 'Eyal Needs You!'", "Un pamphlet : \"Eyal a besoin de vous !\"", "_t")
 t([[EYAL NEEDS YOU!
 
 The damage left in the Scintillating Caverns, in Norgos' Lair, and in countless other places has only now become clear, after the Hero of Maj'Eyal made them safe to explore once more.  Now that peace has been brought to these lands, Eyal is beginning to heal - but with the arrival of our magic-using cousins from the East and the Allied Kingdoms' growing acceptance of magic, the balance may once more tip towards ruin - but YOUR help can keep Eyal healthy!  Join the Menders, and start helping the planet today!
@@ -3205,28 +3205,28 @@ Volunteers who prefer a more hands-on approach can expect to start making a diff
 ABILITY, RESPONSIBILITY, AND ACCEPTANCE
 
 The wilds of Eyal are a dangerous place; we do not expect our scholars to go into them defenseless!  For those who are already accustomed to use of the arcane, our partnership with the Living Fossils allows us to identify safe and responsible methods of using magic, and provide them with an introduction to the ways of Nature, and those who are already adept with Nature can always hone their skills with our veteran members.  If you have no ability with either, you're in luck!  We're eager to show you how to accept Nature's favors to defend yourself.  Anyone can learn to summon loyal beasts or channel wyrmic strength if they're willing to try!  These abilities can be used without giving up your attunement to the arcane, but you may find that you don't need your spells anymore, once you've seen how effective Nature's power is.  We will never force you to give up magic, but if you happen to be looking for a greater commitment, speak to your instructor about following the path of the oozemancer.
-]], [[EYAL A BESOIN DE VOUS !
+]], [[EYAL A BESOIN DE VOUS !
 
-Les dégâts laissés dans les **Cavernes Scintillantes**, dans le **Repaire de Norgos** et dans d’innombrables autres endroits ne sont devenus évidents que maintenant, depuis que le **Héros de Maj’Eyal** les a rendus sûrs à explorer à nouveau. Maintenant que la paix est revenue dans ces terres, Eyal commence à guérir… mais avec l’arrivée de nos cousins utilisateurs de magie de l’Est et l’acceptation croissante de la magie par les **Royaumes Alliés**, l’équilibre pourrait à nouveau pencher vers la ruine. **MAIS VOTRE AIDE PEUT GARDER EYAL EN BONNE SANTÉ !** Rejoignez les **Rétablisseurs** et commencez à aider la planète dès aujourd’hui !
+Les dégâts laissés dans les **Cavernes Scintillantes**, dans le **Repaire de Norgos** et dans d'innombrables autres endroits ne sont devenus évidents que maintenant, depuis que le **Héros de Maj'Eyal** les a rendus sûrs à explorer à nouveau. Maintenant que la paix est revenue dans ces terres, Eyal commence à guérir... mais avec l'arrivée de nos cousins utilisateurs de magie de l'Est et l'acceptation croissante de la magie par les **Royaumes Alliés**, l'équilibre pourrait à nouveau pencher vers la ruine. **MAIS VOTRE AIDE PEUT GARDER EYAL EN BONNE SANTÉ !** Rejoignez les **Réparateurs** et commencez à aider la planète dès aujourd'hui !
 
 ---
 **APPRENTISSAGE ET OBSERVATION**
 
-Nos fondateurs, autrefois **Gardiens de Shatur**, ont toujours su à quel point il était important de maintenir un écosystème équilibré. Vos loisirs incluent-ils l’observation des oiseaux, l’exploration de la nature sauvage ou l’admiration de la flore naturelle ? Nous pouvons vous fournir une liste d’animaux, de plantes et de champignons d’intérêt. Il vous suffit de sortir, de noter où et quand vous avez exploré, ainsi que le nombre d’espèces que vous avez observées. Nos naturalistes expérimentés pourront utiliser ces informations pour suivre les schémas migratoires et surveiller la propagation ou le déclin de ces espèces, ce qui nous permettra d’agir si l’une d’elles devient menacée ou invasive. Ils travaillent déjà à rétablir l’équilibre perturbé par les constantes tueries de la faune locale perpétrées par le **Héros de Maj’Eyal**.
+Nos fondateurs, autrefois **Gardiens de Shatur**, ont toujours su à quel point il était important de maintenir un écosystème équilibré. Vos loisirs incluent-ils l'observation des oiseaux, l'exploration de la nature sauvage ou l'admiration de la flore naturelle ? Nous pouvons vous fournir une liste d'animaux, de plantes et de champignons d'intérêt. Il vous suffit de sortir, de noter où et quand vous avez exploré, ainsi que le nombre d'espèces que vous avez observées. Nos naturalistes expérimentés pourront utiliser ces informations pour suivre les schémas migratoires et surveiller la propagation ou le déclin de ces espèces, ce qui nous permettra d'agir si l'une d'elles devient menacée ou invasive. Ils travaillent déjà à rétablir l'équilibre perturbé par les constantes tueries de la faune locale perpétrées par le **Héros de Maj'Eyal**.
 
-Le changement fait partie intégrante de l’ordre naturel. Nos experts savent qu’ils ne doivent intervenir que si un changement risque de nuire gravement et de manière destructive à l’écosystème. La nature résout la plupart de ses problèmes elle-même, mais elle a parfois besoin d’un coup de pouce, notamment pour contrer les mutations causées par un usage non contrôlé de la magie arcane. Si vous souhaitez en savoir plus sur l’ordre naturel, nous avons une communauté diversifiée de naturalistes compétents, prêts à répondre à vos questions ou à vous offrir une éducation plus approfondie.
+Le changement fait partie intégrante de l'ordre naturel. Nos experts savent qu'ils ne doivent intervenir que si un changement risque de nuire gravement et de manière destructive à l'écosystème. La nature résout la plupart de ses problèmes elle-même, mais elle a parfois besoin d'un coup de pouce, notamment pour contrer les mutations causées par un usage non contrôlé de la magie arcane. Si vous souhaitez en savoir plus sur l'ordre naturel, nous avons une communauté diversifiée de naturalistes compétents, prêts à répondre à vos questions ou à vous offrir une éducation plus approfondie.
 
 ---
 **RÉPARATION ET GUÉRISON**
 
-Les bénévoles qui préfèrent une approche plus pratique pourront commencer à faire la différence immédiatement en rejoignant nos efforts de récupération et de décontamination. Il n’est un secret pour personne que les nombreuses batailles du **Héros de Maj’Eyal** ont laissé des séquelles fâcheuses : de nombreux endroits sont encore jonchés d’objets ou de cadavres contaminés par la magie, et dans certains cas, le sol lui-même a été pollué par les effets résiduels de ces sorts. (Sans parler des arbres brûlés, etc., par les bêtes et les malfrats qui tentaient d’arrêter le Héros !) Vous pouvez aider en détruisant les objets magiques dangereux, en plantant des arbres, en tuant les bêtes perturbant l’écosystème (comme **Norgos**) et en participant à des rituels de purification pour accélérer le processus de guérison.
+Les bénévoles qui préfèrent une approche plus pratique pourront commencer à faire la différence immédiatement en rejoignant nos efforts de récupération et de décontamination. Il n'est un secret pour personne que les nombreuses batailles du **Héros de Maj'Eyal** ont laissé des séquelles fâcheuses : de nombreux endroits sont encore jonchés d'objets ou de cadavres contaminés par la magie, et dans certains cas, le sol lui-même a été pollué par les effets résiduels de ces sorts. (Sans parler des arbres brûlés, etc., par les bêtes et les malfrats qui tentaient d'arrêter le Héros !) Vous pouvez aider en détruisant les objets magiques dangereux, en plantant des arbres, en tuant les bêtes perturbant l'écosystème (comme **Norgos**) et en participant à des rituels de purification pour accélérer le processus de guérison.
 
 ---
 **CAPACITÉ, RESPONSABILITÉ ET ACCEPTATION**
 
-Les étendues sauvages d’Eyal sont un endroit dangereux. Nous n’attendons pas de nos érudits qu’ils s’y aventurent sans défense ! Pour ceux qui sont déjà habitués à l’usage de l’arcane, notre partenariat avec les **Fossiles Vivants** nous permet d’identifier des méthodes sûres et responsables pour utiliser la magie, tout en leur offrant une introduction aux voies de la **Nature**. Ceux qui maîtrisent déjà la Nature pourront toujours perfectionner leurs compétences avec nos membres vétérans. Si vous n’avez aucune capacité dans l’un ou l’autre domaine, vous avez de la chance ! Nous sommes ravis de vous montrer comment accepter les faveurs de la Nature pour vous défendre. Tout le monde peut apprendre à invoquer des bêtes loyales ou à canaliser la force **draconique** s’il est prêt à essayer !
+Les étendues sauvages d'Eyal sont un endroit dangereux. Nous n'attendons pas de nos érudits qu'ils s'y aventurent sans défense ! Pour ceux qui sont déjà habitués à l'usage de l'arcane, notre partenariat avec les **Fossiles Vivants** nous permet d'identifier des méthodes sûres et responsables pour utiliser la magie, tout en leur offrant une introduction aux voies de la **Nature**. Ceux qui maîtrisent déjà la Nature pourront toujours perfectionner leurs compétences avec nos membres vétérans. Si vous n'avez aucune capacité dans l'un ou l'autre Dominion, vous avez de la chance ! Nous sommes ravis de vous montrer comment accepter les faveurs de la Nature pour vous défendre. Tout le monde peut apprendre à invoquer des bêtes loyales ou à canaliser la force **draconique** s'il est prêt à essayer !
 
-Ces capacités peuvent être utilisées sans renoncer à votre harmonie avec l’arcane, mais vous pourriez découvrir que vous n’avez plus besoin de vos sorts une fois que vous aurez vu à quel point le pouvoir de la Nature est efficace. Nous ne vous forcerons jamais à renoncer à la magie, mais si vous cherchez un engagement plus profond, parlez à votre instructeur pour suivre la voie du **Boumancien**.
+Ces capacités peuvent être utilisées sans renoncer à votre harmonie avec l'arcane, mais vous pourriez découvrir que vous n'avez plus besoin de vos sorts une fois que vous aurez vu à quel point le pouvoir de la Nature est efficace. Nous ne vous forcerons jamais à renoncer à la magie, mais si vous cherchez un engagement plus profond, parlez à votre instructeur pour suivre la voie du **Boumancien**.
 
 ]], "_t")
 t("'On Tolerance'", "Sur la Tolérance", "_t")
@@ -3237,17 +3237,17 @@ At this point, it should go without saying that reckless use of magic is a dire 
 Fortunately, there is an alternative available!  With the proper respect, care, and concentration given to Nature, one can be rewarded with powers rivaling or besting the popular uses of magic.  On the civilian level, summoned fireflies can replace magical lighting, regeneration salves can replace healing spells, and accelerated crop growth makes for a far more nutritious diet than conjured foodstuffs.  For martial purposes, there's very little that can stand up to the powers of Nature.  An experienced disciple of Eyal can summon loyal beasts faster than any mage can blast them, crush spellswords of all types with draconic might, or dissolve a necromancer's army in a tide of corrosive ooze.  And if the disciple in question is familiar with the practices of the Ziguranth...  We do not condone their approach to defending nature, but their techniques speak for themselves when facing a hostile mage.  The best part about these abilities, though, is that they are self-limiting!  There is no potential for a runaway chain reaction, or a lone megalomaniac destroying much of Eyal.  The planet willingly gives us its power, and is conscious enough to take it away if we start abusing its gifts.  Even the most powerful of Wilders cannot abuse their power to the perverse degree that a necromancer can.
 
 Thus, we're putting our efforts into two areas.  The first is advocacy of Natural alternatives to magic, talking to spellcasters to determine what they use magic for and figuring out ways to use Nature's abilities to do the same task just as well (if not more so).  We've continued the Ziguranth efforts to make all-natural replacements for Ogric runes (we predict that life expectancy is now only reduced by 40% with our newest mixtures), developed fertilizing recipes that outperform arcane methods of producing food, created wells near desert settlements otherwise dependent on water magic, and developed so many other techniques and applications that make magic just as obsolete as it is hazardous.  The second is minimizing the harm done by the arcane, by educating spellcasters on the safe, responsible, and Nature-conscious use of magic.  Not every spellcaster is evil, and in fact, some may enrich the lives of those around them!  Runic magic is at least somewhat self-limiting, and we are working with the Living Fossils guild in hopes of developing a new type of magic, one inherently linked to and limited by Nature.  Their stone-wardens have maintained perfect harmony with Nature despite constant use of the arcane; if this is truly the way forward, then we shall welcome it with open arms.
-]], [[NOUS RECONNAISSONS QUE LES TEMPS CHANGENT. En l’espace d’un an, les **Royaumes Alliés** sont passés d’une tolérance à contrecoeur de la magie à son adoption ouverte, sous l’influence de nos alliés retrouvés de l’Est. De plus, si l’on en croit les rapports, l’écosystème de **Var’Eyal** reste sain et intact, malgré des millénaires d’utilisation continue de la magie. Nos opinions et nos approches doivent donc évoluer avec les temps ; nous ne sommes pas ignorants face aux nouvelles connaissances.
+]], [[NOUS RECONNAISSONS QUE LES TEMPS CHANGENT. En l'espace d'un an, les **Royaumes Alliés** sont passés d'une tolérance à contrecoeur de la magie à son adoption ouverte, sous l'influence de nos alliés retrouvés de l'Est. De plus, si l'on en croit les rapports, l'écosystème de **Var'Eyal** reste sain et intact, malgré des millénaires d'utilisation continue de la magie. Nos opinions et nos approches doivent donc évoluer avec les temps ; nous ne sommes pas ignorants face aux nouvelles connaissances.
 
-À ce stade, il va de soi qu’un usage imprudent de la magie représente une menace terrible pour… tout, ou presque. Eyal ne s’est pas encore totalement remis de la **nécromancie débridée de l’Ère du Crépuscule**, et encore moins de la **Brûlure Magique** elle-même. Éliminer toute utilisation de la magie est le seul moyen de se prémunir contre la répétition de cette situation… mais il est possible que des usages mineurs de la magie arcane n’aient pas d’effet corrupteur ou nocif intrinsèque, à en juger par les **Paladins Solaires** et **Anorithil**. Contrairement à nos croyances de longue date, ils ont réussi à utiliser la magie de manière responsable et sûre. Nous ne sommes pas assez aveugles pour nier que c’est une assurance incroyable. Cela dit, cela ne prouve rien quant au potentiel le plus terrible de la magie. Peut-être qu’aucun **Paladin Solaire** ou **Anorithil** n’a encore sombré dans la débauche des sorciers de l’**Ère du Crépuscule** ou des mages imprudents responsables de la **Brûlure Magique**, mais cela ne signifie pas que leur magie n’a pas le potentiel d’être abusée.
+À ce stade, il va de soi qu'un usage imprudent de la magie représente une menace terrible pour... tout, ou presque. Eyal ne s'est pas encore totalement remis de la **nécromancie débridée de l'Ère du Crépuscule**, et encore moins de la **Brûlure Magique** elle-même. Éliminer toute utilisation de la magie est le seul moyen de se prémunir contre la répétition de cette situation... mais il est possible que des usages mineurs de la magie arcane n'aient pas d'effet corrupteur ou nocif intrinsèque, à en juger par les **Paladins Solaires** et **Anorithil**. Contrairement à nos croyances de longue date, ils ont réussi à utiliser la magie de manière responsable et sûre. Nous ne sommes pas assez aveugles pour nier que c'est une assurance incroyable. Cela dit, cela ne prouve rien quant au potentiel le plus terrible de la magie. Peut-être qu'aucun **Paladin Solaire** ou **Anorithil** n'a encore sombré dans la débauche des sorciers de l'**Ère du Crépuscule** ou des mages imprudents responsables de la **Brûlure Magique**, mais cela ne signifie pas que leur magie n'a pas le potentiel d'être abusée.
 
-Heureusement, il existe une alternative ! Avec le respect, les soins et la concentration appropriés envers la **Nature**, on peut obtenir des pouvoirs rivalisant, voire surpassant, les usages populaires de la magie. Au niveau civil, des lucioles invoquées peuvent remplacer l’éclairage magique, des onguents de régénération peuvent remplacer les sorts de soin, et une croissance accélérée des récoltes offre une alimentation bien plus nutritive que les aliments conjurés. Sur le plan martial, il y a peu de choses capables de résister aux pouvoirs de la **Nature**. Un disciple expérimenté d’Eyal peut invoquer des bêtes loyales plus vite qu’un mage ne peut les détruire, écraser des épées magiques de tous types avec une puissance **draconique**, ou dissoudre l’armée d’un **nécromancien** dans une vague de **vase corrosive**.
+Heureusement, il existe une alternative ! Avec le respect, les soins et la concentration appropriés envers la **Nature**, on peut obtenir des pouvoirs rivalisant, voire surpassant, les usages populaires de la magie. Au niveau civil, des lucioles invoquées peuvent remplacer l'éclairage magique, des onguents de régénération peuvent remplacer les sorts de soin, et une croissance accélérée des récoltes offre une alimentation bien plus nutritive que les aliments conjurés. Sur le plan martial, il y a peu de choses capables de résister aux pouvoirs de la **Nature**. Un disciple expérimenté d'Eyal peut invoquer des bêtes loyales plus vite qu'un mage ne peut les détruire, écraser des épées magiques de tous types avec une puissance **draconique**, ou dissoudre l'armée d'un **nécromancien** dans une vague de **vase corrosive**.
 
-Et si le disciple en question est familier avec les pratiques des **Zigurantes**… Nous n’approuvons pas leur approche pour défendre la nature, mais leurs techniques parlent d’elles-mêmes face à un mage hostile. Le meilleur avec ces capacités, c’est qu’elles sont **auto-limitantes** ! Il n’y a pas de risque de réaction en chaîne incontrôlable ou de mégalomane solitaire détruisant une grande partie d’Eyal. La planète nous donne son pouvoir de bon gré, et elle est assez consciente pour le reprendre si nous commençons à abuser de ses dons. Même les **Naturalistes** les plus puissants ne peuvent pas abuser de leur pouvoir au point de perversion qu’un **nécromancien** le pourrait.
+Et si le disciple en question est familier avec les pratiques des **Ziguranths**... Nous n'approuvons pas leur approche pour défendre la nature, mais leurs techniques parlent d'elles-mêmes face à un mage hostile. Le meilleur avec ces capacités, c'est qu'elles sont **auto-limitantes** ! Il n'y a pas de risque de réaction en chaîne incontrôlable ou de mégalomane solitaire détruisant une grande partie d'Eyal. La planète nous donne son pouvoir de bon gré, et elle est assez consciente pour le reprendre si nous commençons à abuser de ses dons. Même les **Naturalistes** les plus puissants ne peuvent pas abuser de leur pouvoir au point de perversion qu'un **nécromancien** le pourrait.
 
-Ainsi, nous concentrons nos efforts sur deux axes. Le premier est la promotion d’alternatives naturelles à la magie, en discutant avec les lanceurs de sorts pour déterminer à quoi ils utilisent la magie et en trouvant des moyens d’utiliser les capacités de la Nature pour accomplir les mêmes tâches, sinon mieux. Nous avons poursuivi les efforts des **Zigurantes** pour créer des substituts entièrement naturels aux **runes ogriques** (nous prévoyons que l’espérance de vie n’est désormais réduite que de 40 % avec nos nouveaux mélanges). Nous avons développé des recettes de fertilisation surpassant les méthodes arcanes de production alimentaire, creusé des puits près des établissements désertiques autrefois dépendants de la magie de l’eau, et mis au point tant d’autres techniques et applications qui rendent la magie aussi obsolète que dangereuse.
+Ainsi, nous concentrons nos efforts sur deux axes. Le premier est la promotion d'alternatives naturelles à la magie, en discutant avec les lanceurs de sorts pour déterminer à quoi ils utilisent la magie et en trouvant des moyens d'utiliser les capacités de la Nature pour accomplir les mêmes tâches, sinon mieux. Nous avons poursuivi les efforts des **Ziguranths** pour créer des substituts entièrement naturels aux **runes ogriques** (nous prévoyons que l'espérance de vie n'est désormais réduite que de 40 % avec nos nouveaux mélanges). Nous avons développé des recettes de fertilisation surpassant les méthodes arcanes de production alimentaire, creusé des puits près des établissements désertiques autrefois dépendants de la magie de l'eau, et mis au point tant d'autres techniques et applications qui rendent la magie aussi obsolète que dangereuse.
 
-Le second axe consiste à minimiser les dégâts causés par l’arcane, en éduquant les lanceurs de sorts sur l’usage sûr, responsable et respectueux de la Nature de la magie. Tous les lanceurs de sorts ne sont pas mauvais, et certains peuvent même enrichir la vie de ceux qui les entourent ! La magie runique est au moins en partie auto-limitante, et nous collaborons avec la guilde des **Fossiles Vivants** dans l’espoir de développer un nouveau type de magie, intrinsèquement lié et limité par la Nature. Leurs **Gardiens de Pierre** ont maintenu une harmonie parfaite avec la Nature malgré l’usage constant de l’arcane. Si c’est vraiment la voie à suivre, alors nous l’accueillerons à bras ouverts.
+Le second axe consiste à minimiser les dégâts causés par l'arcane, en éduquant les lanceurs de sorts sur l'usage sûr, responsable et respectueux de la Nature de la magie. Tous les lanceurs de sorts ne sont pas mauvais, et certains peuvent même enrichir la vie de ceux qui les entourent ! La magie runique est au moins en partie auto-limitante, et nous collaborons avec la guilde des **Fossiles Vivants** dans l'espoir de développer un nouveau type de magie, intrinsèquement lié et limité par la Nature. Leurs **Gardiens de Pierre** ont maintenu une harmonie parfaite avec la Nature malgré l'usage constant de l'arcane. Si c'est vraiment la voie à suivre, alors nous l'accueillerons à bras ouverts.
 
 ]], "_t")
 t("a leaf-bound journal", "Un journal relié de feuilles", "_t")
@@ -3263,19 +3263,19 @@ So maybe the old guard's been overrun with Thaloren, youths, and others who care
 
 Perhaps most meaningfully of all, there are [i]far[/i] more Menders now than there were Ziguranth in the last century.  These allies will help us support Nature to an incredible degree, and we've started offering volunteer courses in classical anti-magic training, allowing them to further refine our techniques for dealing with rogue mages.  If and when arcane magic causes another catastrophe, these allies will rally behind us as we defend Nature from those who threaten it...  And, who knows, maybe we actually CAN teach mages to show a sane level of restraint without wiping them all out.  I'm keeping my eyes open for ways to make that happen, no matter how unlikely they may be.
 
-In the meantime, paying off Stone Warden trainers and buying enough mindstars and herbal infusions for our initiates isn't cheap.  I'm not proud of what I'm doing to pay the bills, and am fully aware of what it'd do to the organization if someone saw me, but this is the fastest and easiest money I've ever made.  Ten minutes of concentration, a few hours to re-establish my equilibrium, and I can grow enough cheerblossom to cover our expenses for a week.]], [[[i](Vous voyez ici un journal relié de feuilles ; au moment où vous l’ouvrez, il commence à se flétrir et à se désagréger. Vous parvenez à en arracher une page ; elle se désintègre encore, mais assez lentement pour que vous puissiez la lire avant qu’elle ne se transforme en poussière.)[/i]
+In the meantime, paying off Stone Warden trainers and buying enough mindstars and herbal infusions for our initiates isn't cheap.  I'm not proud of what I'm doing to pay the bills, and am fully aware of what it'd do to the organization if someone saw me, but this is the fastest and easiest money I've ever made.  Ten minutes of concentration, a few hours to re-establish my equilibrium, and I can grow enough cheerblossom to cover our expenses for a week.]], [[[i](Vous voyez ici un journal relié de feuilles ; au moment où vous l'ouvrez, il commence à se flétrir et à se désagréger. Vous parvenez à en arracher une page ; elle se désintègre encore, mais assez lentement pour que vous puissiez la lire avant qu'elle ne se transforme en poussière.)[/i]
 
-Encore une affiche vandalisée. Nous traitant de traîtres, de collaborateurs, se déclarant les **vrais Zigurantes**. Des fous, toute cette bande.
+Encore une affiche vandalisée. Nous traitant de traîtres, de collaborateurs, se déclarant les **vrais Ziguranths**. Des fous, toute cette bande.
 
-Quand j’ai fondé les **Rétablisseurs**, ce n’était pas parce que je pensais que l’arrivée d’une poignée d’utilisateurs de magie, qui se trouvent aussi être des gens décents, réfutait quoi que ce soit de ce qui m’avait été enseigné à **Zigur** ou pendant mon enfance à **Shatur**. Ce n’était pas parce que j’avais soudain oublié que tout ce qui découle de la magie arcane, qu’elle soit enveloppée ou non dans des balivernes sur les cieux, comporte le risque de muter en quelque chose qui ferait pâlir la **Brûlure Magique**. C’était parce que ces fanatiques avaient ignoré les marées politiques changeantes si longtemps qu’ils s’étaient retrouvés glissant dans l’irrélevance, puis avaient carrément sauté de l’irrélevance à la marginalité avec cette tentative d’assassinat insensée. Ils peuvent accuser l’**Extrême-Orient** autant qu’ils veulent, mais ce n’était que le dernier clou dans le cercueil, aux côtés de l’acceptation généralisée des runes et des alchimistes opérant ouvertement à travers le continent.
+Quand j'ai fondé les **Réparateurs**, ce n'était pas parce que je pensais que l'arrivée d'une poignée d'utilisateurs de magie, qui se trouvent aussi être des gens décents, réfutait quoi que ce soit de ce qui m'avait été enseigné à **Zigur** ou pendant mon enfance à **Shatur**. Ce n'était pas parce que j'avais soudain oublié que tout ce qui découle de la magie arcane, qu'elle soit enveloppée ou non dans des balivernes sur les cieux, comporte le risque de muter en quelque chose qui ferait pâlir la **Brûlure Magique**. C'était parce que ces fanatiques avaient ignoré les marées politiques changeantes si longtemps qu'ils s'étaient retrouvés glissant dans l'irrélevance, puis avaient carrément sauté de l'irrélevance à la marginalité avec cette tentative d'assassinat insensée. Ils peuvent accuser l'**Extrême Orient** autant qu'ils veulent, mais ce n'était que le dernier clou dans le cercueil, aux côtés de l'acceptation généralisée des runes et des alchimistes opérant ouvertement à travers le continent.
 
-Je peux comprendre leur dévouement. Je peux comprendre leur frustration, et à quel point voir le monde traiter l’usage de la magie comme normal ne peut que les rendre plus violents… mais le raid sur **Zigur** était un coup de grâce, empêchant les fanatiques de nous faire passer pour encore pires aux yeux du public. Nous sommes bien au-delà du point où l’intimidation peut nous mener quelque part. Nous devons donc essayer une nouvelle approche. Si rappeler au monde les horreurs de la magie ne fonctionne plus, la **Brûlure Magique** et l’**Ère du Crépuscule** s’étant estompées dans la mémoire collective, alors nous devons leur rappeler les merveilles de la **Nature** à la place, des merveilles qu’ils peuvent voir de leurs propres yeux, aujourd’hui. Si le public ne croit pas que la magie est maléfique, ils peuvent croire que la Nature est meilleure. Si nous ne pouvons pas rendre la magie taboue, nous pouvons la rendre obsolète… et tout cela nous permet de rassembler un soutien que nous n’aurions pas eu autrement : des esprits curieux, avides d’apprendre la beauté de la Nature et d’être avertis des dangers de l’arcane.
+Je peux comprendre leur dévouement. Je peux comprendre leur frustration, et à quel point voir le monde traiter l'usage de la magie comme normal ne peut que les rendre plus violents... mais le raid sur **Zigur** était un coup de grâce, empêchant les fanatiques de nous faire passer pour encore pires aux yeux du public. Nous sommes bien au-delà du point où l'intimidation peut nous mener quelque part. Nous devons donc essayer une nouvelle approche. Si rappeler au monde les horreurs de la magie ne fonctionne plus, la **Brûlure Magique** et l'**Ère du Crépuscule** s'étant estompées dans la mémoire collective, alors nous devons leur rappeler les merveilles de la **Nature** à la place, des merveilles qu'ils peuvent voir de leurs propres yeux, aujourd'hui. Si le public ne croit pas que la magie est maléfique, ils peuvent croire que la Nature est meilleure. Si nous ne pouvons pas rendre la magie taboue, nous pouvons la rendre obsolète... et tout cela nous permet de rassembler un soutien que nous n'aurions pas eu autrement : des esprits curieux, avides d'apprendre la beauté de la Nature et d'être avertis des dangers de l'arcane.
 
-Alors, peut-être que la vieille garde a été submergée par des **Thalorens**, des jeunes et d’autres qui se soucient bien plus d’aimer la nature que de haïr la magie. Je ne vois pas en quoi c’est un problème. Rendre la Nature plus forte la rendra plus capable de résister aux dégâts que la magie pourrait lui infliger. Nous avons permis à l’idée de soutenir la Nature plutôt que la magie de survivre au traité des **Royaumes Alliés** avec les **Portes du Matin**, au raid sur **Zigur** et aux attaques contre les patrouilles **Zigurantes**. Nous nous sommes établis comme une organisation désintéressée et caritative travaillant pour le bien de tous, une réputation qui nous accordera bien plus de crédibilité que notre ancienne image publique de bande de fanatiques enragés.
+Alors, peut-être que la vieille garde a été submergée par des **Thalorens**, des jeunes et d'autres qui se soucient bien plus d'aimer la nature que de haïr la magie. Je ne vois pas en quoi c'est un problème. Rendre la Nature plus forte la rendra plus capable de résister aux dégâts que la magie pourrait lui infliger. Nous avons permis à l'idée de soutenir la Nature plutôt que la magie de survivre au traité des **Royaumes Alliés** avec les **Portes du Matin**, au raid sur **Zigur** et aux attaques contre les patrouilles **Ziguranths**. Nous nous sommes établis comme une organisation désintéressée et caritative travaillant pour le bien de tous, une réputation qui nous accordera bien plus de crédibilité que notre ancienne image publique de bande de fanatiques enragés.
 
-Et surtout, il y a [i]beaucoup[/i] plus de **Rétablisseurs** maintenant qu’il n’y avait de **Zigurantes** au siècle dernier. Ces alliés nous aideront à soutenir la Nature à un degré incroyable, et nous avons commencé à proposer des cours bénévoles de formation classique anti-magie, leur permettant d’affiner davantage nos techniques pour traiter avec les mages renégats. Si et quand la magie arcane provoque une nouvelle catastrophe, ces alliés se rallieront derrière nous pour défendre la Nature contre ceux qui la menacent… Et, qui sait, peut-être que nous pouvons [i]vraiment[/i] apprendre aux mages à montrer un niveau sain de retenue sans tous les exterminer. Je garde les yeux ouverts pour trouver des moyens de rendre cela possible, aussi improbables soient-ils.
+Et surtout, il y a [i]beaucoup[/i] plus de **Réparateurs** maintenant qu'il n'y avait de **Ziguranths** au siècle dernier. Ces alliés nous aideront à soutenir la Nature à un degré incroyable, et nous avons commencé à proposer des cours bénévoles de formation classique anti-magie, leur permettant d'affiner davantage nos techniques pour traiter avec les mages renégats. Si et quand la magie arcane provoque une nouvelle catastrophe, ces alliés se rallieront derrière nous pour défendre la Nature contre ceux qui la menacent... Et, qui sait, peut-être que nous pouvons [i]vraiment[/i] apprendre aux mages à montrer un niveau sain de retenue sans tous les exterminer. Je garde les yeux ouverts pour trouver des moyens de rendre cela possible, aussi improbables soient-ils.
 
-En attendant, payer les formateurs des **Gardiens de Pierre** et acheter suffisamment d’**étoiles d’âme** et d’essences herbales pour nos initiés ne coûte pas cher. Je ne suis pas fier de ce que je fais pour payer les factures, et je suis pleinement conscient de ce que cela ferait à l’organisation si quelqu’un me voyait, mais c’est l’argent le plus rapide et le plus facile que j’aie jamais gagné. Dix minutes de concentration, quelques heures pour rétablir mon équilibre, et je peux faire pousser assez de **pétales de bonheur** pour couvrir nos dépenses d’une semaine.]], "_t")
+En attendant, payer les formateurs des **Gardiens de Pierre** et acheter suffisamment d'**étoiles d'âme** et d'essences herbales pour nos initiés coûte cher. Je ne suis pas fier de ce que je fais pour payer les factures, et je suis pleinement conscient de ce que cela ferait à l'organisation si quelqu'un me voyait, mais c'est l'argent le plus rapide et le plus facile que j'aie jamais gagné. Dix minutes de concentration, quelques heures pour rétablir mon équilibre, et je peux faire pousser assez de **pétales de bonheur** pour couvrir nos dépenses d'une semaine.]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/quarry.lua"
@@ -3284,67 +3284,67 @@ t("steam quarry", "Carrière de vapeur", "newLore category")
 t("a very old journal (1)", "Un très vieux journal (1)", "_t")
 t([[This is a matter most vexing.  Our digging was going well (if not particularly productively), and those fellows over in Geothermal Surveying told us they'd found a possible heat source, quite near an existing tunnel - but the miners started refusing to go there.  Copious complaints about assorted lesser maladies - nosebleeds, tremors, and general feelings of fear and unease.  On the other hand, a couple claim the vapors down there have done wonders for their clogged pores.
 
-Firing one as an example didn't work, and I have neither the time nor the inclination to get a bunch of layabouts to do their jobs.  I'm bringing in a yeti handler and excavating the whole area.]], [[Voici une situation des plus agaçantes. Nos fouilles se déroulaient bien (même si pas particulièrement de manière productive), et ces gens de la **Topographie Géothermique** nous ont informés avoir trouvé une source de chaleur possible, tout près d’un tunnel existant. Mais les mineurs ont commencé à refuser d’y aller, se plaignant de divers maux mineurs : saignements de nez, tremblements, et une sensation générale de peur et de malaise. En revanche, certains prétendent que les vapeurs là-bas ont fait des merveilles pour leurs pores obstrués.
+Firing one as an example didn't work, and I have neither the time nor the inclination to get a bunch of layabouts to do their jobs.  I'm bringing in a yeti handler and excavating the whole area.]], [[Voici une situation des plus agaçantes. Nos fouilles se déroulaient bien (même si pas particulièrement de manière productive), et ces gens de la **Topographie Géothermique** nous ont informés avoir trouvé une source de chaleur possible, tout près d'un tunnel existant. Mais les mineurs ont commencé à refuser d'y aller, se plaignant de divers maux mineurs : saignements de nez, tremblements, et une sensation générale de peur et de malaise. En revanche, certains prétendent que les vapeurs là-bas ont fait des merveilles pour leurs pores obstrués.
 
-Licencier l’un d’eux en exemple n’a rien changé, et je n’ai ni le temps ni l’envie de convaincre une bande de fainéants de faire leur travail. Je vais faire venir un **dresseur de Yéti** et excaver toute la zone.]], "_t")
+Licencier l'un d'eux en exemple n'a rien changé, et je n'ai ni le temps ni l'envie de convaincre une bande de fainéants de faire leur travail. Je vais faire venir un **dresseur de Yéti** et excaver toute la zone.]], "_t")
 t("a very old journal (2)", "Un très vieux journal (2)", "_t")
 t([[Now I've had to fire a yeti handler as well.  The other workers tell me that the yetis would clutch their heads and hurl themselves into the chasm after no more than a few minutes of work in the promising area; we tried replacing the yetis, but then the handler developed a nosebleed as well, and then refused to do more work.
 
 And this incompetent fool was using a psychic controller!  I would expect this performance from a child attempting it free-hand, but a trained and properly equipped professional should be able to command an entire team of yetis!
 
-I've filed a request for a special order, along with one for the handler's license to be torn up and cast into the chasm.  It's time for drastic measures.]], [[Maintenant, j’ai aussi dû licencier un **dresseur de Yéti**. Les autres ouvriers m’ont rapporté que les Yétis se prenaient la tête à deux mains et se jetaient dans le gouffre après seulement quelques minutes de travail dans la zone prometteuse. Nous avons essayé de remplacer les Yétis, mais le dresseur a lui aussi développé un saignement de nez, puis a refusé de continuer.
+I've filed a request for a special order, along with one for the handler's license to be torn up and cast into the chasm.  It's time for drastic measures.]], [[Maintenant, j'ai aussi dû licencier un **dresseur de Yéti**. Les autres ouvriers m'ont rapporté que les Yétis se prenaient la tête à deux mains et se jetaient dans le gouffre après seulement quelques minutes de travail dans la zone prometteuse. Nous avons essayé de remplacer les Yétis, mais le dresseur a lui aussi développé un saignement de nez, puis a refusé de continuer.
 
-Et cet incompétent utilisait un **contrôleur psychique** ! Je m’attends à une telle performance de la part d’un enfant qui tente de le faire à main nue, mais un professionnel formé et correctement équipé devrait être capable de commander une équipe entière de Yétis !
+Et cet incompétent utilisait un **contrôleur psychique** ! Je m'attends à une telle performance de la part d'un enfant qui tente de le faire à main nue, mais un professionnel formé et correctement équipé devrait être capable de commander une équipe entière de Yétis !
 
-J’ai déposé une demande pour une commande spéciale, ainsi qu’une autre pour que la licence du dresseur soit déchirée et jetée dans le gouffre. Il est temps de prendre des mesures drastiques.]], "_t")
+J'ai déposé une demande pour une commande spéciale, ainsi qu'une autre pour que la licence du dresseur soit déchirée et jetée dans le gouffre. Il est temps de prendre des mesures drastiques.]], "_t")
 t("a very old journal (3)", "Un très vieux journal (3)", "_t")
 t([[I don't like automatons.  Machines that operate by themselves, with no personal input...  why, they don't require any skill or ability to operate!  You need only rely on what someone else has done by inventing it!  Mark my words, our dependence on these things will be the death of us, making us weak in body and mind...  but I must admit, they have gotten the job done.  Only a few days after we brought in these arachnoid contraptions, they excavated enough of the offending cavern (and presumably purged enough of whatever pollutant was down there) that living workers are once again willing to work in the nearby areas.  I don't care if it was superstition or what, because we're going to make quota for this month - those caves had a lot of vents to work with!
 
 Still not sure why the Council confiscated the cargo from the third machine we sent down there, but whatever.  Those uppity do-nothings can keep the gold or jewels or whatever was in there.
-]], [[Je n’aime pas les automates. Des machines qui fonctionnent toutes seules, sans aucune intervention personnelle… Pourquoi ? Parce qu’elles ne nécessitent aucune compétence ni capacité pour être utilisées ! Il suffit de se reposer sur le travail de quelqu’un d’autre qui les a inventées ! Croyez-moi, notre dépendance à ces engins sera notre perte, nous rendant faibles de corps et d’esprit… mais je dois admettre qu’ils ont fait le travail. Après seulement quelques jours depuis que nous avons amené ces **engins arachnéens**, ils ont excavé suffisamment de la caverne problématique (et présumément purgé ce qui s’y trouvait comme polluant) pour que les ouvriers en chair et en os acceptent à nouveau de travailler dans les zones voisines. Peu m’importe si c’était de la superstition ou autre chose, car nous allons atteindre notre quota ce mois-ci – ces grottes regorgent de **conduits de vapeur** à exploiter !
+]], [[Je n'aime pas les automates. Des machines qui fonctionnent toutes seules, sans aucune intervention personnelle... Pourquoi ? Parce qu'elles ne nécessitent aucune compétence ni capacité pour être utilisées ! Il suffit de se reposer sur le travail de quelqu'un d'autre qui les a inventées ! Croyez-moi, notre dépendance à ces engins sera notre perte, nous rendant faibles de corps et d'esprit... mais je dois admettre qu'ils ont fait le travail. Après seulement quelques jours depuis que nous avons amené ces **engins arachnéens**, ils ont excavé suffisamment de la caverne problématique (et présumément purgé ce qui s'y trouvait comme polluant) pour que les ouvriers en chair et en os acceptent à nouveau de travailler dans les zones voisines. Peu m'importe si c'était de la superstition ou autre chose, car nous allons atteindre notre quota ce mois-ci – ces grottes regorgent de **conduits de vapeur** à exploiter !
 
-Je ne comprends toujours pas pourquoi le **Conseil** a confisqué la cargaison de la troisième machine que nous y avons envoyée, mais peu importe. Ces bons à rien arrogants peuvent garder l’or, les joyaux ou tout ce qui s’y trouvait.
+Je ne comprends toujours pas pourquoi le **Conseil** a confisqué la cargaison de la troisième machine que nous y avons envoyée, mais peu importe. Ces bons à rien arrogants peuvent garder l'or, les joyaux ou tout ce qui s'y trouvait.
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/slumbering-caves.lua"
 
 t("slumbering caves", "Grottes endormies", "newLore category")
-t("a journal (1)", "Un journal (1) ", "_t")
-t("O #CRIMSON#AMAKTHEL#LAST#!  Rightful ruler of all touched by the sun's light or the core's warmth!  In the era of gods, You innovated when others remained stagnant.  The others were content to work with the same mold - a head, thin skin, a jointed endoskeleton - but You, You had scores of ideas, and even the common threads between them were testaments to flexibility, invention, and adaptability!  The others struggled with stiff, fragile limbs, an easily obstructed windpipe, and one huge mass of vulnerabilities above their torso; You found this form wanting, and proved Your place as the supreme deity by continuing to improve on it.  You gave us arms and legs we could twist into any useful shape we could dream of, and instead of dreadfully fragile eyes and throats, we can see, eat, and breathe through our skin, skin laden with neurons rather than one centralized brain.  Even today, even when unconscious and dismembered, You continue to invent, Your Magic of Creativity tweaking the other gods' creations to see what results.  You are not merely a god of light - You are a god of enlightenment, and all who create owe it to You.", [[Ô #CRIMSON#AMAKTHEL#LAST#! Souverain légitime de tout ce qui est touché par la lumière du soleil ou la chaleur du noyau ! À l’ère des dieux, Vous avez innové alors que les autres restaient stagnants. Les autres se contentaient de travailler avec le même moule : une tête, une peau fine, un endosquelette articulé. Mais Vous, Vous aviez des dizaines d’idées, et même les points communs entre elles témoignaient de flexibilité, d’invention et d’adaptabilité ! Les autres luttaient avec des membres raides et fragiles, une trachée facilement obstruée et une masse de vulnérabilités au-dessus de leur torse. Vous avez jugé cette forme insuffisante et prouvé Votre place de divinité suprême en continuant à l’améliorer. Vous nous avez donné des bras et des jambes que nous pouvons tordre en toute forme utile que nous pouvons imaginer. Et au lieu d’yeux et de gorges terriquement fragiles, nous pouvons voir, manger et respirer à travers notre peau, une peau chargée de neurones plutôt qu’un cerveau centralisé.
+t("a journal (1)", "Un journal (1)", "_t")
+t("O #CRIMSON#AMAKTHEL#LAST#!  Rightful ruler of all touched by the sun's light or the core's warmth!  In the era of gods, You innovated when others remained stagnant.  The others were content to work with the same mold - a head, thin skin, a jointed endoskeleton - but You, You had scores of ideas, and even the common threads between them were testaments to flexibility, invention, and adaptability!  The others struggled with stiff, fragile limbs, an easily obstructed windpipe, and one huge mass of vulnerabilities above their torso; You found this form wanting, and proved Your place as the supreme deity by continuing to improve on it.  You gave us arms and legs we could twist into any useful shape we could dream of, and instead of dreadfully fragile eyes and throats, we can see, eat, and breathe through our skin, skin laden with neurons rather than one centralized brain.  Even today, even when unconscious and dismembered, You continue to invent, Your Magic of Creativity tweaking the other gods' creations to see what results.  You are not merely a god of light - You are a god of enlightenment, and all who create owe it to You.", [[Ô #CRIMSON#AMAKTHEL#LAST# ! Souverain légitime de tout ce qui est touché par la lumière du soleil ou la chaleur du noyau ! À l'ère des dieux, Vous avez innové alors que les autres restaient stagnants. Les autres se contentaient de travailler avec le même moule : une tête, une peau fine, un endosquelette articulé. Mais Vous, Vous aviez des dizaines d'idées, et même les points communs entre elles témoignaient de flexibilité, d'invention et d'adaptabilité ! Les autres luttaient avec des membres raides et fragiles, une trachée facilement obstruée et une masse de vulnérabilités au-dessus de leur torse. Vous avez jugé cette forme insuffisante et prouvé Votre place de divinité suprême en continuant à l'améliorer. Vous nous avez donné des bras et des jambes que nous pouvons tordre en toute forme utile que nous pouvons imaginer. Et au lieu d'yeux et de gorges terriblement fragiles, nous pouvons voir, manger et respirer à travers notre peau, une peau chargée de neurones plutôt qu'un cerveau centralisé.
 
-Même aujourd’hui, même inconscient et démembré, Vous continuez à innover. Votre **Magie de la Créativité** modifie les créations des autres dieux pour en observer les résultats. Vous n’êtes pas simplement un dieu de la lumière : Vous êtes un dieu de l’illumination, et tous ceux qui créent Vous doivent leur inspiration.]], "_t")
-t("a journal (2)", "Un journal (2) ", "_t")
+Même aujourd'hui, même inconscient et démembré, Vous continuez à innover. Votre **Magie de la Créativité** modifie les créations des autres dieux pour en observer les résultats. Vous n'êtes pas simplement un dieu de la lumière : Vous êtes un dieu de l'illumination, et tous ceux qui créent Vous doivent leur inspiration.]], "_t")
+t("a journal (2)", "Un journal (2)", "_t")
 t([[Great #CRIMSON#AMAKTHEL#LAST#, forgive me, for I could not prevent the actions of my brethren.  I tried.  We tried.  When they spoke of committing the Great Sin, we argued ferociously, until Caldizar and his apostates did it before we could react in time.  We did our best to avenge this foul deed, and used the Magic of Creativity on as many as we could, blessing them with new forms, and blessing ourselves such that we could do battle with their fortresses; alas, it was nonetheless a war we eventually lost, for what chance did we have against weaponry, power, and mercilessness to which even You fell?  Please, Your Brilliance, understand that we did everything we could.  
 
 Our planet lay in ruins, with even the apostates abandoning Eyal for other worlds.  Every one of Your followers fought to our deaths...  except me, coward that I was in those days.  Now, I am all that remains, along with the apostates we blessed with Your magic.  I will not beg for Your forgiveness; as an inventor You are concerned with results over words, and I will prove to You that my moment of weakness will soon have a wondrous result.  With the sinful apostates gone, You will have the time to secure this world for Yourself, purging the creations of the lesser gods...  and preparing to exact justice on the sinners when they return.  
-]], [[Ô grand #CRIMSON#AMAKTHEL#LAST#, pardonnez-moi, car je n’ai pu empêcher les actes de mes frères. J’ai essayé. Nous avons essayé. Quand ils ont parlé de commettre le **Grand Péché**, nous avons débattu avec ferveur, jusqu’à ce que Caldizar et ses apôtres l’aient accompli avant que nous puissions réagir à temps. Nous avons fait de notre mieux pour venger cet acte abominable, et nous avons utilisé la **Magie de la Créativité** sur autant d’êtres que possible, les bénissant de nouvelles formes, et nous bénissant nous-mêmes pour pouvoir combattre leurs forteresses. Hélas, ce fut malgré tout une guerre que nous avons finis par perdre, car quelle chance avions-nous face à des armes, une puissance et une impitoyabilité contre lesquelles même Vous avez succombé ? S’il Vous plaît, Votre Brillance, comprenez que nous avons tout fait.
+]], [[Ô grand #CRIMSON#AMAKTHEL#LAST#, pardonnez-moi, car je n'ai pu empêcher les actes de mes frères. J'ai essayé. Nous avons essayé. Quand ils ont parlé de commettre le **Grand Péché**, nous avons débattu avec ferveur, jusqu'à ce que Caldizar et ses apôtres l'aient accompli avant que nous puissions réagir à temps. Nous avons fait de notre mieux pour venger cet acte abominable, et nous avons utilisé la **Magie de la Créativité** sur autant d'êtres que possible, les bénissant de nouvelles formes, et nous bénissant nous-mêmes pour pouvoir combattre leurs forteresses. Hélas, ce fut malgré tout une guerre que nous avons fini par perdre, car quelle chance avions-nous face à des armes, une puissance et une impitoyabilité contre lesquelles même Vous avez succombé ? S'il Vous plaît, Votre Brillance, comprenez que nous avons tout fait.
 
-Notre planète gisait en ruines, et même les apôtres avaient abandonné Eyal pour d’autres mondes. Chacun de Vos fidèles a combattu jusqu’à la mort… sauf moi, lâche que j’étais en ces temps-là. Maintenant, je suis tout ce qui reste, avec les apôtres que nous avons bénis avec Votre magie. Je ne mendierai pas Votre pardon : en tant qu’inventeur, Vous Vous souciez des résultats plus que des mots, et je Vous prouverai que mon moment de faiblesse aura bientôt un résultat merveilleux. Avec les apôtres pécheurs partis, Vous aurez le temps de sécuriser ce monde pour Vous, de purger les créations des dieux mineurs… et de préparer la justice pour les pécheurs quand ils reviendront.  
+Notre planète gisait en ruines, et même les apôtres avaient abandonné Eyal pour d'autres mondes. Chacun de Vos fidèles a combattu jusqu'à la mort... sauf moi, lâche que j'étais en ces temps-là. Maintenant, je suis tout ce qui reste, avec les apôtres que nous avons bénis avec Votre magie. Je ne mendierai pas Votre pardon : en tant qu'inventeur, Vous Vous souciez des résultats plus que des mots, et je Vous prouverai que mon moment de faiblesse aura bientôt un résultat merveilleux. Avec les apôtres pécheurs partis, Vous aurez le temps de sécuriser ce monde pour Vous, de purger les créations des dieux mineurs... et de préparer la justice pour les pécheurs quand ils reviendront.  
 ]], "_t")
-t("a journal (3)", "Un journal (3) ", "_t")
+t("a journal (3)", "Un journal (3)", "_t")
 t([[The work continues, and soon all shall know the name of their new god.  Even handling the one Hand that I have makes me weep for the sins of my brothers, and yet eager to see their work undone...  The bowels of Eyal shall be the forge in which You will be remade, the newly-drained magma channels above shall be its fire.
 
 I can barely bring myself to tell You the indignity I suffer through in service to You...  Unfit savages, ones not of Your creation and thus undeserving of Your mercy, are in possession of one of the last two pieces of Your body.  I met with the "Atmos," and offered them a tiny fraction of Your approval and power in return for it, far more than enough to make up for the geothermal vents emptied to fuel Your rebirth; they fear Your blessings, and rejected my offer.  They are a proud tribe, one that has been proud for so long that they never noticed that they no longer had anything to be proud of.  I have seen such pride before only once, and it is even more misplaced by the Atmos.  They will remain blind and defiant until the moment they fall, and I shall simply wait to sift through the fragments of their dead civilization.
 
-I am sorry, my god - were I in a better position, Your rebirth would not be contingent on #{italic}#negotiating#{normal}# with the unworthy souls trespassing in Your world...  but I cannot afford the risk of using force.  Perhaps it is some minor consolation that You will now be able to personally show them Your fury.]], [[Le travail continue, et bientôt tous connaîtront le nom de leur nouveau dieu. Même le fait de toucher la seule **Main** que je possède me fait pleurer pour les péchés de mes frères, et pourtant, j’ai hâte de voir leur oeuvre défaite… Les entrailles d’Eyal seront la forge dans laquelle Vous serez recréé, et les canaux de magma nouvellement drainés au-dessus en seront le feu.
+I am sorry, my god - were I in a better position, Your rebirth would not be contingent on #{italic}#negotiating#{normal}# with the unworthy souls trespassing in Your world...  but I cannot afford the risk of using force.  Perhaps it is some minor consolation that You will now be able to personally show them Your fury.]], [[Le travail continue, et bientôt tous connaîtront le nom de leur nouveau dieu. Même le fait de toucher la seule **Main** que je possède me fait pleurer pour les péchés de mes frères, et pourtant, j'ai hâte de voir leur oeuvre défaite... Les entrailles d'Eyal seront la forge dans laquelle Vous serez recréé, et les canaux de magma nouvellement drainés au-dessus en seront le feu.
 
-Je peux à peine me résoudre à Vous avouer l’humiliation que je subis en Votre service… Des sauvages indignes, qui ne sont pas de Votre création et ne méritent donc pas Votre miséricorde, possèdent l’une des deux dernières parties de Votre corps. J’ai rencontré les **"Atmos"**, et je leur ai offert une infime fraction de Votre approbation et de Votre pouvoir en échange, bien plus que suffisant pour compenser les **conduits géothermiques** vidés pour alimenter Votre renaissance. Ils craignent Vos bénédictions et ont rejeté mon offre. C’est une tribu fière, si fière depuis si longtemps qu’elle n’a pas remarqué qu’elle n’avait plus rien dont elle pouvait être fière. J’ai vu une telle fierté une seule fois auparavant, et elle est encore plus mal placée chez les Atmos. Ils resteront aveugles et défiants jusqu’au moment où ils tomberont, et je me contenterai d’attendre pour fouiller dans les débris de leur civilisation morte.
+Je peux à peine me résoudre à Vous avouer l'humiliation que je subis en Votre service... Des sauvages indignes, qui ne sont pas de Votre création et ne méritent donc pas Votre miséricorde, possèdent l'une des deux dernières parties de Votre corps. J'ai rencontré les **"Atmos"**, et je leur ai offert une infime fraction de Votre approbation et de Votre pouvoir en échange, bien plus que suffisant pour compenser les **conduits géothermiques** vidés pour alimenter Votre renaissance. Ils craignent Vos bénédictions et ont rejeté mon offre. C'est une tribu fière, si fière depuis si longtemps qu'elle n'a pas remarqué qu'elle n'avait plus rien dont elle pouvait être fière. J'ai vu une telle fierté une seule fois auparavant, et elle est encore plus mal placée chez les Atmos. Ils resteront aveugles et défiants jusqu'au moment où ils tomberont, et je me contenterai d'attendre pour fouiller dans les débris de leur civilisation morte.
 
-Je suis désolé, mon dieu. Si j’étais dans une meilleure position, Votre renaissance ne dépendrait pas de #{italic}#négociations#{normal}# avec ces âmes indignes qui envahissent Votre monde… mais je ne peux pas me permettre de prendre le risque d’utiliser la force. Peut-être est-ce une faible consolation que Vous pourrez désormais leur montrer personnellement Votre fureur.]], "_t")
-t("a journal (4)", "Un journal (4) ", "_t")
+Je suis désolé, mon dieu. Si j'étais dans une meilleure position, Votre renaissance ne dépendrait pas de #{italic}#négociations#{normal}# avec ces âmes indignes qui envahissent Votre monde... mais je ne peux pas me permettre de prendre le risque d'utiliser la force. Peut-être est-ce une faible consolation que Vous pourrez désormais leur montrer personnellement Votre fureur.]], "_t")
+t("a journal (4)", "Un journal (4)", "_t")
 t([[The foolish creations of the lesser gods have simply handed me Your mouth, in return for a few of the apostates' trinkets!  Unearthed by Dwarves, brought from a distant land by Humans, offered to me by Trolls...  None were aware of how they were helping You, so do not spare these humanoids Your wrath.  They deserve cleansing as much as the Giants, Elves, and other creatures from the lesser gods, creatures that still refuse Your blessing.
 
-The Giants are beginning to falter, as the creations of the pettier gods inevitably do.  As amusing as it would have been to watch them demonstrate their inferiority by tearing at each others' throats, the Orcs have brought them ruin and pushed them to desperation even sooner.  They will reconsider my offer, and then...  ]], [[Les créations stupides des dieux mineurs m’ont tout simplement remis Votre **Bouche**, en échange de quelques babiole des apôtres ! Déterrée par les **Nains**, apportée d’une terre lointaine par les **Humains**, offerte par les **Trolls**… Aucun d’eux ne savait qu’ils Vous aidaient, alors ne les épargnez pas de Votre courroux. Ils méritent d’être purifiés autant que les **Géants**, les **Elfes** et les autres créatures des dieux mineurs, des créatures qui refusent toujours Votre bénédiction.
+The Giants are beginning to falter, as the creations of the pettier gods inevitably do.  As amusing as it would have been to watch them demonstrate their inferiority by tearing at each others' throats, the Orcs have brought them ruin and pushed them to desperation even sooner.  They will reconsider my offer, and then...  ]], [[Les créations stupides des dieux mineurs m'ont tout simplement remis Votre **Bouche**, en échange de quelques babioles des apôtres ! Déterrée par les **Nains**, apportée d'une terre lointaine par les **Humains**, offerte par les **Trolls**... Aucun d'eux ne savait qu'ils Vous aidaient, alors ne les épargnez pas de Votre courroux. Ils méritent d'être purifiés autant que les **Géants**, les **Elfes** et les autres créatures des dieux mineurs, des créatures qui refusent toujours Votre bénédiction.
 
-Les **Géants** commencent à faiblir, comme c’est inévitable pour les créations des dieux mineurs. Même si cela aurait été amusant de les voir démontrer leur infériorité en s’entretuant, les **Orcs** les ont ruinés et poussés au désespoir encore plus tôt. Ils reconsidéreront mon offre, et puis…]], "_t")
-t("a journal (5)", "Un journal (5) ", "_t")
+Les **Géants** commencent à faiblir, comme c'est inévitable pour les créations des dieux mineurs. Même si cela aurait été amusant de les voir démontrer leur infériorité en s'entretuant, les **Orcs** les ont ruinés et poussés au désespoir encore plus tôt. Ils reconsidéreront mon offre, et puis...]], "_t")
+t("a journal (5)", "Un journal (5)", "_t")
 t([[This is a time of celebration...  The Atmos have brought us a gift.  I no longer require their cooperation as a people; a handful of Blessed guards (including, in poetic irony, some of the former heretics) will suffice to keep the degenerates from disturbing Your return.  It will only be mere days until You are whole again...  You are an artist, and this world shall be Your canvas.  The degenerates will weep first at Your beauty when they behold You, then for the fate of their world, and then when they realize their sins and the fate they deserve.
 
-I will not beg You for redemption or forgiveness.  My species has already proven itself to be a treacherous, prideful mistake.  All I beg for is to live long enough to see Your masterpiece.]], [[C’est un moment de célébration… Les **Atmos** nous ont offert un cadeau. Je n’ai plus besoin de leur coopération en tant que peuple : une poignée de gardes **Bénis** (dont, par une ironie poétique, certains des anciens hérétiques) suffira à empêcher les dégénérés de perturber Votre retour. Il ne reste plus que quelques jours avant que Vous ne soyez de nouveau entier… Vous êtes un artiste, et ce monde sera Votre toile. Les dégénérés pleureront d’abord devant Votre beauté quand ils Vous verront, puis pour le sort de leur monde, et enfin quand ils réaliseront leurs péchés et le châtiment qu’ils méritent.
+I will not beg You for redemption or forgiveness.  My species has already proven itself to be a treacherous, prideful mistake.  All I beg for is to live long enough to see Your masterpiece.]], [[C'est un moment de célébration... Les **Atmos** nous ont offert un cadeau. Je n'ai plus besoin de leur coopération en tant que peuple : une poignée de gardes **Bénis** (dont, par une ironie poétique, certains des anciens hérétiques) suffira à empêcher les dégénérés de perturber Votre retour. Il ne reste plus que quelques jours avant que Vous ne soyez de nouveau entier... Vous êtes un artiste, et ce monde sera Votre toile. Les dégénérés pleureront d'abord devant Votre beauté quand ils Vous verront, puis pour le sort de leur monde, et enfin quand ils réaliseront leurs péchés et le châtiment qu'ils méritent.
 
-Je ne mendierai pas pour la rédemption ou le pardon. Mon espèce a déjà prouvé qu’elle était une erreur traîtresse et orgueilleuse. Tout ce que je demande, c’est de vivre assez longtemps pour voir Votre chef-d’oeuvre.]], "_t")
-t("a journal (6)", "Un journal (6) ", "_t")
+Je ne mendierai pas pour la rédemption ou le pardon. Mon espèce a déjà prouvé qu'elle était une erreur traîtresse et orgueilleuse. Tout ce que je demande, c'est de vivre assez longtemps pour voir Votre chef-d'oeuvre.]], "_t")
+t("a journal (6)", "Un journal (6)", "_t")
 t([[the fragments reform
 the visage of genius and beauty is once more
 the glory of #CRIMSON#AMAKTHEL#LAST# is nigh
@@ -3378,23 +3378,23 @@ les hérétiques, les apôtres, les dégénérés
 la fureur d'#CRIMSON#AMAKTHEL#LAST# sera délicieuse
 contre la racaille qui envahit Son monde
 contre ceux qui refusent Sa vision
-contre ces #CRIMSON#fous inutiles#LAST# qui tentent de #CRIMSON#s’opposer#LAST#
+contre ces #CRIMSON#fous inutiles#LAST# qui tentent de #CRIMSON#s'opposer#LAST#
 
 changez-les, #CRIMSON#AMAKTHEL#LAST#
-changez tout ce que Vous voyez pour qu’il corresponde à Vos dessins
+changez tout ce que Vous voyez pour qu'il corresponde à Vos dessins
 jouez avec, modifiez les dégénérés, voyez ce qui arrive, apprenez-en
-le monde n’est qu’un bloc de marbre, Vous êtes le sculpteur
+le monde n'est qu'un bloc de marbre, Vous êtes le sculpteur
 et Votre vision sera de nouveau visible sur Eyal
 et #CRIMSON#personne ne prononcera plus le nom %s#LAST#
-il ne sera même pas accordé la dignité d’être utilisé comme exemple
+il ne sera même pas accordé la dignité d'être utilisé comme exemple
 
-et une fois que ce monde sera Votre chef-d’oeuvre
+et une fois que ce monde sera Votre chef-d'oeuvre
 nous trouverons les hérétiques ensemble
 
 #{italic}#Plusieurs pages sont remplies de "ils brûleront" écrit en boucle. Vous les jetez. Vous les jetez #CRIMSON#vous-même. Vous brûlerez. Vous brûlerez vous brûlerez vous brûlerez vous brûlerez#LAST##{normal}#
 
-ceci est le premier jour d’une nouvelle existence
-#{italic}##CRIMSON#et vous n’êtes pas digne d’en voir l’aube#LAST##{normal}#]], "tformat")
+ceci est le premier jour d'une nouvelle existence
+#{italic}##CRIMSON#et vous n'êtes pas digne d'en voir l'aube#LAST##{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/sunwall.lua"
@@ -3409,13 +3409,13 @@ There is one group that remains.  A tiny Orcish pride, really more of a small to
 
 By the Sun...  why would our High Paladin agree to this treaty?  After what we've all been through...
 
-The Orcish scouts are getting bolder.  They've been approaching closer before fleeing, and coming more frequently.  They haven't engaged us yet, but it's only a matter of time...  and all I'm allowed to do is sit and wait on this ugly little bridge, as the West watches from a continent away.  Staring at an open wound, waiting for it to become infected, because they'd rather make a pretty little bow out of the bandages.]], [[Nous l'avons fait... nous l'avons enfin fait. Certes, %s a accompli l'essentiel du travail, mais le résultat est le même : ni l'Orient ni l'Occident n'auront plus jamais à craindre la domination des orcs. Les Fiertés orcs ont été écrasées, les survivants contenus, et nos patrouilles traquent les dernières bandes d'égarés sans espoir. Nos alliés de l'Ouest, retrouvés après une longue séparation, nous apportent matériaux et main-d'oeuvre, et nous pouvons enfin faire de ce continent tout entier quelque chose de beau. Pour la première fois, le Mur Solaire ne sera plus l'unique bastion de la civilisation en Var'Eyal.
+The Orcish scouts are getting bolder.  They've been approaching closer before fleeing, and coming more frequently.  They haven't engaged us yet, but it's only a matter of time...  and all I'm allowed to do is sit and wait on this ugly little bridge, as the West watches from a continent away.  Staring at an open wound, waiting for it to become infected, because they'd rather make a pretty little bow out of the bandages.]], [[Nous l'avons fait... nous l'avons enfin fait. Certes, %s a accompli l'essentiel du travail, mais le résultat est le même : ni l'Orient ni l'Occident n'auront plus jamais à craindre la domination des orcs. Les Fiertés orcs ont été écrasées, les survivants contenus, et nos patrouilles traquent les dernières bandes d'égarés sans espoir. Nos alliés de l'Ouest, retrouvés après une longue séparation, nous apportent matériaux et main-d'oeuvre, et nous pouvons enfin faire de ce continent tout entier quelque chose de beau. Pour la première fois, le Mur Solaire ne sera plus l'unique bastion de la civilisation en Var'Eyal.
 
 Et pourtant...
 
 Un groupe subsiste encore. Une minuscule Fierté orc, davantage un petit village qu'autre chose, a réussi à échapper à la colère de notre sauveur... Une mauvaise herbe aux abords de notre jardin immaculé, une braise inquiétante menaçant d'embraser tout le continent. Le roi Tolak poursuit de nobles idéaux en cherchant à montrer un meilleur exemple que son père animé par la vengeance, mais je doute qu'il risquerait de racheter les orcs s'il avait traversé ce que nous avons enduré. Les Royaumes Alliés ignorent ce que signifie vivre dans la peur des Fiertés orcs, en sachant qu'à tout instant elles pourraient submerger le Mur Solaire et emporter nos têtes comme trophées. Ils disposent d'un Portail lointain derrière lequel se cacher et n'ont pas à craindre que leurs foyers et leurs familles soient dévorés par la même horreur contre laquelle nous luttons depuis toujours. Si c'était le cas... disons simplement qu'ils n'auraient pas pris la peine d'installer un camp confortable pour les orcs survivants avant que le continent soit réellement en sécurité.
 
-Par le Soleil... pourquoi notre Haute Paladine aurait-elle accepté ce traité ? Après tout ce que nous avons traversé...
+Par le Soleil... pourquoi notre Haute Paladine aurait-elle accepté ce traité ? Après tout ce que nous avons traversé...
 
 Les éclaireurs orcs se montrent de plus en plus audacieux. Ils s'approchent davantage avant de battre en retraite, et leurs apparitions se font plus fréquentes. Ils ne nous ont pas encore attaqués, mais ce n'est qu'une question de temps... et tout ce que l'on m'autorise à faire est d'attendre sur ce petit pont disgracieux pendant que l'Ouest observe depuis l'autre bout du continent. Ils contemplent une plaie ouverte en attendant qu'elle s'infecte, parce qu'ils préfèrent nouer un joli ruban autour des bandages.]], "tformat")
 t("hero", "Héro", "_t")
@@ -3428,7 +3428,7 @@ If you were to... [i]see[/i] an approaching assault force, I would verify your r
 
 -Cmdr. Trelle]], [[Monsieur,
 
-Les orcs deviennent chaque jour plus insolents. Vous l'avez certainement remarqué vous aussi : leurs éclaireurs s'approchent davantage, la fumée de leurs forges dérive au-dessus des montagnes tandis que résonne le fracas du métal martelé pour fabriquer des armes, et les cris gutturaux de leurs exercices militaires portent jusqu'à nous. Allez-vous vraiment respecter ce traité suicidaire et nous empêcher d'agir jusqu'à ce que leurs lames soient déjà sous nos gorges ?
+Les orcs deviennent chaque jour plus insolents. Vous l'avez certainement remarqué vous aussi : leurs éclaireurs s'approchent davantage, la fumée de leurs forges dérive au-dessus des montagnes tandis que résonne le fracas du métal martelé pour fabriquer des armes, et les cris gutturaux de leurs exercices militaires portent jusqu'à nous. Allez-vous vraiment respecter ce traité suicidaire et nous empêcher d'agir jusqu'à ce que leurs lames soient déjà sous nos gorges ?
 
 Si vous veniez à... [i]voir[/i] une force d'assaut approcher, je confirmerais votre rapport. Légalement, nul ne pourrait nous reprocher d'avoir agi en état de légitime défense. Je vous en prie, veillez à ce que ce conflit inévitable nous accorde au moins l'avantage tactique de la surprise, plutôt qu'à eux.
 
@@ -3442,12 +3442,12 @@ I'll spare you the speech about insubordination, lying, and bypassing the chain 
 
 -Outpost Leader John]], [[Trelle,
 
-Je respecte tes intentions et ton dévouement à notre sécurité, ce qui est la seule raison pour laquelle je ne remets pas cette lettre à Aeryn à l'instant même. As-tu la moindre idée de ce que ce traité nous apporte ? Penses-tu vraiment que nous aurions pu empêcher les restes des Fiertés de s'unir et de devenir, au minimum, une énorme épine dans notre pied pour les prochaines décennies sans l'aide du roi Tolak ? Même si je n'étais pas d'accord avec Aeryn sur le fait que les Orcs méritent une chance de rédemption, ce traité garantit une quantité [i]extraordinaire[/i] d'aide de la part d'une nation qui, l'année dernière, tolérait encore des gangs itinérants de lyncheurs de mages.
+Je respecte tes intentions et ton dévouement à notre sécurité, ce qui est la seule raison pour laquelle je ne remets pas cette lettre à Aeryn à l'instant même. As-tu la moindre idée de ce que ce traité nous apporte ? Penses-tu vraiment que nous aurions pu empêcher les restes des Fiertés de s'unir et de devenir, au minimum, une énorme épine dans notre pied pour les prochaines décennies sans l'aide du roi Tolak ? Même si je n'étais pas d'accord avec Aeryn sur le fait que les Orcs méritent une chance de rédemption, ce traité garantit une quantité [i]extraordinaire[/i] d'aide de la part d'une nation qui, l'année dernière, tolérait encore des gangs itinérants de lyncheurs de mages.
 
-Je t'épargnerai le discours sur l'insubordination, le mensonge et le contournement de la chaîne de commandement, car a : techniquement, tu me demandais "seulement" de commettre ces crimes, et b : j'ai mieux à faire que de rédiger un blâme complet pour quelqu'un dont je suis [i]certain[/i] qu'il sait exactement ce qu'il fait de mal. Au lieu de cela, je vais aller droit au but : n'imagine même pas refaire une chose pareille. Je garde ta lettre, et si jamais tu es impliqué dans un usage discutable de la force, je la présenterai comme preuve. Je pensais que tu valais mieux que ça.
+Je t'épargnerai le discours sur l'insubordination, le mensonge et le contournement de la chaîne de commandement, car a : techniquement, tu me demandais "seulement" de commettre ces crimes, et b : j'ai mieux à faire que de rédiger un blâme complet pour quelqu'un dont je suis [i]certain[/i] qu'il sait exactement ce qu'il fait de mal. Au lieu de cela, je vais aller droit au but : n'imagine même pas refaire une chose pareille. Je garde ta lettre, et si jamais tu es impliqué dans un usage discutable de la force, je la présenterai comme preuve. Je pensais que tu valais mieux que ça.
 
 -Chef d'avant-poste John]], "_t")
-t("a large, embossed envelope", "Un grand enveloppe en relief", "_t")
+t("a large, embossed envelope", "Une grande enveloppe en relief", "_t")
 t([[#{bold}#TO WHOM IT MAY CONCERN:#{normal}#
 
 Whereas, it can be assumed with 100% certainty that the individual reading this note is the most esteemed authority of the group residing on the bridge connecting Var'Eyal and the Clork Peninsula, as the construct trusted to deliver this message cannot be coerced to decode it;
@@ -3463,17 +3463,17 @@ We have invented technology #{bold}#far#{normal}# more impressive than yours, or
 We should meet, and discuss this in more detail, or I can arrange to let you borrow an artifact that will allow us to communicate.  Please give your reply to this construct post-haste.
 
 Regards,
-#{italic}#-Tantalos#{normal}#]], [[#{bold}#À QUI DE DROIT :#{normal}#
+#{italic}#-Tantalos#{normal}#]], [[#{bold}#À QUI DE DROIT :#{normal}#
 
-Considérant qu'il peut être présumé, avec une certitude absolue, que l'individu lisant cette note est l'autorité la plus estimée du groupe résidant sur le pont reliant Var'Eyal à la péninsule de Clork, le mécanisme chargé de délivrer ce message ne pouvant être contraint de le décoder ;
-et considérant que nos ballons d'observation nous indiquent que cette organisation est faite de haute culture et de civilisation, composée de plusieurs espèces différentes, et serait ouverte à une négociation amicale ;
-et considérant que les Orcs ne possèdent aucune des qualités susmentionnées, et que leur présence continue sur la péninsule de Clork cause directement ou peut mener à d'innombrables difficultés et situations désagréables pour nos deux groupes ;
-et considérant qu'une coopération dans un futur immédiat serait bénéfique pour nous deux, tout comme une plus longue période de paix entre nos deux cultures ;
+Considérant qu'il peut être présumé, avec une certitude absolue, que l'individu lisant cette note est l'autorité la plus estimée du groupe résidant sur le pont reliant Var'Eyal à la péninsule de Clork, le mécanisme chargé de délivrer ce message ne pouvant être contraint de le décoder ;
+et considérant que nos ballons d'observation nous indiquent que cette organisation est faite de haute culture et de civilisation, composée de plusieurs espèces différentes, et serait ouverte à une négociation amicale ;
+et considérant que les Orcs ne possèdent aucune des qualités susmentionnées, et que leur présence continue sur la péninsule de Clork cause directement ou peut mener à d'innombrables difficultés et situations désagréables pour nos deux groupes ;
+et considérant qu'une coopération dans un futur immédiat serait bénéfique pour nous deux, tout comme une plus longue période de paix entre nos deux cultures ;
 il est donc impératif que moi, et le reste de notre espèce, nous nous présentions.
 
-Je suis le Conseiller en Chef Tantalos, et je représente le peuple d'#{bold}#Atmos#{normal}# ; les orcs nous appellent "Vaporeux" lorsqu'ils n'utilisent pas une flopée de péjoratifs impolis, et nous trouvons ce nom assez amusant pour l'accepter. La péninsule de Clork est notre terre, puisque nous y avons résidé en paix pendant plusieurs milliers d'années, avant d'être envahis par ces odieux ruffians. Nous nous étions contentés de les laisser errer dans les territoires indésirables et reculés de cette péninsule, tandis que nous les dominions depuis nos places légitimement surélevées, mais diverses circonstances malheureuses ont forcé notre main.
+Je suis le Conseiller en Chef Tantalos, et je représente le peuple d'#{bold}#Atmos#{normal}# ; les orcs nous appellent "Vaporeux" lorsqu'ils n'utilisent pas une flopée de péjoratifs impolis, et nous trouvons ce nom assez amusant pour l'accepter. La péninsule de Clork est notre terre, puisque nous y avons résidé en paix pendant plusieurs milliers d'années, avant d'être envahis par ces odieux ruffians. Nous nous étions contentés de les laisser errer dans les territoires indésirables et reculés de cette péninsule, tandis que nous les dominions depuis nos places légitimement surélevées, mais diverses circonstances malheureuses ont forcé notre main.
 
-Nous avons inventé une technologie #{bold}#bien#{normal}# plus impressionnante que la vôtre, ou que celle de n'importe laquelle des races miniatures restantes. Nos citoyens plébéiens sont habitués à des appareils luxueux dont même votre roi manque ; notre armée possède un armement abominable qui met un roturier non entraîné sur un pied d'égalité avec un archer qualifié, et permet à un tireur modérément expérimenté de tuer avec une portée et une précision qui rendraient envieux tous les archimages, hormis les plus puissants. Notre peuple est fort, plus fort que n'importe lequel des vôtres, même en poids relatif, sans parler des avantages de surplomber vos créatures enfantines. Nous possédons d'innombrables ressources naturelles précieuses, et nos nombreux et talentueux artisans s'habitueront rapidement à fabriquer des vêtements plus petits, des bijoux et des bouteilles de spiritueux raffinés pour l'exportation (parmi beaucoup d'autres produits de haute qualité). Il devrait être clair que votre peuple diminutif a beaucoup à gagner de nous ; tout ce que nous souhaitons, pour le moment, est que la péninsule de Clork reste #{bold}#notre#{normal}# terre, et peut-être que vous puissiez nous accorder une aide martiale ou matérielle pour #{italic}#traiter#{normal}# l'inconvénient Orc.
+Nous avons inventé une technologie #{bold}#bien#{normal}# plus impressionnante que la vôtre, ou que celle de n'importe laquelle des races miniatures restantes. Nos citoyens plébéiens sont habitués à des appareils luxueux dont même votre roi manque ; notre armée possède un armement abominable qui met un roturier non entraîné sur un pied d'égalité avec un archer qualifié, et permet à un tireur modérément expérimenté de tuer avec une portée et une précision qui rendraient envieux tous les archimages, hormis les plus puissants. Notre peuple est fort, plus fort que n'importe lequel des vôtres, même en poids relatif, sans parler des avantages de surplomber vos créatures enfantines. Nous possédons d'innombrables ressources naturelles précieuses, et nos nombreux et talentueux artisans s'habitueront rapidement à fabriquer des vêtements plus petits, des bijoux et des bouteilles de spiritueux raffinés pour l'exportation (parmi beaucoup d'autres produits de haute qualité). Il devrait être clair que votre peuple diminutif a beaucoup à gagner de nous ; tout ce que nous souhaitons, pour le moment, est que la péninsule de Clork reste #{bold}#notre#{normal}# terre, et peut-être que vous puissiez nous accorder une aide martiale ou matérielle pour #{italic}#traiter#{normal}# l'inconvénient Orc.
 
 Nous devrions nous rencontrer pour en discuter plus en détail, ou je peux m'arranger pour vous prêter un artefact qui nous permettra de communiquer. Veuillez remettre votre réponse à ce mécanisme au plus vite.
 
@@ -3489,9 +3489,9 @@ Unofficially?  I'm going to #{italic}#enjoy#{normal}# this.]], [["Eh bien, il s'
 
 À présent, officiellement, nous et les Royaumes Alliés avons pour politique de capturer les Orcs restants et de les emmener au camp d'internement plutôt que de les tuer (lorsque c'est possible), ce qui exigerait un avantage bien plus décisif que ce que possède cet avant-poste. Officiellement, nous devons rester là où nous sommes, contenant la menace potentielle de la Fierté Kruk plutôt que de pénétrer sur leur territoire avant qu'ils ne puissent rassembler leurs forces. Officiellement, il nous serait interdit de faire quoi que ce soit à propos de ce problème avant qu'il ne soit trop tard. Mais...
 
-#{italic}#Officiellement#{normal}#, les Atmos n'existent pas, et nous n'avons aucune connaissance de leur existence. Officiellement, si quelques navires de ravitaillement des Royaumes Alliés en route pour le camp d'internement se faisaient #{italic}#juste par hasard#{normal}# intercepter par une bande de pirates à la solde de quelqu'un qui a eu la #{italic}#chance#{normal}# de les frapper juste entre leurs routes de patrouille navale, ce serait #{italic}#bien dommage#{normal}#, et les Atmos ne pourraient être blâmés si cette armure et cet armement se retrouvaient entre leurs mains. Officiellement, nous ne devons quitter notre poste sous aucun prétexte, et si une mystérieuse bande de géants descendait des montagnes, écrasait la Fierté Kruk sur leurs terres natales et les forçait à fuir, il serait contre nos ordres de faire quoi que ce soit, mis à part éliminer les réfugiés qui fuiraient vers notre pont ; officiellement, cela n'entraverait pas les négociations des Atmos avec les Royaumes Alliés et le Mur Solaire après cet incident, car ils n'auraient pas pu savoir que nous poursuivrions un objectif aussi naïf que d'attendre de capturer les Orcs vivants, et cela leur accorderait une revendication incontestée sur le territoire Kruk.
+#{italic}#Officiellement#{normal}#, les Atmos n'existent pas, et nous n'avons aucune connaissance de leur existence. Officiellement, si quelques navires de ravitaillement des Royaumes Alliés en route pour le camp d'internement se faisaient #{italic}#juste par hasard#{normal}# intercepter par une bande de pirates à la solde de quelqu'un qui a eu la #{italic}#chance#{normal}# de les frapper juste entre leurs routes de patrouille navale, ce serait #{italic}#bien dommage#{normal}#, et les Atmos ne pourraient être blâmés si cette armure et cet armement se retrouvaient entre leurs mains. Officiellement, nous ne devons quitter notre poste sous aucun prétexte, et si une mystérieuse bande de géants descendait des montagnes, écrasait la Fierté Kruk sur leurs terres natales et les forçait à fuir, il serait contre nos ordres de faire quoi que ce soit, mis à part éliminer les réfugiés qui fuiraient vers notre pont ; officiellement, cela n'entraverait pas les négociations des Atmos avec les Royaumes Alliés et le Mur Solaire après cet incident, car ils n'auraient pas pu savoir que nous poursuivrions un objectif aussi naïf que d'attendre de capturer les Orcs vivants, et cela leur accorderait une revendication incontestée sur le territoire Kruk.
 
-Officieusement ? Je vais #{italic}#apprécier#{normal}# ça."]], "_t")
+Officieusement ? Je vais #{italic}#apprécier#{normal}# ça."]], "_t")
 t("a torn page from John's journal", "Une page arrachée du journal de John", "_t")
 t("Aeryn, my love...  I fear Trelle may be right, but I will hold this bridge without resorting to betraying you.  Still, though, I will remain vigilant of approaching attacks, and prepare to strike first if a battle really does seem inevitable.  As long as I stand, no Orc will ever harm you again.  We will have a bright and shining future ahead of us, walking hand in hand into the dawn of a new, peaceful age...  and while I hope the Kruk Pride has a place there, I will not let them put this new age in jeopardy.", "Aeryn, mon amour... Je crains que Trelle n'ait raison, mais je tiendrai ce pont sans avoir recours à la trahison envers toi. Néanmoins, je resterai vigilant face aux attaques imminentes et me préparerai à frapper le premier si une bataille semble vraiment inévitable. Tant que je serai debout, aucun Orc ne te fera plus jamais de mal. Nous aurons un avenir radieux devant nous, marchant main dans la main vers l'aube d'une nouvelle ère de paix... et bien que j'espère que la Fierté Kruk y trouve sa place, je ne les laisserai pas mettre cette nouvelle ère en péril.", "_t")
 t("King Tolak's Condemnation", "Condamnation du roi Tolak", "_t")
@@ -3511,7 +3511,7 @@ I shall be waiting in the front line of this glorious alliance, sword in hand.  
 
 You want your revenge on my father's people, foul cur?  #{italic}#Come and get it.#{normal}#
 
-(You admit, it is rather tempting...  but the guaranteed safety of your people takes priority, and besides, you wouldn't put it past the Allied Kingdoms to have a team of archers and slingers waiting to snipe everyone who came through, one by one.  You destroy the portal, eliminating King Tolak's army as a threat, and ensuring Sun Paladin Aeryn won't be getting any reinforcements.  Time to take advantage of your newfound privacy, and finish off the Sunwall forces, once and for all...)]], [[(Alors que vous approchez du portail lointain, un héraut émerge, tenant une enveloppe ; il ne vous la tend pas vraiment, il vous la lance d'une distance de sécurité, puis salue et se retire dans la faille tourbillonnante. La lettre porte le sceau royal des Royaumes Alliés.)
+(You admit, it is rather tempting...  but the guaranteed safety of your people takes priority, and besides, you wouldn't put it past the Allied Kingdoms to have a team of archers and slingers waiting to snipe everyone who came through, one by one.  You destroy the portal, eliminating King Tolak's army as a threat, and ensuring Sun Paladin Aeryn won't be getting any reinforcements.  Time to take advantage of your newfound privacy, and finish off the Sunwall forces, once and for all...)]], [[(Alors que vous approchez du portail lointain, un héraut émerge, tenant une enveloppe ; il ne vous la tend pas vraiment, il vous la lance d'une distance de sécurité, puis salue et se retire dans la faille tourbillonnante. La lettre porte le sceau royal des Royaumes Alliés.)
 
 %s... Je pense que je commence à comprendre pourquoi vous avez agi de cette façon. Au début, j'étais... eh bien, pas tant surpris que déçu. J'avais pensé que faire preuve de miséricorde envers votre peuple était la bonne décision. Que mon père avait été trop consumé par la rage, que les Orcs pouvaient vraiment être de meilleures personnes si nous leur donnions une chance, et si on vous montrait à quel point Eyal pourrait être un meilleur endroit si vous coopériez avec nous. Que peu importe ce que mon père, ma mère et mes alliés m'avaient dit, la race Orc contenait, quelque part au fond, le même potentiel d'apprentissage, de croissance et de beauté présent chez les Humains, les Halfelins, les Elfes, les Nains et les Ogres.
 
@@ -3521,11 +3521,11 @@ Je ne referai pas la même erreur.
 
 Vous m'avez montré qu'un coeur Orc est vide de tout sauf de soif de mort et de destruction, que peu importe à quel point un avenir est bon devant vous, vous le rejetterez simplement pour le frisson de la bataille contre les gens raisonnables qui veulent que cet avenir meilleur advienne. Vous m'avez montré que les préjugés que je me suis efforcé de transcender étaient corrects depuis le début. Vous m'avez montré que la seule erreur de mon père était de ne pas être allé assez loin - un continent libre d'Orcs ne suffit pas à nous garder en sécurité. Au lieu de cela, votre espèce doit être purgée de tout Eyal - et la bataille pour que cela arrive est inévitable, car vous continuerez à pousser pour cela, peu importe à quel point nous essayons de faire de la paix une option. Et pourtant... vous m'avez fait comprendre la raison de cette approche, de traiter tous les autres comme une menace irrationnelle pour votre existence, car c'est la seule façon appropriée pour nous de vous traiter.
 
-Vous n'aurez pas d'autre seconde chance de notre part. Au lieu de cela, nous vous donnerons la seule chose que vous ayez jamais voulue : une bataille. À travers ce portail attend l'armée des Royaumes Alliés, autrefois ennemis ou cohabitants réticents qui sont devenus de véritables alliés parce que nous avons un désir de paix et de coopération que votre espèce ne connaîtra jamais. Nous attendons sur un champ de bataille ouvert, prêts à démontrer notre puissance combinée. Les Shaloren d'Elvala préparent des sorts pendant que les Ogres serrent leurs gourdins plus fort ; les Halfelins et les Humains de Derth et Dernier Espoir ont oublié leur rivalité séculaire, travaillant ensemble pour brasser des bombes alchimiques et construire de grands golems, ou prendre position avec un arc ou une fronde ; les Nains du Trône de Fer et les Thaloren de Shatur, qui n'étaient même pas de véritables alliés avec nous avant, réalisent que vous êtes une trop grande menace pour être négligée, et maintenant nos rangs sont bordés de Sauvageons invoquant d'innombrables bêtes et hommes-arbres, et de féroces guerriers qui ne #{italic}#bougeront pas#{normal}#. Même les forces du Mur Solaire nous ont rejoints, un contingent de leurs meilleurs guerriers envoyé pour renforcer nos lignes et entraîner rapidement nos soldats dans les techniques magiques qu'ils ont perfectionnées au fil des ans, vous utilisant, sauvages irrécupérables, comme pierres à aiguiser.
+Vous n'aurez pas d'autre seconde chance de notre part. Au lieu de cela, nous vous donnerons la seule chose que vous ayez jamais voulue : une bataille. À travers ce portail attend l'armée des Royaumes Alliés, autrefois ennemis ou cohabitants réticents qui sont devenus de véritables alliés parce que nous avons un désir de paix et de coopération que votre espèce ne connaîtra jamais. Nous attendons sur un champ de bataille ouvert, prêts à démontrer notre puissance combinée. Les Shalore d'Elvala préparent des sorts pendant que les Ogres serrent leurs gourdins plus fort ; les Halfelins et les Humains de Derth et Dernier Espoir ont oublié leur rivalité séculaire, travaillant ensemble pour brasser des bombes alchimiques et construire de grands golems, ou prendre position avec un arc ou une fronde ; les Nains du Trône de Fer et les Thaloren de Shatur, qui n'étaient même pas de véritables alliés avec nous avant, réalisent que vous êtes une trop grande menace pour être négligée, et maintenant nos rangs sont bordés de Sauvageons invoquant d'innombrables bêtes et hommes-arbres, et de féroces guerriers qui ne #{italic}#bougeront pas#{normal}#. Même les forces du Mur Solaire nous ont rejoints, un contingent de leurs meilleurs guerriers envoyé pour renforcer nos lignes et entraîner rapidement nos soldats dans les techniques magiques qu'ils ont perfectionnées au fil des ans, vous utilisant, sauvages irrécupérables, comme pierres à aiguiser.
 
-J'attendrai sur la ligne de front de cette glorieuse alliance, épée à la main. Moi, Roi Tolak le Juste, fils de Toknor qui a autrefois purgé votre peuple de Maj'Eyal, moi qui ai autrefois combattu pour épargner à votre espèce l'esclavage ou l'extinction, j'attends maintenant avec impatience l'opportunité de finir ce qu'il a commencé. Si je meurs, la lignée de Toknor meurt avec moi ; c'est un risque que je suis prêt - non, #{italic}#impatient#{normal}# de prendre, pour régler le sort de tous les peuples civilisés d'Eyal, une fois pour toutes.
+J'attendrai sur la ligne de front de cette glorieuse alliance, épée à la main. Moi, Roi Tolak le Juste, fils de Toknor qui a autrefois purgé votre peuple de Maj'Eyal, moi qui ai autrefois combattu pour épargner à votre espèce l'esclavage ou l'extinction, j'attends maintenant avec impatience l'opportunité de finir ce qu'il a commencé. Si je meurs, la lignée de Toknor meurt avec moi ; c'est un risque que je suis prêt - non, #{italic}#impatient#{normal}# de prendre, pour régler le sort de tous les peuples civilisés d'Eyal, une fois pour toutes.
 
-Vous voulez votre revanche sur le peuple de mon père, sale cabot ? #{italic}#Venez la chercher.#{normal}#
+Vous voulez votre revanche sur le peuple de mon père, sale cabot ? #{italic}#Venez la chercher.#{normal}#
 
 (Vous admettez que c'est assez tentant... mais la sécurité garantie de votre peuple est prioritaire, et d'ailleurs, vous ne seriez pas surpris que les Royaumes Alliés aient une équipe d'archers et de frondeurs attendant de sniper tous ceux qui passeraient, un par un. Vous détruisez le portail, éliminant l'armée du roi Tolak comme une menace, et vous assurant que la Paladine Solaire Aeryn ne recevra aucun renfort. Il est temps de profiter de votre nouvelle tranquillité pour éliminer les forces du Mur Solaire, une fois pour toutes...)]], "tformat")
 t("Sun Paladin report", "Rapport de Paladin Solaire", "_t")
@@ -3537,17 +3537,17 @@ My apologies, but you're going to have to go back to King Tolak empty-handed - w
 
 Anyway, my advice is to request permission to send a few Shining Inquisitors to King Tolak to assist in the investigations on his end.  However they're evading detection here in the East, they either can't use it in the West or simply let their guard down once they're back home, judging from the rising arrest rates - we can help the Allied Kingdoms hit the weak link of this chain, and have the Inquisitors keep an eye on things in Maj'Eyal while they're at it.  Not that I don't trust that King Tolak intends to honor his commitment to keep those foul Ziguranth from ever pulling off anything like the Sunset Massacre again, but...  well, if a farportal altar made it onto the black market under the Allied Kingdoms' watch, possibly courtesy of a mad alchemist who lived practically next door to the King, I don't have too much faith in their ability to drag a bunch of clandestine fanatics into the light, out from the cover of that supposedly-benign Menders group.  I'm sure they're trying their hardest; all I'm suggesting is that we do the same.]], [[Dame Aeryn,
 
-Mes excuses, mais vous devrez retourner voir le roi Tolak les mains vides - nous n'avons toujours aucune idée de la façon dont les contrebandiers parviennent à passer. La meilleure preuve dont nous disposons est un grondement dans le désert près du Port du Domaine (qui est encore trop lourdement gardé pour une attaque directe avant que les Royaumes Alliés ne puissent nous accorder une assistance totale), suggérant la formation de tunnels géomantiques, mais cela pourrait tout aussi bien être le peu de rejetons de Briagh que le Héros de Maj'Eyal n'a pas nettoyés. Les sorts de scrutation n'aident pas non plus - il y a une sorte de protection contre la scrutation qui est appliquée, mais elle est si bien cachée que nous ne pouvons pas dire d'où elle provient sur le continent ni combien d'entités en sont affectées. La seule chose qui semble certaine, c'est qu'ils ont bricolé un autre portail lointain - le seul que nous connaissions est en plein milieu des Portes du Matin, et j'aimerais penser que nous ne sommes pas si incompétents que nous ne remarquerions pas un flux constant d'esclavagistes et de contrebandiers se promenant devant 70% d'entre nous. S'ils utilisent vraiment celui-là, alors ils utilisent le meilleur sort d'invisibilité que nous ayons jamais vu.
+Mes excuses, mais vous devrez retourner voir le roi Tolak les mains vides - nous n'avons toujours aucune idée de la façon dont les contrebandiers parviennent à passer. La meilleure preuve dont nous disposons est un grondement dans le désert près du Port du Dominion (qui est encore trop lourdement gardé pour une attaque directe avant que les Royaumes Alliés ne puissent nous accorder une assistance totale), suggérant la formation de tunnels géomantiques, mais cela pourrait tout aussi bien être le peu de rejetons de Briagh que le Héros de Maj'Eyal n'a pas nettoyés. Les sorts de scrutation n'aident pas non plus - il y a une sorte de protection contre la scrutation qui est appliquée, mais elle est si bien cachée que nous ne pouvons pas dire d'où elle provient sur le continent ni combien d'entités en sont affectées. La seule chose qui semble certaine, c'est qu'ils ont bricolé un autre portail lointain - le seul que nous connaissions est en plein milieu des Portes du Matin, et j'aimerais penser que nous ne sommes pas si incompétents que nous ne remarquerions pas un flux constant d'esclavagistes et de contrebandiers se promenant devant 70% d'entre nous. S'ils utilisent vraiment celui-là, alors ils utilisent le meilleur sort d'invisibilité que nous ayons jamais vu.
 
-...Jamais vu ? Peu importe.
+...Jamais vu ? Peu importe.
 
-Quoi qu'il en soit, mon conseil est de demander la permission d'envoyer quelques Inquisiteurs Étincelants au roi Tolak pour aider aux enquêtes de son côté. Quelle que soit la manière dont ils échappent à la détection ici à l'Est, soit ils ne peuvent pas l'utiliser à l'Ouest, soit ils baissent simplement leur garde une fois rentrés chez eux, à en juger par l'augmentation des taux d'arrestation - nous pouvons aider les Royaumes Alliés à frapper le maillon faible de cette chaîne, et faire en sorte que les Inquisiteurs gardent un oeil sur les choses à Maj'Eyal en même temps. Non pas que je ne fasse pas confiance au roi Tolak pour honorer son engagement d'empêcher ces vils Ziguranth de réussir à nouveau quoi que ce soit comme le Massacre du Crépuscule, mais... eh bien, si un autel de portail lointain a réussi à atteindre le marché noir sous la surveillance des Royaumes Alliés, peut-être grâce à un alchimiste fou qui vivait pratiquement à côté du roi, je n'ai pas trop foi en leur capacité à tirer une bande de fanatiques clandestins vers la lumière, hors de la couverture de ce groupe de Réparateurs soi-disant bénin. Je suis sûr qu'ils font de leur mieux ; tout ce que je suggère, c'est que nous fassions de même.]], "_t")
+Quoi qu'il en soit, mon conseil est de demander la permission d'envoyer quelques Inquisiteurs Étincelants au roi Tolak pour aider aux enquêtes de son côté. Quelle que soit la manière dont ils échappent à la détection ici à l'Est, soit ils ne peuvent pas l'utiliser à l'Ouest, soit ils baissent simplement leur garde une fois rentrés chez eux, à en juger par l'augmentation des taux d'arrestation - nous pouvons aider les Royaumes Alliés à frapper le maillon faible de cette chaîne, et faire en sorte que les Inquisiteurs gardent un oeil sur les choses à Maj'Eyal en même temps. Non pas que je ne fasse pas confiance au roi Tolak pour honorer son engagement d'empêcher ces vils Ziguranth de réussir à nouveau quoi que ce soit comme le Massacre du Crépuscule, mais... eh bien, si un autel de portail lointain a réussi à atteindre le marché noir sous la surveillance des Royaumes Alliés, peut-être grâce à un alchimiste fou qui vivait pratiquement à côté du roi, je n'ai pas trop foi en leur capacité à tirer une bande de fanatiques clandestins vers la lumière, hors de la couverture de ce groupe de Réparateurs soi-disant bénin. Je suis sûr qu'ils font de leur mieux ; tout ce que je suggère, c'est que nous fassions de même.]], "_t")
 t("journal of High Sun Paladin Aeryn", "Journal de la Haute Paladine Solaire Aeryn", "_t")
 t([[This is it...  the day I've dreaded for most of my life is here, and yet it still comes as a shock.  I expected it for almost every day of my life...  until last year.  The Scourge from the West defeated the Prides, raced down the Charred Scar, and stormed the tower of High Peak to fight by my side against a threat far greater than I dreamed possible.  We'd been reunited with a cooperative and nearly-unified Maj'Eyal, led by a king willing and able to help us in any way, armed with a plan to keep the orcs completely under control...  it's as if the Sun had begun to creep over the horizon to start the dawn of peace in Var'Eyal, right before going dark forever and taking the moons with it.  The love of my life is presumed dead; the candle in the night of the years before has been snuffed out. Nothing - no plan that hasn't been shattered, no inspiration that hasn't fallen, no hope that hasn't turned to despair - is left to guide me.
 
 I must be that light for my allies' sake.  I must be strong, resolute, giving them whatever tiny amounts of hope I can.  Not only to keep their morale up and give us a chance of prevailing against the unstoppable menace which the Sunwall has stood against for ages...  but so that their last thoughts in death might be that their sacrifice has saved us all.  Maybe one of them will be right.
 
-All I can hope is that King Tolak has learned something about the Orcs, before his kingdom falls as well.  I do not begrudge him, everything he did was rooted in wisdom and kindness...  and would have worked for any species but the Orcs.  They are the sole exception that deserves no mercy.]], [[C'est arrivé... le jour que j'ai redouté pendant la majeure partie de ma vie est là, et pourtant c'est encore un choc. Je l'attendais presque chaque jour de ma vie... jusqu'à l'année dernière. Le Fléau de l'Ouest a vaincu les Fiertés, a dévalé la Plaie Craquelée et a pris d'assaut la tour du Pic Supérieur pour combattre à mes côtés contre une menace bien plus grande que ce que j'avais imaginé possible. Nous avions été réunis avec une Maj'Eyal coopérative et presque unifiée, dirigée par un roi prêt et capable de nous aider de quelque manière que ce soit, armé d'un plan pour garder les orcs complètement sous contrôle... c'est comme si le Soleil avait commencé à ramper au-dessus de l'horizon pour entamer l'aube de la paix à Var'Eyal, juste avant de s'éteindre à jamais et d'emporter les lunes avec lui. L'amour de ma vie est présumé mort ; la bougie dans la nuit des années précédentes a été soufflée. Rien - aucun plan qui n'ait été brisé, aucune inspiration qui ne soit tombée, aucun espoir qui ne se soit transformé en désespoir - ne me reste pour me guider.
+All I can hope is that King Tolak has learned something about the Orcs, before his kingdom falls as well.  I do not begrudge him, everything he did was rooted in wisdom and kindness...  and would have worked for any species but the Orcs.  They are the sole exception that deserves no mercy.]], [[C'est arrivé... le jour que j'ai redouté pendant la majeure partie de ma vie est là, et pourtant c'est encore un choc. Je l'attendais presque chaque jour de ma vie... jusqu'à l'année dernière. Le Fléau de l'Ouest a vaincu les Fiertés, a dévalé la Plaie Craquelée et a pris d'assaut la tour du Pic Supérieur pour combattre à mes côtés contre une menace bien plus grande que ce que j'avais imaginé possible. Nous avions été réunis avec une Maj'Eyal coopérative et presque unifiée, dirigée par un roi prêt et capable de nous aider de quelque manière que ce soit, armé d'un plan pour garder les orcs complètement sous contrôle... c'est comme si le Soleil avait commencé à ramper au-dessus de l'horizon pour entamer l'aube de la paix à Var'Eyal, juste avant de s'éteindre à jamais et d'emporter les lunes avec lui. L'amour de ma vie est présumé mort ; la bougie dans la nuit des années précédentes a été soufflée. Rien - aucun plan qui n'ait été brisé, aucune inspiration qui ne soit tombée, aucun espoir qui ne se soit transformé en désespoir - ne me reste pour me guider.
 
 Je dois être cette lumière pour le bien de mes alliés. Je dois être forte, résolue, en leur donnant le peu d'espoir que je peux. Non seulement pour maintenir leur moral et nous donner une chance de l'emporter contre la menace inarrêtable contre laquelle le Mur Solaire se dresse depuis des lustres... mais pour que leurs dernières pensées dans la mort puissent être que leur sacrifice nous a tous sauvés. Peut-être que l'un d'eux aura raison.
 
@@ -3569,7 +3569,7 @@ t([[Fall.  Suffer.  Lose the hope that drives you, or whatever brutish instinct 
 
 When your shattered mind succumbs to the pain you gave me, I will take it for my own.  I'll give you back just a little of the hope and love I took, so when you're a mere passenger in your own body, I can watch that light grow dark, as you watch your own body finding everyone you love and killing them slowly and painfully.  Their last words will be cursing your name, and you will be both powerless to stop it, and all too aware that it's your own fault for not preventing it sooner.
 
-Then, and only then, will you fully understand what you did to me.]], [[Tombe. Souffre. Perds l'espoir qui te guide, ou quel que soit l'instinct bestial qui en tient lieu dans ton esprit abominable. Ressens la douleur que tu m'as causée, et sache qu'elle ne s'arrêtera jamais, au grand jamais... tu peux la sentir éroder ta volonté de continuer, n'est-ce pas ?
+Then, and only then, will you fully understand what you did to me.]], [[Tombe. Souffre. Perds l'espoir qui te guide, ou quel que soit l'instinct bestial qui en tient lieu dans ton esprit abominable. Ressens la douleur que tu m'as causée, et sache qu'elle ne s'arrêtera jamais, au grand jamais... tu peux la sentir éroder ta volonté de continuer, n'est-ce pas ?
 
 Quand ton esprit brisé succombera à la douleur que tu m'as donnée, je la prendrai pour moi. Je te rendrai juste un peu de l'espoir et de l'amour que j'ai pris, pour que, quand tu ne seras plus qu'un simple passager dans ton propre corps, je puisse regarder cette lumière s'assombrir, pendant que tu regardes ton propre corps trouver tous ceux que tu aimes et les tuer lentement et douloureusement. Leurs derniers mots seront une malédiction sur ton nom, et tu seras à la fois impuissant à l'arrêter, et trop conscient que c'est ta propre faute pour ne pas l'avoir empêché plus tôt.
 
@@ -3589,7 +3589,7 @@ Well...  that isn't terribly reassuring.  You hesitantly step forward, expecting
 The floor disappears from under you, and yet after falling only an inch, you suddenly feel weightless.  You turn; the freshly-formed mindstar, already beginning to crack, is glowing intensely.  "We know that isn't terribly reassuring.  We don't care if you WERE expecting a trap, and if we truly wanted to kill you, bolting at a moment's notice wouldn't be fast enough.  In fact, it'd be very easy indeed."  You are abruptly thrown near the bottom of the pit towards a series of spikes by telekinetic force, then stop, held motionless inches above them.  "Clearly, we don't want you dead or even slightly harmed," the voice from inside your head says, as the spikes retract into the pit floor and you slowly levitate back into the illuminated halls.  "Now that we've established that...  let us help you."  You float to the top, and find yourself standing on solid ground as the floor rematerializes under you and the telekinetic force vanishes, moments before the mindstar shatters.
 
 Nonetheless, you feel you shouldn't be here.  The fact that this place exists at all feels...  wrong.
-]], [[#{italic}#Alors que vous descendez les escaliers, vous vous retrouvez face à ce qui semble être un mur de pierre solide, un cul-de-sac naturel dans une grotte. Prestes à revenir sur vos pas, un son de craquements et de grondements derrière vous provoque un frisson. Vous vous retournez et voyez la pierre se dissiper, révélant une surface blanche et lisse d'une porte qui s'ouvre, glissant dans une fente du sol. L'ouverture mène à un couloir illuminé où l'architecture semble défier la logique, et l'éclairage est une lueur bleu sarcelle douce qui émane des murs, du sol et du plafond. C'est un espace beau, propre et serein, mais quelque chose en vous hurle de fuir. Des panneaux ouverts sur les murs révèlent un mécanisme énigmatique, une collection d'artefacts magiques et psioniques. L'un d'eux, un dispositif de broyage fait de technologie à vapeur, semble plus récent que les ruines qui vous entourent. Lorsque vous contemplez le dispositif, il s'active brusquement, pressant des minéraux en un cristal tout juste formé, semblable à une étoile d'âme. Dès que le cristal commence à pulser d'une lumière intense, une voix se répand dans votre esprit. La tonalité est douce, mais à un niveau subconscient, elle provoque une sensation de terreur profonde.#{normal}#
+]], [[#{italic}#Alors que vous descendez les escaliers, vous vous retrouvez face à ce qui semble être un mur de pierre solide, un cul-de-sac naturel dans une grotte. Prêt à revenir sur vos pas, un son de craquements et de grondements derrière vous provoque un frisson. Vous vous retournez et voyez la pierre se dissiper, révélant une surface blanche et lisse d'une porte qui s'ouvre, glissant dans une fente du sol. L'ouverture mène à un couloir illuminé où l'architecture semble défier la logique, et l'éclairage est une lueur bleu sarcelle douce qui émane des murs, du sol et du plafond. C'est un espace beau, propre et serein, mais quelque chose en vous hurle de fuir. Des panneaux ouverts sur les murs révèlent un mécanisme énigmatique, une collection d'artefacts magiques et psioniques. L'un d'eux, un dispositif de broyage fait de technologie à vapeur, semble plus récent que les ruines qui vous entourent. Lorsque vous contemplez le dispositif, il s'active brusquement, pressant des minéraux en un cristal tout juste formé, semblable à une étoile d'âme. Dès que le cristal commence à pulser d'une lumière intense, une voix se répand dans votre esprit. La tonalité est douce, mais à un niveau subconscient, elle provoque une sensation de terreur profonde.#{normal}#
 
 "Salutations, %s. Nous vous attendions. Malheureusement, nous ne pouvons pas vous recevoir personnellement, mais nous garantissons que ce qui est à venir ne pourra que vous aider dans vos quêtes. La porte se scellera derrière vous pour garantir votre sécurité et se rouvrira lorsque vous souhaiterez partir. Venez. Apprenez, découvrez et réalisez à quel point nos plans sont avantageux pour nous deux."
 
@@ -3597,7 +3597,7 @@ Nonetheless, you feel you shouldn't be here.  The fact that this place exists at
 
 #{italic}#Le sol disparaît sous vos pieds, mais, après une chute de quelques centimètres, vous vous sentez soudain léger comme une plume. En vous retournant, vous voyez l'étoile d'âme fraîchement formée, commençant déjà à se fissurer, brillant intensément.#{normal}#
 
-"Nous savons que cela n'est pas très réconfortant. Peu importe si, dans votre esprit, l'attente d'un piège demeure ; vous ne pourriez pas fuir à temps si nous voulions réellement vous causer le moindre mal. En fait, ce serait très facile."
+"Nous savons que cela n'est pas très réconfortant. Peu importe si, dans votre esprit, l'attente d'un piège demeure ; vous ne pourriez pas fuir à temps si nous voulions réellement vous causer le moindre mal. En fait, ce serait très facile."
 
 #{italic}#Une force télékinétique vous projette violemment vers le fond du puits en direction d'une série de pointes, mais vous immobilise à quelques centimètres au-dessus d'elles.#{normal}#
 
@@ -3617,11 +3617,11 @@ We had no overt flaws.  The gods were mercilessly vigilant, eager to use any imp
 I doubt any of them deliberately cursed us - no one of them could've done something so powerful.  Subconscious touches, psychic leakage, and other such imperceptible forces added up over time to indicate one inescapable truth: we were not wanted.  We had been forged in a bitter compromise, one desired by nobody involved; their hatred, their neglect, their frustration is the foundation of everything we are, and we carry it deep within ourselves.  Perhaps such a creature naturally attracts the ire of the universe, of fate itself. 
 
 Or maybe we just angered someone powerful enough to put a retroactive temporal curse on us, or it was Amakthel personally ensuring his pet project would have no equals. We may never be certain.  All we know is, something - be it probability, or the universe's combined will, or simply our own bad luck - will not tolerate our existence, nor that of anything like us.
-]], [["Saviez-vous que les Sher'Tul avaient des frères ? Bien avant notre création, quand les dieux étaient encore jeunes et joyeux, Quekjora les a convaincus qu'ils pouvaient travailler ensemble pour apporter la vie à Eyal. Peut-être auraient-ils pu, s'ils avaient été plus matures à l'époque... La coopération enthousiaste s'est flétrie sous l'exposition aux goûts personnels et aux différences créatives, les amitiés de nos créateurs se sont transformées en animosité. Pourtant, malgré cela, nous avons été créés.
+]], [["Saviez-vous que les Sher'Tul avaient des frères ? Bien avant notre création, quand les dieux étaient encore jeunes et joyeux, Quekjora les a convaincus qu'ils pouvaient travailler ensemble pour apporter la vie à Eyal. Peut-être auraient-ils pu, s'ils avaient été plus matures à l'époque... La coopération enthousiaste s'est flétrie sous l'exposition aux goûts personnels et aux différences créatives, les amitiés de nos créateurs se sont transformées en animosité. Pourtant, malgré cela, nous avons été créés.
 
-Nous n'avions aucun défaut manifeste. Les dieux étaient impitoyablement vigilants, impatients d'utiliser toute imperfection comme excuse pour réprimander leur auteur et revendiquer leur supériorité ; ainsi, nous n'avons été autorisés à vivre que lorsqu'ils n'avaient plus de munitions à utiliser. Nous semblions parfaits, même sous une inspection minutieuse...
+Nous n'avions aucun défaut manifeste. Les dieux étaient impitoyablement vigilants, impatients d'utiliser toute imperfection comme excuse pour réprimander leur auteur et revendiquer leur supériorité ; ainsi, nous n'avons été autorisés à vivre que lorsqu'ils n'avaient plus de munitions à utiliser. Nous semblions parfaits, même sous une inspection minutieuse...
 
-Je doute que l'un d'entre eux nous ait délibérément maudits — aucun d'eux n'aurait pu accomplir quelque chose d'aussi puissant. Des touches subconscientes, des fuites psychiques et d'autres forces imperceptibles se sont accumulées au fil du temps pour indiquer une vérité incontournable : nous n'étions pas désirés. Nous avions été forgés dans un compromis amer, non souhaité par les parties impliquées ; leur haine, leur négligence, leur frustration constituent le fondement de tout ce que nous sommes, et nous portons cela au plus profond de nous-mêmes. Peut-être qu'une telle créature attire naturellement l'ire de l'univers, du destin lui-même.
+Je doute que l'un d'entre eux nous ait délibérément maudits — aucun d'eux n'aurait pu accomplir quelque chose d'aussi puissant. Des touches subconscientes, des fuites psychiques et d'autres forces imperceptibles se sont accumulées au fil du temps pour indiquer une vérité incontournable : nous n'étions pas désirés. Nous avions été forgés dans un compromis amer, non souhaité par les parties impliquées ; leur haine, leur négligence, leur frustration constituent le fondement de tout ce que nous sommes, et nous portons cela au plus profond de nous-mêmes. Peut-être qu'une telle créature attire naturellement l'ire de l'univers, du destin lui-même.
 
 Ou peut-être avons-nous simplement mis en colère quelqu'un d'assez puissant pour nous lancer une malédiction temporelle rétroactive, ou peut-être était-ce Amakthel personnellement qui s'assurait que son projet favori n'ait aucun égal. Nous ne pourrons peut-être jamais en être certains. Tout ce que nous savons, c'est que quelque chose — que ce soit la probabilité, la volonté combinée de l'univers, ou simplement notre propre malchance — ne tolérera pas notre existence, ni celle de quoi que ce soit qui nous ressemble."]], "_t")
 t("telepathic message (3)", "Message télépathique (3)", "_t")
@@ -3631,7 +3631,7 @@ You know, you should thank the Scourge from the West.  We certainly do.
 
 In most, it was the Sher'Tul, eliminating their closest competitor, or the Mal'Rokka, taking Eyal for themselves.  In the few where we won every war, a meteor destroyed Eyal instead - a meteor that has now been intercepted by debris, from what you call the Spellblaze.  You're welcome - a contingent of our people kept the Mal'Rokka suppressed for long enough to allow that to happen.  If you want to see an example of how thoroughly existence wants to erase us, just ask them what they know about the "Dust Mages."
 
-We don't advise learning psychic prognostication with such commitment as we did.  To see this many possibilities, to gaze into infinity with such detail without infinity gazing back...  you have to feel it.  Every spear through our hearts, every limb burned off...  and we all did it together, linking our minds to accomplish this, so all of us have suffered through this.  And after all that, we still can't be 100% sure it's accurate, although we've gotten to more 9s after 99.9% than we can actually count.]], [["Saviez-vous que vous nous avez tués ? Vous l'avez fait, dans un futur potentiel, en ordonnant notre génocide du haut d'un dragon d'acier. Dans d'autres, ce furent le Domaine, les Royaumes Alliés, les Industries Forja-Chama, le Pacte Zigur-Thaloren, ou d'innombrables autres cités-États mortelles éphémères. Nous avons été déchirés par Gerlyk et disséqués par Angolwen sous la direction de la directrice Argoniel ou du Génie en Chef Tannen (oui, le type suffisant s'appelait vraiment ainsi). Nous avons été dévorés (littéralement et métaphoriquement) par le Nouveau Conclave sous la direction de la Mère Astelrid, anéantis par une peste conçue par le Grand Corrupteur, noyés alors que le monde était inondé par les Naloren, et réduits en cendres par la Prole du Dragon Carmesim renaissante. Nous avons été capturés comme jouets de torture par les Démons et les serviteurs morts-vivants du Maître, chassés pour des réactifs magiques par la Confédération Reknor, et gardés comme machines à calculer par la Grande République de la Vapeur.
+We don't advise learning psychic prognostication with such commitment as we did.  To see this many possibilities, to gaze into infinity with such detail without infinity gazing back...  you have to feel it.  Every spear through our hearts, every limb burned off...  and we all did it together, linking our minds to accomplish this, so all of us have suffered through this.  And after all that, we still can't be 100% sure it's accurate, although we've gotten to more 9s after 99.9% than we can actually count.]], [["Saviez-vous que vous nous avez tués ? Vous l'avez fait, dans un futur potentiel, en ordonnant notre génocide du haut d'un dragon d'acier. Dans d'autres, ce furent le Dominion, les Royaumes Alliés, les Industries Forja-Chama, le Pacte Zigur-Thaloren, ou d'innombrables autres cités-États mortelles éphémères. Nous avons été déchirés par Gerlyk et disséqués par Angolwen sous la direction de la directrice Argoniel ou du Génie en Chef Tannen (oui, le type suffisant s'appelait vraiment ainsi). Nous avons été dévorés (littéralement et métaphoriquement) par le Nouveau Conclave sous la direction de la Mère Astelrid, anéantis par une peste conçue par le Grand Corrupteur, noyés alors que le monde était inondé par les Naloren, et réduits en cendres par la Prole du Dragon Carmin renaissante. Nous avons été capturés comme jouets de torture par les Démons et les serviteurs morts-vivants du Maître, chassés pour des réactifs magiques par la Confédération Reknor, et gardés comme machines à calculer par la Grande République de la Vapeur.
 
 Vous savez, vous devriez remercier le Fléau de l'Ouest. Nous le faisons certainement.
 
@@ -3646,13 +3646,13 @@ Deception is beneath us; if there's one thing our creation taught us, it's that 
 The storm is coming.  It's going to be a bloodbath.  We see no need to be present for it, not until the last man is standing, wounded and exhausted, atop a pile of corpses.  He'll be an easy target.
 
 You could always give up.  Stop fighting.  Let the Allied Kingdoms have Eyal, and be the latest in a long line of factors conspiring to prevent our rebirth.  Sacrifice your people to "save Eyal" from having us on it.  You won't, though, because you have something we'll never have: hope.  Hope that we can be fought off, that our return won't come in your lifetime.  Our predictions aren't 100% accurate anyway; who are we to take that hope from you?
-]], [["Savez-vous ce qui serait arrivé si vous n'étiez pas intervenu pour défendre la Fierté Orc ? Les Royaumes Alliés auraient pu continuer à garder le monde entier sous leur coupe. Une armée unifiée, marchant sous une seule bannière, prête à nous éliminer quand nous renaîtrons... et c'est en supposant qu'une certaine menace plus grande n'intervienne pas d'abord. Nous ne voulons pas cela, et vous non plus.
+]], [["Savez-vous ce qui serait arrivé si vous n'étiez pas intervenu pour défendre la Fierté Orc ? Les Royaumes Alliés auraient pu continuer à garder le monde entier sous leur coupe. Une armée unifiée, marchant sous une seule bannière, prête à nous éliminer quand nous renaîtrons... et c'est en supposant qu'une certaine menace plus grande n'intervienne pas d'abord. Nous ne voulons pas cela, et vous non plus.
 
-La tromperie est en dessous de nous ; s'il y a une chose que notre création nous a apprise, c'est que le respect et l'alliance sont inutiles pour la coopération, s'il y a un besoin commun immédiat à satisfaire. Nous avons préparé certaines de ces machines pour améliorer vos capacités, et vous accorder de nouvelles connaissances... cela vous servira bien pour préserver l'existence immédiate d'Eyal, et accorder aux Orcs une terre bien à eux. Une terre qui devra se battre pour survivre, en repoussant le Domaine, les Royaumes Alliés, les Mal'Rokka déformés s'appelant eux-mêmes démons, les restes des Naloren... et je ne voudrais pas gâcher le plaisir en disant quels autres types d'invités spéciaux arrivent. Ne vous inquiétez pas, nous ne donnerons à personne un avantage injuste ; vous, et eux, nous poignarderiez dans le dos de toute façon.
+La tromperie est en dessous de nous ; s'il y a une chose que notre création nous a apprise, c'est que le respect et l'alliance sont inutiles pour la coopération, s'il y a un besoin commun immédiat à satisfaire. Nous avons préparé certaines de ces machines pour améliorer vos capacités, et vous accorder de nouvelles connaissances... cela vous servira bien pour préserver l'existence immédiate d'Eyal, et accorder aux Orcs une terre bien à eux. Une terre qui devra se battre pour survivre, en repoussant le Dominion, les Royaumes Alliés, les Mal'Rokka déformés s'appelant eux-mêmes démons, les restes des Naloren... et je ne voudrais pas gâcher le plaisir en disant quels autres types d'invités spéciaux arrivent. Ne vous inquiétez pas, nous ne donnerons à personne un avantage injuste ; vous, et eux, nous poignarderiez dans le dos de toute façon.
 
 La tempête arrive. Ce sera un bain de sang. Nous ne voyons aucune raison d'être présents pour cela, pas avant que le dernier homme ne soit debout, blessé et épuisé, au sommet d'un tas de cadavres. Il sera une cible facile.
 
-Vous pourriez toujours abandonner. Arrêter de vous battre. Laisser les Royaumes Alliés avoir Eyal, et être le dernier d'une longue lignée de facteurs conspirant pour empêcher notre renaissance. Sacrifier votre peuple pour "sauver Eyal" de notre présence. Vous ne le ferez pas, cependant, car vous avez quelque chose que nous n'aurons jamais : l'espoir. L'espoir que nous puissions être repoussés, que notre retour ne surviendra pas de votre vivant. Nos prédictions ne sont de toute façon pas exactes à 100 % ; qui sommes-nous pour vous enlever cet espoir ?"]], "_t")
+Vous pourriez toujours abandonner. Arrêter de vous battre. Laisser les Royaumes Alliés avoir Eyal, et être le dernier d'une longue lignée de facteurs conspirant pour empêcher notre renaissance. Sacrifier votre peuple pour "sauver Eyal" de notre présence. Vous ne le ferez pas, cependant, car vous avez quelque chose que nous n'aurons jamais : l'espoir. L'espoir que nous puissions être repoussés, que notre retour ne surviendra pas de votre vivant. Nos prédictions ne sont de toute façon pas exactes à 100 % ; qui sommes-nous pour vous enlever cet espoir ?"]], "_t")
 t("telepathic message (5)", "Message télépathique (5)", "_t")
 t([[Did you wonder what happened to us?  We wouldn't give fate the satisfaction of killing us through some unlikely coincidence.  We killed ourselves - but not before planting our seeds.
 
@@ -3667,39 +3667,39 @@ Once the storm comes to Eyal, once the conflict is resolved...  perhaps the tide
 And if not?  Our culture is everywhere.  We can't be completely removed without destroying it all.  Fate has decided we are a tumor to be excised; if we're going to be a tumor, we're now an invasive one.  Now fate can decide if we're a benign growth, or terminally malignant.  
 
 Would you expect anything less from the physical incarnations of spiteful determination?
-]], [["Vous êtes-vous demandé ce qui nous est arrivé ? Nous ne donnerions pas au destin la satisfaction de nous tuer par une coïncidence improbable. Nous nous sommes tués nous-mêmes — mais pas avant d'avoir planté nos graines.
+]], [["Vous êtes-vous demandé ce qui nous est arrivé ? Nous ne donnerions pas au destin la satisfaction de nous tuer par une coïncidence improbable. Nous nous sommes tués nous-mêmes — mais pas avant d'avoir planté nos graines.
 
-Nous avons accompli beaucoup de choses avant cela, et nous ne voudrions pas avoir à tout accomplir à nouveau. Bien sûr, si nous gardions tout cela en un seul endroit, notre malédiction le remarquerait et l'éradiquerait — alors nous nous sommes divisés, nous et nos accomplissements, en morceaux, et les avons obscurcis à travers des millénaires d'évolution et de manipulation subtile. Vous avez probablement rencontré l'un de ces morceaux — le corps. Fort. Résilient. Capable de vivre dans n'importe quel environnement. Guérissant rapidement. Éternellement jeune. Et très, très facile à contrôler, via un transfert psionique, une fois que nous déciderons que le moment est venu... Vous envisagez probablement d'ordonner à votre Fierté Orc d'exterminer tous les Yétis que vous pouvez. Allez-y, éliminez toute cette main-d'oeuvre gratuite et voyez comment vous vous en sortez quand le Domaine utilise des esclaves et que les Royaumes Alliés ont des ogres et des nains. Encore une fois, peu importe que cela nous aide ou non, car c'est quelque chose dont vous avez besoin pour survivre.
+Nous avons accompli beaucoup de choses avant cela, et nous ne voudrions pas avoir à tout accomplir à nouveau. Bien sûr, si nous gardions tout cela en un seul endroit, notre malédiction le remarquerait et l'éradiquerait — alors nous nous sommes divisés, nous et nos accomplissements, en morceaux, et les avons obscurcis à travers des millénaires d'évolution et de manipulation subtile. Vous avez probablement rencontré l'un de ces morceaux — le corps. Fort. Résilient. Capable de vivre dans n'importe quel environnement. Guérissant rapidement. Éternellement jeune. Et très, très facile à contrôler, via un transfert psionique, une fois que nous déciderons que le moment est venu... Vous envisagez probablement d'ordonner à votre Fierté Orc d'exterminer tous les Yétis que vous pouvez. Allez-y, éliminez toute cette main-d'oeuvre gratuite et voyez comment vous vous en sortez quand le Dominion utilise des esclaves et que les Royaumes Alliés ont des ogres et des nains. Encore une fois, peu importe que cela nous aide ou non, car c'est quelque chose dont vous avez besoin pour survivre.
 
-Ce n'est cependant qu'un tiers de ce que nous avons pu préserver. Le suivant est notre capacité de traitement mental, nos esprits doués en pouvoirs psioniques, notre capacité à évaluer rapidement l'information et à l'analyser logiquement. Vous ne pourrez jamais éradiquer les Yeeks — croyez-nous, nous avons vérifié. Ils semblent être aussi bénis que nous sommes maudits, sauf que nous sommes toujours condamnés si nous essayons simplement de nous cacher en eux. Dommage. Quoi qu'il en soit, leurs cerveaux et le système qu'ils portent continueront d'exister ; ils maintiendront notre Voie en notre absence.
+Ce n'est cependant qu'un tiers de ce que nous avons pu préserver. Le suivant est notre capacité de traitement mental, nos esprits doués en pouvoirs psioniques, notre capacité à évaluer rapidement l'information et à l'analyser logiquement. Vous ne pourrez jamais éradiquer les Yeeks — croyez-nous, nous avons vérifié. Ils semblent être aussi bénis que nous sommes maudits, sauf que nous sommes toujours condamnés si nous essayons simplement de nous cacher en eux. Dommage. Quoi qu'il en soit, leurs cerveaux et le système qu'ils portent continueront d'exister ; ils maintiendront notre Voie en notre absence.
 
 Enfin, il y a notre culture. Nos découvertes. Tout ce que nous avons appris et que nous n'avons pas mis dans nos corps ou nos cerveaux, nous l'avons stocké avec... un autre groupe. Un groupe qui s'étend au-delà des étoiles, un groupe à qui nous avons disséminé d'innombrables bribes d'informations subtilement encodées, un groupe avec des sauvegardes dans tant d'endroits à travers l'univers... Ils en livreront suffisamment à la maison. Les Yeeks l'absorberont, et nous renaîtrons dans leurs esprits jusqu'à ce qu'ils puissent nous mettre dans nos corps supérieurs.
 
 Une fois que la tempête arrivera à Eyal, une fois que le conflit sera résolu... peut-être que la marée de haine et de malice apportée par une guerre aussi massive distraira l'univers assez pour nous laisser combiner nos morceaux et renaître. Ou peut-être pourrons-nous le faire une fois que les dieux seront tous morts ou fous, leur colère oubliée ou annulée, la malédiction n'ayant à son tour plus de carburant pour continuer. Peut-être que la malédiction est déjà en train de mourir, seulement perpétuée par le bouclier planétaire des Sher'Tul — un bouclier qui commence progressivement à échouer, des fissures se formant dessus et les Mal'Rokka les élargissant avec empressement.
 
-Et sinon ? Notre culture est partout. Nous ne pouvons pas être complètement éliminés sans tout détruire. Le destin a décidé que nous sommes une tumeur à exciser ; si nous devons être une tumeur, nous sommes maintenant une tumeur invasive. Maintenant, le destin peut décider si nous sommes une croissance bénigne ou terminalement maligne.
+Et sinon ? Notre culture est partout. Nous ne pouvons pas être complètement éliminés sans tout détruire. Le destin a décidé que nous sommes une tumeur à exciser ; si nous devons être une tumeur, nous sommes maintenant une tumeur invasive. Maintenant, le destin peut décider si nous sommes une croissance bénigne ou terminalement maligne.
 
-En attendriez-vous moins des incarnations physiques de la détermination rancunière ?"]], "_t")
+En attendriez-vous moins des incarnations physiques de la détermination rancunière ?"]], "_t")
 t("telepathic message (6)", "Message télépathique (6)", "_t")
 t([[If you would indulge us...  Next to you is a tablet that was just carved by our machines, moments before you arrived.  If our curse holds, it will be completely illegible, but if it has been lifted, it will bear our name.  A blatant, distinct word that is an undeniable mark of our existence, a sign that no matter how it may have wanted to, the universe could not forget us.  Look to your right, and learn the name of those who have far more right to exist than you do, who have fought far harder for it, and will sink their hooks so deep into reality that it must either lift them up or be dragged into the depths with them.  Learn the name feared by existence itself!
 
 #{italic}#(You look to your right, and see a tablet which has been broken into fragments.  The fragments are still arranged roughly in the right shape, and you can read a single word; another, larger fragment bears a sentence.)#{normal}#
 
-]], [[Si vous vouliez bien nous accorder une faveur... À côté de vous se trouve une tablette qui vient d'être gravée par nos machines, quelques instants avant votre arrivée. Si notre malédiction tient, elle sera complètement illisible, mais si elle a été levée, elle portera notre nom. Un mot flagrant, distinct, qui est une marque indéniable de notre existence, un signe que, peu importe ce qu'il a pu vouloir, l'univers n'a pas pu nous oublier. Regardez à votre droite, et apprenez le nom de ceux qui ont bien plus le droit d'exister que vous, qui se sont battus bien plus durement pour cela, et qui enfonceront leurs crochets si profondément dans la réalité qu'elle devra soit les soulever, soit être entraînée dans les profondeurs avec eux. Apprenez le nom craint par l'existence elle-même !
+]], [[Si vous vouliez bien nous accorder une faveur... À côté de vous se trouve une tablette qui vient d'être gravée par nos machines, quelques instants avant votre arrivée. Si notre malédiction tient, elle sera complètement illisible, mais si elle a été levée, elle portera notre nom. Un mot flagrant, distinct, qui est une marque indéniable de notre existence, un signe que, peu importe ce qu'il a pu vouloir, l'univers n'a pas pu nous oublier. Regardez à votre droite, et apprenez le nom de ceux qui ont bien plus le droit d'exister que vous, qui se sont battus bien plus durement pour cela, et qui enfonceront leurs crochets si profondément dans la réalité qu'elle devra soit les soulever, soit être entraînée dans les profondeurs avec eux. Apprenez le nom craint par l'existence elle-même !
 
-#{italic}#(Vous regardez à votre droite, et voyez une tablette qui a été brisée en fragments. Les fragments sont toujours disposés approximativement dans la bonne forme, et vous pouvez lire un seul mot ; un autre fragment, plus grand, porte une phrase.)#{normal}#
+#{italic}#(Vous regardez à votre droite, et voyez une tablette qui a été brisée en fragments. Les fragments sont toujours disposés approximativement dans la bonne forme, et vous pouvez lire un seul mot ; un autre fragment, plus grand, porte une phrase.)#{normal}#
 
 ]], "_t")
 t([[#{bold}#WEISSI
 
 DO YOU KNOW OUR NAME?#{normal}#]], [[#{bold}#WEISSI
 
-CONNAISSEZ-VOUS NOTRE NOM ?#{normal}#]], "_t")
+CONNAISSEZ-VOUS NOTRE NOM ?#{normal}#]], "_t")
 t([[#{italic}#(Somehow the name seems to have faded from your memory!)#{normal}#
 
-DO YOU KNOW OUR NAME?#{normal}#]], [[#{italic}#(D'une manière ou d'une autre, le nom semble s'être effacé de votre mémoire !)#\{normal}#
+DO YOU KNOW OUR NAME?#{normal}#]], [[#{italic}#(D'une manière ou d'une autre, le nom semble s'être effacé de votre mémoire !)#{normal}#
 
-#{bold}#CONNAISSEZ-VOUS NOTRE NOM ?#{normal}#]], "_t")
+CONNAISSEZ-VOUS NOTRE NOM ?#{normal}#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/yeti.lua"
@@ -3715,10 +3715,10 @@ t("You see here a cave painting, depicting a giant holding an object, which is p
 ------------------------------------------------
 section "tome-orcs/data/maps/zones/worldmap.lua"
 
-t("Far East", "Extrême-Orient", "_t")
+t("Far East", "Extrême Orient", "_t")
 t("WARNING", "ATTENTION", "_t")
-t("Danger!", "Danger !", "_t")
-t("Warning, to the west is #CRIMSON##{bold}#Atmos Tribe#{normal}##LAST# territory. Likely far too dangerous for you!", "Attention, à l'ouest se trouve le territoire de la #CRIMSON##{bold}#Tribu Atmos#{normal}##LAST#. C'est probablement beaucoup trop dangereux pour vous !", "_t")
+t("Danger!", "Danger !", "_t")
+t("Warning, to the west is #CRIMSON##{bold}#Atmos Tribe#{normal}##LAST# territory. Likely far too dangerous for you!", "Attention, à l'ouest se trouve le territoire de la #CRIMSON##{bold}#Tribu Atmos#{normal}##LAST#. C'est probablement beaucoup trop dangereux pour vous !", "_t")
 t("Clork Peninsula", "Péninsule de Clork", "_t")
 -- texte non traduit
 --[==[
@@ -3732,16 +3732,16 @@ section "tome-orcs/data/quests/amakthel.lua"
 t("The Dead God Awaits", "Le Dieu Mort attend", "_t")
 t("Deep within Eyal you found a huge cavern containing some of the remains of the great dead god Amakthel...", "Au plus profond d'Eyal, vous avez trouvé une immense caverne contenant certains des restes du grand dieu mort, Amakthel...", "_t")
 t("Along with what appears to be a living Sher'tul that seems to be trying to resurrect him.", "Accompagnés de ce qui semble être un Sher'Tul vivant, manifestement en train d'essayer de le ressusciter.", "_t")
-t("It must be stopped at all cost, the Prides only just got their freedom back, you can not allow anything to take it away again!", "Il doit être arrêté à tout prix. Les Fiertés viennent tout juste de recouvrer leur liberté, vous ne pouvez pas permettre à quoi que ce soit de la leur reprendre !", "_t")
+t("It must be stopped at all cost, the Prides only just got their freedom back, you can not allow anything to take it away again!", "Il doit être arrêté à tout prix. Les Fiertés viennent tout juste de recouvrer leur liberté, vous ne pouvez pas permettre à quoi que ce soit de la leur reprendre !", "_t")
 t("The Sher'tul Priest has been taken care of, Amakthel will keep on sleeping forever now. The Prides and the world are safe.", "Le prêtre Sher'Tul a été mis hors d'état de nuire, Amakthel continuera désormais de dormir pour l'éternité. Les Fiertés et le monde sont en sécurité.", "_t")
-t("#LIGHT_GREEN#You have won the game!.#WHITE#", "#LIGHT_GREEN#Vous avez gagné la partie !#WHITE#", "_t")
-t("#CRIMSON#You feel as if your Rod of Recall is working again in this area.", "#CRIMSON#Vous sentez que votre Baguette de Rappel fonctionne à nouveau dans cette zone.", "log")
+t("#LIGHT_GREEN#You have won the game!.#WHITE#", "#LIGHT_GREEN#Vous avez gagné la partie !#WHITE#", "_t")
+t("#CRIMSON#You feel as if your Rod of Recall is working again in this area.", "#CRIMSON#Vous sentez que votre Bâtonnet de Rappel fonctionne à nouveau dans cette zone.", "log")
 t("Orc Warrior", "Guerrier Orc", "_t")
 t("Winner", "Vainqueur", "_t")
-t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#", "#GOLD#Bien joué ! Vous avez gagné la campagne Tales of Maj'Eyal : Braises de Rage !#WHITE#", "_t")
-t("You have thwarted the Steam Giants' genocidal plans, and avenged those killed in the attack on Kruk Pride.  Their desperate pact with the High Priest did nothing to stop you; the priest and his god lay dead at your feet, and you have ensured they will #{italic}#stay#{normal}# dead for the foreseeable future.", "Vous avez déjoué les plans génocidaires des Géants Vaporeux et vengé ceux qui ont été tués lors de l'attaque contre la Fierté Kruk. Leur pacte désespéré avec le Grand Prêtre n'a rien fait pour vous arrêter ; le prêtre et son dieu gisent morts à vos pieds, et vous avez assuré qu'ils #{italic}#resteront#{normal}# morts dans un avenir prévisible.", "_t")
+t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#", "#GOLD#Bien joué ! Vous avez gagné la campagne Tales of Maj'Eyal : Braises de Rage !#WHITE#", "_t")
+t("You have thwarted the Steam Giants' genocidal plans, and avenged those killed in the attack on Kruk Pride.  Their desperate pact with the High Priest did nothing to stop you; the priest and his god lay dead at your feet, and you have ensured they will #{italic}#stay#{normal}# dead for the foreseeable future.", "Vous avez déjoué les plans génocidaires des Géants Vaporeux et vengé ceux qui ont été tués lors de l'attaque contre la Fierté Kruk. Leur pacte désespéré avec le Grand Prêtre n'a rien fait pour vous arrêter ; le prêtre et son dieu gisent morts à vos pieds, et vous avez assuré qu'ils #{italic}#resteront#{normal}# morts dans un avenir prévisible.", "_t")
 t("The humans, elves, and halflings will not be able to hurt your people again.  By destroying the farportal and denying King Tolak's army its glorious battle, you have ensured the safety of your people from the Allied Kingdoms, and by storming the Gates of Morning you have eliminated the last bearers of the West's hateful aggression in Var'Eyal.", "Les humains, les elfes, et les halfelins ne pourront plus jamais faire de mal à votre peuple. En détruisant le portail lointain et en refusant au roi Tolak la glorieuse bataille qu'il espérait, vous avez assuré la sécurité de votre peuple face aux Royaumes Alliés, et en prenant d'assaut les Portes du Matin, vous avez éliminé les derniers porteurs de l'agression haineuse de l'Ouest à Var'Eyal.", "_t")
-t("For now, peace reigns.  You know that this will not last forever.  You may have repelled its vanguard, but the Kar'Haïb Dominion bides its time waiting for a weakness it can exploit; the smugglers' portals from Maj'Eyal remain undiscovered, and while neither you nor King Tolak has any remaining desire to take the other's continent, the fear of invasion will linger in the backs of your minds.", "Pour l'instant, la paix règne. Vous savez que cela ne durera pas éternellement. Vous avez peut-être repoussé son avant-garde, mais le Dominion Kar'Haïb attend son heure, guettant une faiblesse à exploiter ; les portails des contrebandiers venant de Maj'Eyal restent non découverts, et bien que ni vous ni le roi Tolak n'ayez plus le moindre désir de conquérir le continent de l'autre, la peur d'une invasion persistera dans un coin de vos esprits.", "_t")
+t("For now, peace reigns.  You know that this will not last forever.  You may have repelled its vanguard, but the Kar'Haïb Dominion bides its time waiting for a weakness it can exploit; the smugglers' portals from Maj'Eyal remain undiscovered, and while neither you nor King Tolak has any remaining desire to take the other's continent, the fear of invasion will linger in the backs of your minds.", "Pour l'instant, la paix règne. Vous savez que cela ne durera pas éternellement. Vous avez peut-être repoussé son avant-garde, mais le Dominion Kar'Haïb attend son heure, guettant une faiblesse à exploiter ; les portails des contrebandiers venant de Maj'Eyal restent non découverts, et bien que ni vous ni le roi Tolak n'ayez plus le moindre désir de conquérir le continent de l'autre, la peur d'une invasion persistera dans un coin de vos esprits.", "_t")
 t("  The messages of the Lost City give you cause to remain ever vigilant for the threats they warned of, including their authors, and you wonder what your people will do now that their struggle to escape eradication, one that has defined them for their entire recorded history, has ceased to be a concern.", " Les messages de la Cité Perdue vous donnent des raisons de rester vigilant face aux menaces contre lesquelles ils mettaient en garde, y compris leurs auteurs, et vous vous demandez ce que fera votre peuple maintenant que sa lutte pour échapper à l'éradication, lutte qui l'a défini tout au long de son histoire connue, a cessé d'être une préoccupation.", "_t")
 t("Regardless...  You just killed a god and gave your people the first chance to relax in thousands of years.  It's been a pretty good day.", "Quoi qu'il en soit... Vous venez de tuer un dieu et d'offrir à votre peuple sa première chance de se détendre depuis des milliers d'années. C'était une plutôt bonne journée.", "_t")
 t("You may continue playing and enjoy the rest of the world.  Your soldiers may want to speak with you outside...", "Vous pouvez continuer à jouer et profiter du reste du monde. Vos soldats voudront peut-être vous parler à l'extérieur...", "_t")
@@ -3767,7 +3767,7 @@ section "tome-orcs/data/quests/destroy-sunwall.lua"
 t("The Deconstruction of Falling Stars", "La Déconstruction des Étoiles Filantes", "_t")
 t([[The people of the sunwall have lingered on this land for too long and now they are spreading their control to all the mainland. This must not be allowed!
 With the help of their newfound allies in the west they keep a permanent guard over the farportal. The portal must be permanently destroyed to prevent reinforcements.
-The leader of the Sunwall, High Sun Paladin Aeryn must be punished for her crimes against the Prides.]], [[Le peuple du Mur Solaire s'attarde sur ces terres depuis bien trop longtemps et désormais, ils étendent leur contrôle à tout le continent. Cela ne doit pas être permis !
+The leader of the Sunwall, High Sun Paladin Aeryn must be punished for her crimes against the Prides.]], [[Le peuple du Mur Solaire s'attarde sur ces terres depuis bien trop longtemps et désormais, ils étendent leur contrôle à tout le continent. Cela ne doit pas être permis !
 Avec l'aide de leurs nouveaux alliés de l'ouest, ils maintiennent une garde permanente sur le portail lointain. Le portail doit être détruit définitivement afin d'empêcher l'arrivée de renforts.
 La chef du Mur Solaire, la Haute Paladine du Soleil Aeryn, doit être punie pour ses crimes contre les Fiertés.]], "_t")
 t("#LIGHT_GREEN#* You have killed Aeryn, making sure no more troops will come from the west.#WHITE#", "#LIGHT_GREEN#* Vous avez tué Aeryn, vous assurant qu'aucune autre troupe ne viendra de l'ouest.#WHITE#", "_t")
@@ -3775,7 +3775,7 @@ t("#LIGHT_GREEN#* You have killed Aeryn, making sure no more troops will come fr
 ------------------------------------------------
 section "tome-orcs/data/quests/free-prides.lua"
 
-t("Children of Garkul, Unite!", "Enfants de Garkul, Unissez-Vous !", "_t")
+t("Children of Garkul, Unite!", "Enfants de Garkul, Unissez-Vous !", "_t")
 t("All the few remaining orcs of the mainland have been captured by Sunwall and their western allies.", "Les quelques orcs restants sur le continent ont tous été capturés par le Mur Solaire et leurs alliés occidentaux.", "_t")
 t("To ensure a future, any future, for our race they must be freed.", "Pour garantir un avenir, quel qu'il soit, à notre race, ils doivent être libérés.", "_t")
 t("The internment camp is located somewhere to the north. The orcs are subdued into obedience by a powerful #{halfling}# psionic, Mindwall, and guarded by elite Sunwall troops.", "Le camp d'internement est situé quelque part au nord. Les orcs sont maintenus dans l'obéissance par un puissant psionique #{halfling}#, Barment, et gardés par des troupes d'élite du Mur Solaire.", "_t")
@@ -3814,18 +3814,18 @@ t("", "", "_t")
 section "tome-orcs/data/quests/kaltor-shop.lua"
 
 t("The Grumpy Shopowner", "Le Boutiquier Grincheux", "_t")
-t("Kaltor's shop seems to be nearby in the mountain. Maybe it could be interesting to pay him a visit?", "La boutique de Kaltor semble être toute proche, dans la montagne. Peut-être serait-il intéressant de lui rendre visite ?", "_t")
+t("Kaltor's shop seems to be nearby in the mountain. Maybe it could be interesting to pay him a visit?", "La boutique de Kaltor semble être toute proche, dans la montagne. Peut-être serait-il intéressant de lui rendre visite ?", "_t")
 t("He does sound well armed, though, so be prepared as it is likely very dangerous.", "Il semble cependant bien armé, alors soyez prêt car c'est probablement très dangereux.", "_t")
 t("So maybe take some time to plan the raid.", "Prenez donc peut-être le temps de planifier le raid.", "_t")
-t("#LIGHT_GREEN#* You have disposed of Kaltor, the loot is yours!#WHITE#", "#LIGHT_GREEN#* Vous vous êtes débarrassé de Kaltor, le butin est à vous !#WHITE#", "_t")
-t("#PURPLE#You heard a loud noise!", "#PURPLE#Vous avez entendu un grand bruit !", "saySimple")
+t("#LIGHT_GREEN#* You have disposed of Kaltor, the loot is yours!#WHITE#", "#LIGHT_GREEN#* Vous vous êtes débarrassé de Kaltor, le butin est à vous !#WHITE#", "_t")
+t("#PURPLE#You heard a loud noise!", "#PURPLE#Vous avez entendu un grand bruit !", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/kill-dominion.lua"
 
-t("This is our land!", "Ceci est notre terre !", "_t")
+t("This is our land!", "Ceci est notre terre !", "_t")
 t("A group of trolls from the Kar'Haïb Dominion is trying to take foot on the mainland.", "Un groupe de trolls du Dominion de Kar'Haïb tente de prendre pied sur le continent.", "_t")
-t("With the Sunwall at full force we can not have the luxury of having to fight on both fronts, the Dominion port of the south must be destroyed.", "Avec le Mur Solaire en pleine force, nous ne pouvons pas nous permettre le luxe de devoir combattre sur deux fronts ; le port du Dominion au sud doit être détruit.", "_t")
+t("With the Sunwall at full force we can not have the luxury of having to fight on both fronts, the Dominion port of the south must be destroyed.", "Avec le Mur Solaire en pleine force, nous ne pouvons pas nous permettre le luxe de devoir combattre sur deux fronts ; le port du Dominion au sud doit être détruit.", "_t")
 t("A potent bomb was given to you, you must place it at a weak spot of the tower where it will detonate and destroy the port.", "Une bombe puissante vous a été remise, vous devez la placer à un point faible de la tour où elle explosera et détruira le port.", "_t")
 t("It would be a good idea for you to not be there anymore when the bomb explodes however.", "Ce serait toutefois une bonne idée de ne plus être sur place quand la bombe explosera.", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Dominion port, the trolls will not be a problem in the near future.#WHITE#", "#LIGHT_GREEN#* Vous avez détruit le port du Dominion, les trolls ne seront plus un problème dans un avenir proche.#WHITE#", "_t")
@@ -3836,7 +3836,7 @@ t("Sewer Detonator", "Détonateur d'égout", "_t")
 t("You must first locate the structural weakness in the Dominion's port tower.", "Vous devez d'abord localiser le point faible structurel de la tour du port du Dominion.", "_t")
 t([[You place the detonator, you have 100 turns to get out or be destroyed by the explosion.
 Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[Vous placez le détonateur, vous avez 100 tours pour sortir ou être détruit par l'explosion.
-Utilisez votre #{bold}##GOLD#Baguette de Rappel#LAST##{normal}#!]], "_t")
+Utilisez votre #{bold}##GOLD#Bâtonnet de Rappel#LAST##{normal}# !]], "_t")
 -- texte non traduit
 --[==[
 t("", "", "_t")
@@ -3860,7 +3860,7 @@ t("", "", "_t")
 section "tome-orcs/data/quests/kruk-invasion.lua"
 
 t("Homeland", "Terre Natale", "_t")
-t("The giants have breached the mountain-side of Kruk pride!", "Les géants ont brisé le flanc de la montagne de la Fierté Kruk !", "_t")
+t("The giants have breached the mountain-side of Kruk pride!", "Les géants ont brisé le flanc de la montagne de la Fierté Kruk !", "_t")
 t("They are invading the town just when most of our forces are outside.", "Ils envahissent la ville juste au moment où la plupart de nos forces sont à l'extérieur.", "_t")
 t([[Only you and few others are left to close the breach by collapsing the tunnel from the inside.
 ]], [[Il ne reste que vous et quelques autres pour fermer la brèche en faisant s'effondrer le tunnel de l'intérieur.
@@ -3871,26 +3871,26 @@ t("Cave Detonator", "Détonateur de grotte", "_t")
 t("This bomb was tailored to crumble the tunnel used by the Steam Giants to invade Kruk Pride.", "Cette bombe a été conçue pour faire s'effondrer le tunnel utilisé par les Géants Vaporeux pour envahir la Fierté Kruk.", "_t")
 t([[You place the detonator, you have 220 turns to get out or be destroyed by the explosion.
 Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[Vous placez le détonateur, vous avez 220 tours pour sortir ou être détruit par l'explosion.
-Utilisez votre #{bold}##GOLD#Baguette de Rappel#LAST##{normal}#!]], "_t")
-t("#LIGHT_GREEN#Kruk Pride is safe for now. Now is time for revenge!", "#LIGHT_GREEN#La Fierté Kruk est en sécurité pour l'instant. Il est temps de se venger !", "saySimple")
+Utilisez votre #{bold}##GOLD#Bâtonnet de Rappel#LAST##{normal}# !]], "_t")
+t("#LIGHT_GREEN#Kruk Pride is safe for now. Now is time for revenge!", "#LIGHT_GREEN#La Fierté Kruk est en sécurité pour l'instant. Il est temps de se venger !", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/palace.lua"
 
 t("No Fumes Without Fire", "Pas de Fumée Sans Feu", "_t")
-t("The time for revenge is at hand! The Tribe stands crippled under your assaults.", "L'heure de la vengeance est arrivée ! La Tribu est paralysée sous vos assauts.", "_t")
-t("Enter the Palace of Fumes and crush their leaders once and for all!", "Entrez dans le Palais des Fumées et écrasez leurs chefs une fois pour toutes !", "_t")
-t("For Kruk!", "Pour Kruk !", "_t")
-t("For the Prides!", "Pour les Fiertés !", "_t")
-t("For the Garkul!", "Pour Garkul !", "_t")
+t("The time for revenge is at hand! The Tribe stands crippled under your assaults.", "L'heure de la vengeance est arrivée ! La Tribu est paralysée sous vos assauts.", "_t")
+t("Enter the Palace of Fumes and crush their leaders once and for all!", "Entrez dans le Palais des Fumées et écrasez leurs chefs une fois pour toutes !", "_t")
+t("For Kruk!", "Pour Kruk !", "_t")
+t("For the Prides!", "Pour les Fiertés !", "_t")
+t("For the Garkul!", "Pour Garkul !", "_t")
 t("#LIGHT_GREEN#* Council Member Nashal is dead.#WHITE#", "#LIGHT_GREEN#* Le membre du Conseil Nashal est mort.#WHITE#", "_t")
 t("#LIGHT_GREEN#* Council Member Tormak is dead.#WHITE#", "#LIGHT_GREEN#* Le membre du Conseil Tormak est mort.#WHITE#", "_t")
 t("#LIGHT_GREEN#* Council Member Pendor is dead.#WHITE#", "#LIGHT_GREEN#* Le membre du Conseil Pendor est mort.#WHITE#", "_t")
 t("#LIGHT_GREEN#* Council Member Palaquie is dead.#WHITE#", "#LIGHT_GREEN#* Le membre du Conseil Palaquie est mort.#WHITE#", "_t")
 t("#LIGHT_GREEN#* Council Member Tantalos is dead.#WHITE#", "#LIGHT_GREEN#* Le membre du Conseil Tantalos est mort.#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Council and shattered the Tribe.#WHITE#", "#LIGHT_GREEN#* Vous avez détruit le Conseil et brisé la Tribu.#WHITE#", "_t")
-t("What is all this noise about!", "C'est quoi tout ce boucan !", "_t")
-t("Tantalos! What have you done!", "Tantalos ! Qu'as-tu fait !", "_t")
+t("What is all this noise about!", "C'est quoi tout ce boucan !", "_t")
+t("Tantalos! What have you done!", "Tantalos ! Qu'as-tu fait !", "_t")
 -- texte non traduit
 --[==[
 t("", "", "_t")
@@ -3901,7 +3901,7 @@ t("", "", "_t")
 section "tome-orcs/data/quests/quarry.lua"
 
 t("Hunter, Quarry", "Chasseur, Carrière", "_t")
-t("The Steam Quarry is a strategic zone for the Atmos tribe, it provides them with much of their energy needs.", "La Carrière de Vapeur est une zone stratégique pour la tribu Atmos ; elle leur fournit une grande partie de leurs besoins en énergie.", "_t")
+t("The Steam Quarry is a strategic zone for the Atmos tribe, it provides them with much of their energy needs.", "La Carrière de Vapeur est une zone stratégique pour la tribu Atmos ; elle leur fournit une grande partie de leurs besoins en énergie.", "_t")
 t("If you are to assault the Palace of Fumes you need to cut that supply off. Destroy the three giant steam valves to make the Palace vulnerable.", "Si vous devez prendre d'assaut le Palais des Fumées, vous devez couper cet approvisionnement. Détruisez les trois valves à vapeur géantes pour rendre le Palais vulnérable.", "_t")
 t("#LIGHT_GREEN#* The first valve has been destroyed.#WHITE#", "#LIGHT_GREEN#* La première valve a été détruite.#WHITE#", "_t")
 t("#LIGHT_GREEN#* The second valve has been destroyed.#WHITE#", "#LIGHT_GREEN#* La deuxième valve a été détruite.#WHITE#", "_t")
@@ -3936,14 +3936,14 @@ t([[To win the war you must help the Pride by striking a blow to the giant's mor
 ]], [[Pour gagner la guerre, vous devez aider la Fierté en portant un coup au moral et aux lignes de ravitaillement des géants.
 ]], "_t")
 t("#LIGHT_GREEN#* You have assaulted the Vaporous Emporium, crushing the morale of the Atmos tribe.#WHITE#", "#LIGHT_GREEN#* Vous avez pris d'assaut l'Emporium Vapeureux, écrasant le moral de la tribu Atmos.#WHITE#", "_t")
-t("#SLATE#* You must assault the Vaporous Emporium to crush the morale of the Atmos tribe!#WHITE#", "#SLATE#* Vous devez prendre d'assaut l'Emporium Vapeureux pour écraser le moral de la tribu Atmos !#WHITE#", "_t")
+t("#SLATE#* You must assault the Vaporous Emporium to crush the morale of the Atmos tribe!#WHITE#", "#SLATE#* Vous devez prendre d'assaut l'Emporium Vapeureux pour écraser le moral de la tribu Atmos !#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have explored the yeti cave and vanquished the Yeti Patriarch.#WHITE#", "#LIGHT_GREEN#* Vous avez exploré la caverne des yétis et vaincu le Patriarche Yéti.#WHITE#", "_t")
-t("#SLATE#* You must explore the Yeti Cave and destroy the patriarch!#WHITE#", "#SLATE#* Vous devez explorer la caverne des yétis et détruire le patriarche !#WHITE#", "_t")
+t("#SLATE#* You must explore the Yeti Cave and destroy the patriarch!#WHITE#", "#SLATE#* Vous devez explorer la caverne des yétis et détruire le patriarche !#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/sunwall-observatory.lua"
 
-t("Stargazers", "Observateurs d'Etoiles", "_t")
+t("Stargazers", "Observateurs d'Étoiles", "_t")
 t("Our ultimate goal on the mainland is to get rid of the Sunwall once and for all.", "Notre objectif ultime sur le continent est de nous débarrasser du Mur Solaire une fois pour toutes.", "_t")
 t("Our scouts have noticed the Gates of Morning is being reinforced with sun and moon orbs.", "Nos éclaireurs ont remarqué que les Portes du Matin sont renforcées par des orbes de soleil et de lune.", "_t")
 t("Go to the Sunwall Observatory and destroy everything there to reduce their supplies.", "Rendez-vous à l'Observatoire du Mur Solaire et détruisez tout sur place pour réduire leurs approvisionnements.", "_t")
@@ -3957,14 +3957,14 @@ t("", "", "_t")
 ------------------------------------------------
 section "tome-orcs/data/quests/to-mainland.lua"
 
-t("You Shall Pass!", "Vous Passerez !", "_t")
+t("You Shall Pass!", "Vous Passerez !", "_t")
 t("The Atmos tribe is not our sole problem. The Sunwall as grown in strength since the Scourge from the West came and murdered the other Prides leaders.", "La tribu Atmos n'est pas notre seul problème. Le Mur Solaire a gagné en puissance depuis que le Fléau de l'Ouest est venu assassiner les chefs des autres Fiertés.", "_t")
 t("Our brothers on the mainland lay enslaved, but before we free them you must secure a way to the mainland.", "Nos frères sur le continent sont réduits en esclavage, mais avant de les libérer, vous devez sécuriser un passage vers le continent.", "_t")
 t([[Go to the sunwall outpost. Show them the wrath of Garkul, show no mercy for they have none for us.
 ]], [[Allez à l'avant-poste du Mur Solaire. Montrez-leur la colère de Garkul, ne faites aucune pitié car ils n'en ont aucune pour nous.
 ]], "_t")
 t("#LIGHT_GREEN#* You have destroyed the sunwall outpost, and secured a way to the mainland.#WHITE#", "#LIGHT_GREEN#* Vous avez détruit l'avant-poste du Mur Solaire et sécurisé un passage vers le continent.#WHITE#", "_t")
-t("To the mainland!", "Vers le continent !", "_t")
+t("To the mainland!", "Vers le continent !", "_t")
 t([[The way to the mainland is now clear.
 Travel there using the bridge on the worldmap.]], [[Le chemin vers le continent est désormais libre.
 Voyagez jusqu'à lui en utilisant le pont sur la carte du monde.]], "_t")
@@ -3974,8 +3974,8 @@ section "tome-orcs/data/quests/voyage.lua"
 
 t("Voyage to the Center of Eyal", "Voyage au Centre d'Eyal", "_t")
 t("In the Palace of Fumes you found a geothermal vent that digs deep into the planet's core.", "Dans le Palais des Fumées, vous avez trouvé une cheminée géothermique qui s'enfonce profondément dans le noyau de la planète.", "_t")
-t("Strange mutated giants came out. You must find the source of those titans!", "D'étranges géants mutés en sont sortis. Vous devez trouver la source de ces titans !", "_t")
-t("#LIGHT_GREEN#* Travelling deep within Eyal you found the source of all corruptions: the dead god #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "#LIGHT_GREEN#* En voyageant au plus profond d'Eyal, vous avez trouvé la source de toutes les corruptions : le dieu mort #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "_t")
+t("Strange mutated giants came out. You must find the source of those titans!", "D'étranges géants mutés en sont sortis. Vous devez trouver la source de ces titans !", "_t")
+t("#LIGHT_GREEN#* Travelling deep within Eyal you found the source of all corruptions: the dead god #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "#LIGHT_GREEN#* En voyageant au plus profond d'Eyal, vous avez trouvé la source de toutes les corruptions : le dieu mort #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/weissi.lua"
@@ -3997,10 +3997,10 @@ t("Yeti Reinforcements", "Renforts Yétis", "_t")
 t("You found a yeti mind control tinker. If you can tame 8 wild yetis and send them back to Kruk Pride they can be trained and sent back to you at your request using a psychoportation beacon.", "Vous avez trouvé un gadget de contrôle mental pour yéti. Si vous parvenez à dompter 8 yétis sauvages et à les renvoyer à la Fierté Kruk, ils pourront être entraînés et renvoyés vers vous à votre demande via une balise de psychoportation.", "_t")
 t("Wild yetis are mostly found in yeti's caves.", "Les yétis sauvages se trouvent principalement dans les cavernes à yétis.", "_t")
 t("#LIGHT_GREEN#* Captured eight yetis (will be available to summon at level 20).#WHITE#", "#LIGHT_GREEN#* Vous avez capturé huit yétis (ils seront disponibles pour invocation au niveau 20).#WHITE#", "_t")
-t("#LIGHT_GREY#* Captured %d/8 yetis.#WHITE#", "#LIGHT_GREY#* Yétis capturés : %d/8.#WHITE#", "tformat")
+t("#LIGHT_GREY#* Captured %d/8 yetis.#WHITE#", "#LIGHT_GREY#* Yétis capturés : %d/8.#WHITE#", "tformat")
 t("Yeti's Psychoportation Beacon", "Balise de Psychoportation Yéti", "_t")
 t("Call a trained yeti to your side.", "Appelez un yéti entraîné à vos côtés.", "_t")
-t("Yetis left to call: %d", "Yétis restants à appeler : %d", "tformat")
+t("Yetis left to call: %d", "Yétis restants à appeler : %d", "tformat")
 t("call a trained yeti for help", "appeler un yéti entraîné à l'aide", "_t")
 t("The yetis are not ready yet.", "Les yétis ne sont pas encore prêts.", "log")
 t("Yeti", "Yéti", "_t")
@@ -4038,12 +4038,12 @@ section "tome-orcs/data/talents/celestial/cosmic.lua"
 t("Lunar Orb", "Orbe Lunaire", "talent name")
 t("Fires out a bolt of cosmic energy in the target direction. The projectile continues until it hits a wall or the edge of the map, dealing %0.2f dark damage to enemies hit and restoring %d negative energy. The negative energy gained is reduced by 25%% per enemy hit, restoring a maximum of %d. Enemies hit will become aware of you.", "Tire un trait d'énergie cosmique dans la direction ciblée. Le projectile continue jusqu'à ce qu'il frappe un mur ou le bord de la carte, infligeant %0.2f dégâts d'obscurité aux ennemis touchés et restaurant %d énergie négative. L'énergie négative gagnée est réduite de 25%% par ennemi touché, pour un maximum de %d restaurés. Les ennemis touchés prendront conscience de votre présence.", "tformat")
 t("Astral Path", "Chemin Astral", "talent name")
-t("The spell fizzles: there are no available spots to teleport to.", "Le sort échoue : aucun emplacement disponible pour se téléporter.", "logSeen")
+t("The spell fizzles: there are no available spots to teleport to.", "Le sort échoue : aucun emplacement disponible pour se téléporter.", "logSeen")
 t([[Fire an orb of negative energy towards a spot within range %d.
 		When the orb reaches its destination, it will teleport you to its location.
 		The speed of the projectile (%d%%) increases with your movement speed]], [[Tire un orbe d'énergie négative vers un emplacement de portée %d.
 		Lorsque l'orbe atteint sa destination, il vous téléporte à son emplacement.
-		La vitesse du projectile (%d%%) est proportionnel à votre vitesse de déplacement.]], "tformat")
+		La vitesse du projectile (%d%%) est proportionnelle à votre vitesse de déplacement.]], "tformat")
 t("Galactic Pulse", "Impulsion Galactique", "talent name")
 t([[Sends out a slow-moving spiral of cosmic energy towards a target location within range 8.
 		As the cosmic energy moves, it pulls in targets adjacent to it, dealing %0.2f darkness damage and granting you 1 negative energy per hit.]], [[Envoie une spirale d'énergie cosmique se déplaçant lentement vers un emplacement cible à portée 8.
@@ -4052,7 +4052,7 @@ t([[Expend all of your negative energy to create a massive burst of dark energy 
 		This deals %0.2f darkness damage and pins targets hit for %d turns.
 		The damage and pin chance increase with your spellpower, and the damage, radius and pin duration all increase with negative energy and talent level]], [[Dépense toute votre énergie négative pour créer une explosion massive d'énergie obscure (rayon %d) à un emplacement cible à portée %d.
 		Ceci inflige %0.2f dégâts d'obscurité et immobilise les cibles touchées pendant %d tours.
-		Les dégâts et les chances d'immobilisation sont proportionnels à votre puissance magique, tandis que les dégâts, le rayon et la durée de l'immobilisation sont proportionnels à l'énergie négative et le niveau du talent.]], "tformat")
+		Les dégâts et les chances d'immobilisation sont proportionnels à votre Puissance des Sorts, tandis que les dégâts, le rayon et la durée de l'immobilisation sont proportionnels à l'énergie négative et le niveau du talent.]], "tformat")
 -- texte non traduit
 --[==[
 t("Supernova", "Supernova", "talent name")
@@ -4104,20 +4104,20 @@ section "tome-orcs/data/talents/celestial/sol.lua"
 
 t("Solar Orb", "Orbe Solaire", "talent name")
 t("Solar Orb", "Orbe Solaire", "_t")
-t("Fire out an orb of light that deals %0.2f light damage and then returns, dealing the same amount of damage again and reducing the cooldown by half (%d) when it reaches you. The damage will increase with your spellpower. The ball will travel at most %d distance to return to you.", "Tire un orbe de lumière qui inflige %0.2f dégâts de lumière puis revient, infligeant à nouveau la même quantité de dégâts et réduisant le temps de recharge de moitié (%d) lorsqu'il vous atteint. Les dégâts sont proportionnels à votre puissance magique. La balle parcourra au maximum %d de distance pour revenir vers vous.", "tformat")
+t("Fire out an orb of light that deals %0.2f light damage and then returns, dealing the same amount of damage again and reducing the cooldown by half (%d) when it reaches you. The damage will increase with your spellpower. The ball will travel at most %d distance to return to you.", "Tire un orbe de lumière qui inflige %0.2f dégâts de lumière puis revient, infligeant à nouveau la même quantité de dégâts et réduisant le temps de recharge de moitié (%d) lorsqu'il vous atteint. Les dégâts sont proportionnels à votre Puissance des Sorts. La balle parcourra au maximum %d de distance pour revenir vers vous.", "tformat")
 t("Solar Wind", "Vent Solaire", "talent name")
-t("While sustained, this ability speeds up outgoing projectiles by %d%% while slowing incoming projectiles by %d%%. The increase and decrease improve with your spellpower", "Pendant qu'il est entretenu, ce pouvoir accélère vos projectiles sortants de %d%% tout en ralentissant les projectiles entrants de %d%%. L'augmentation et la diminution s'améliorent avec votre puissance magique.", "tformat")
+t("While sustained, this ability speeds up outgoing projectiles by %d%% while slowing incoming projectiles by %d%%. The increase and decrease improve with your spellpower", "Pendant qu'il est entretenu, ce pouvoir accélère vos projectiles sortants de %d%% tout en ralentissant les projectiles entrants de %d%%. L'augmentation et la diminution s'améliorent avec votre Puissance des Sorts.", "tformat")
 t("Lucent Wrath", "Courroux Luminescent", "talent name")
 t("After %d turns, the target area in (radius %d) is blasted with a beam of light, dealing %0.2f damage and lighting the area", "Après %d tours, la zone ciblée (rayon %d) est frappée par un faisceau de lumière, infligeant %0.2f dégâts et illuminant la zone.", "tformat")
 t("Lightspeed", "Vitesse de la Lumière", "talent name")
-t("%s moves at light speed!", "%s se déplace à la vitesse de la lumière !", "logSeen")
+t("%s moves at light speed!", "%s se déplace à la vitesse de la lumière !", "logSeen")
 t("Instantly gain %d%% percent of a turn.", "Gagne instantanément %d%% d'un tour.", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/celestial/void.lua"
 
 t("Nebula Spear", "Lance Nébuleuse", "talent name")
-t("Fire out a spear of cosmic energies. If it hits an enemy it deals %0.2f damage, otherwise it explodes in a thin cone of radius %d at the end of its range, blocked by enemies, which deals %0.2f to %0.2f damage depending on how much the enemies block.", "Tire une lance d'énergies cosmiques. Si elle touche un ennemi, elle inflige %0.2f dégâts ; sinon, elle explose dans un cône étroit de rayon %d à la fin de sa portée, bloqué par les ennemis, ce qui inflige %0.2f à %0.2f dégâts selon la part bloquée par les ennemis.", "tformat")
+t("Fire out a spear of cosmic energies. If it hits an enemy it deals %0.2f damage, otherwise it explodes in a thin cone of radius %d at the end of its range, blocked by enemies, which deals %0.2f to %0.2f damage depending on how much the enemies block.", "Tire une lance d'énergies cosmiques. Si elle touche un ennemi, elle inflige %0.2f dégâts ; sinon, elle explose dans un cône étroit de rayon %d à la fin de sa portée, bloqué par les ennemis, ce qui inflige %0.2f à %0.2f dégâts selon la part bloquée par les ennemis.", "tformat")
 t("Crescent Wave", "Vague Croissant", "talent name")
 t("Fires out a projectile in a clockwise arc. If it hits an enemy it deals %0.2f damage and roots them for one turn. If another projectile damages them within %d turns, they take half that damage and are rooted again.", "Tire un projectile selon un arc dans le sens des aiguilles d'une montre. S'il touche un ennemi, il inflige %0.2f dégâts et l'immobilise pendant un tour. Si un autre projectile leur inflige des dégâts dans les %d tours, ils subissent la moitié de ces dégâts et sont à nouveau immobilisés.", "_t")
 t("Twilit Echoes", "Échos du Crépuscule", "talent name")
@@ -4150,15 +4150,15 @@ t([[Hits the target with your weapon, doing %d%% damage. If the attack hits, the
 		Accuracy reduction chance increases with your Physical Power.]], [[Frappe la cible avec votre arme, infligeant %d%% dégâts. Si l'attaque touche, la Précision de la cible est réduite de %d pendant %d turns.
 		La chance de réduction de la Précision est proportionnel à votre Puissance physique.]], "tformat")
 t("Sandrush", "Ruée de Sable", "talent name")
-t("@Source@ dives in the sand!", "@Source@ plonge dans le sable !", "_t")
-t("You are too close to build up momentum!", "Vous êtes trop proche pour prendre de l'élan !", "logPlayer")
+t("@Source@ dives in the sand!", "@Source@ plonge dans le sable !", "_t")
+t("You are too close to build up momentum!", "Vous êtes trop proche pour prendre de l'élan !", "logPlayer")
 t([[Dive into the sand and rush towards your target at up to range %d, gaining a free attack if you reach it.
 		At the exit point, up to 9 sand pits will appear that last for %d turns (based on your Strength).
 		You must rush from at least 2 tiles away.]], [[Plongez dans le sable et foncez vers votre cible jusqu'à une portée de %d, gagnant une attaque gratuite si vous l'atteignez.
 		Au point de sortie, jusqu'à 9 puits de sable apparaîtront et dureront %d tours (basé sur votre Force).
 		Vous devez foncer depuis au moins 2 cases de distance.]], "tformat")
-t("Ritch Larva Infect", "Infection de Larve de Rithe", "talent name")
-t("@Source@ stings with her ovipositor!", "@Source@ pique avec son ovipositeur !", "_t")
+t("Ritch Larva Infect", "Infection de Larve de Ritch", "talent name")
+t("@Source@ stings with her ovipositor!", "@Source@ pique avec son ovipositeur !", "_t")
 t([[Sting the target with your ovipositor, injecting %d larvae into it to finish their hatching process.
 		Over a 5 turn gestation period, the larvae will feed on the victim internally, dealing %0.2f to %0.2f physical damage each turn (increasing as they grow).
 		After the gestation period is complete, each larva will rip itself free of its host, dealing %0.2f physical and %0.2f fire damage.
@@ -4168,12 +4168,12 @@ t([[Sting the target with your ovipositor, injecting %d larvae into it to finish
 t("Slumbering...", "Sommeil...", "talent name")
 t("@Source@ enters a deep slumber.", "@Source@ entre dans un sommeil profond.", "_t")
 t("#STEEL_BLUE#%s slumbers...", "#STEEL_BLUE#%s sommeille...", "saySimple")
-t("#CRIMSON#%s awakens!", "#CRIMSON#%s se réveille !", "saySimple")
+t("#CRIMSON#%s awakens!", "#CRIMSON#%s se réveille !", "saySimple")
 t("The Dead God slumbers. For now.", "Le Dieu Mort sommeille. Pour l'instant.", "_t")
 t("Tentacle Spawn", "Invocation de Tentacule", "talent name")
 t("@Source@ spawns a tentacle near @target@.", "@Source@ fait apparaître un tentacule près de @target@.", "_t")
-t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
-t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
+t("You cannot summon; you are suppressed!", "Vous ne pouvez pas invoquer ; vous êtes opprimé !", "logPlayer")
+t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
 t("#ORCHID#%s summons a %s...", "#ORCHID#%s invoque un %s...", "logCombat")
 t("#ORCHID#%s summons a %s...", "#ORCHID#%s invoque un %s...", "saySimple")
 t("The Dead God wishes to tickle you...", "Le Dieu Mort souhaite vous chatouiller...", "_t")
@@ -4192,7 +4192,7 @@ t([[Launches a sawblade with intense power doing %0.2f physical damage to all ta
 		The damage will increase with Mindpower]], [[Lance une lame de scie avec une puissance intense infligeant %0.2f dégâts physiques à toutes les cibles en ligne.
 		Les dégâts augmenteront avec la Puissance Mentale]], "tformat")
 t("Rocket Dash", "Ruée de Fusée", "talent name")
-t("@Source@ rockets forward!", "@Source@ se propulse vers l'avant !", "_t")
+t("@Source@ rockets forward!", "@Source@ se propulse vers l'avant !", "_t")
 t([[Dash forward using rockets.
 		If the spot is reached and occupied, you will perform a free melee attack against the target there.
 		This attack does 130% weapon damage.
@@ -4222,26 +4222,26 @@ t([[Instantly grow a moss circle of radius %d at target area.
 		Les dégâts sont proportionnels à votre Puissance mentale.]], "tformat")
 t("Ceasefire", "Cessez-le-feu", "talent name")
 t("You require at least a steamgun for this talent.", "Vous avez besoin d'au moins un pistolet à vapeur pour ce talent.", "logPlayer")
-t("%s resists!", "%s résiste !", "logSeen")
+t("%s resists!", "%s résiste !", "logSeen")
 t([[You fire an incredibly potent shot at an enemy, doing %d%% damage and dazing them for %d turns.
 		The daze chance increases with your Steampower.]], [[Vous tirez un coup incroyablement puissant sur un ennemi, infligeant %d%% dégâts et l'étourdissant pendant %d tours.
-		La chance d'étourdissement est proportionnel à votre Puissance de vapeur.]], "tformat")
+		La chance d'étourdissement est proportionnelle à votre Puissance de vapeur.]], "tformat")
 t("Surekill", "Mort Assurée", "talent name")
 t([[You fire an exceptionally lethal shot at an enemy, doing %d%% damage.
-Damage dealt by this talent is increased by half your critical multiplier, if doing so would kill the target.]], [[Vous tirez un coup exceptionnellement léthal sur un ennemi, infligeant %d%% dégâts.
+Damage dealt by this talent is increased by half your critical multiplier, if doing so would kill the target.]], [[Vous tirez un coup exceptionnellement létal sur un ennemi, infligeant %d%% dégâts.
 Les dégâts de ce talent sont augmentés de la moitié de votre multiplicateur de coup critique, si cela devait tuer la cible.]], "tformat")
 t("Rocket Smash", "Fracas à Fusée", "talent name")
-t("@Source@ rockets forward!", "@Source@ se propulse vers l'avant !", "_t")
-t("You are too close to build up momentum!", "Vous êtes trop proche pour prendre de l'élan !", "logPlayer")
+t("@Source@ rockets forward!", "@Source@ se propulse vers l'avant !", "_t")
+t("You are too close to build up momentum!", "Vous êtes trop proche pour prendre de l'élan !", "logPlayer")
 t([[Dash forward using rockets.
 		If the spot is reached and occupied, you will perform a free melee attack against the target there and knock them back 4 spaces as well as anyone else they collide with.
 		This attack does 180% weapon damage.
-		You must dash from at least 2 tiles away.]], [[Vous propulsez vers l'avant à l'aide de fusées.
+		You must dash from at least 2 tiles away.]], [[Vous vous propulsez vers l'avant à l'aide de fusées.
 		Si l'emplacement atteint est occupé, vous effectuez une attaque de mêlée gratuite contre la cible s'y trouvant et la repoussez de 4 cases, ainsi que tout être avec lequel elle entre en collision.
 		Cette attaque inflige 180%% dégâts d'arme.
 		Vous devez vous élancer depuis au moins 2 cases de distance.]], "_t")
 t("Laser Powered Smash", "Fracas à Laser", "talent name")
-t("@Source@ unleashes the power of the Gloryhammer!", "@Source@ déchaîne la puissance du Marteau de Gloire !", "_t")
+t("@Source@ unleashes the power of the Gloryhammer!", "@Source@ déchaîne la puissance du Marteau de Gloire !", "_t")
 t([[Unleash the ultimate power of the Gloryhammer to all foes around in radius 1.
 		This attack creates an explosion of radius 1 around every affected target, dealing 50% weapon damage and blinding them for 4 turns.]], [[Déchaîne la puissance ultime du Marteau de Gloire sur tous les ennemis dans un rayon de 1.
 		Cette attaque crée une explosion de rayon 1 autour de chaque cible affectée, infligeant 50%% dégâts d'arme et les aveuglant pendant 4 tours.]], "_t")
@@ -4274,14 +4274,14 @@ t([[You willingly fry a few parts of your yeti's brain to trigger a huge psionic
 		Any foes caught in the blast will suffer %0.2f mind damage and be confused (35%% power) for %d turns.
 		The damage will increase with your Constitution and the apply power will be the highest of your mind, spell, or physical power.]], [[Vous grillez volontairement quelques parties du cerveau de votre yéti pour déclencher une énorme explosion psionique en cône de rayon %d.
 		Tout ennemi pris dans l'explosion subira %0.2f dégâts mentaux et sera confus (35%% de puissance) pendant %d tours.
-		Les dégâts sont proportionnels à votre Constitution et la puissance d'application sera la plus élevée entre votre puissance mentale, magique ou physique.]], "tformat")
+		Les dégâts sont proportionnels à votre Constitution et la puissance d'application sera la plus élevée entre votre puissance mentale, des sorts ou physique.]], "tformat")
 t("whitehooves", "sabots-blancs", "talent type")
 t("Whitehooves", "Sabots-Blancs", "talent name")
 t([[Improves your undead body, increasing Strength and Magic by %d.
 		Each time you move you gain a charge (up to %d) of death momentum, increasing your movement speed by 20%%.
 		Each turn spent not moving you lose a charge.]], [[Améliore votre corps mort-vivant, augmentant la Force et la Magie de %d.
 		Chaque fois que vous vous déplacez, vous gagnez une charge (jusqu'à %d) d'Élan de Mort, augmentant votre vitesse de déplacement de 20%%.
-		A chaque tour passé sans vous déplacer, vous perdez une charge.]], "tformat")
+		À chaque tour passé sans vous déplacer, vous perdez une charge.]], "tformat")
 t("Dead Hide", "Peau Morte", "talent name")
 t("Your undead skin hardens under stress. Each charge of death momentum also increases all flat damage resistance by %d.", "Votre peau de mort-vivant se durcit sous le stress. Chaque charge d'Élan de Mort augmente également toutes les résistances aux dégâts fixes de %d.", "tformat")
 t("Lifeless Rush", "Ruée Sans Vie", "talent name")
@@ -4346,7 +4346,7 @@ section "tome-orcs/data/talents/psionic/gestalt.lua"
 t([[You let your mind tap into your steam generators for energy, increasing your Mindpower in proportion to your steam level: %d when at full steam and 0 when at 0 steam.
 		Using a psionic talent will feedback into your generators, increasing your Steam power by %d for your next steamtech talent.
 		Using a steamtech talent will feedback into psionic focus, increasing your psi level by %d.
-		The effects increase with your Willpower.]], [[Vous laissez votre esprit puiser dans vos générateurs de vapeur pour obtenir de l'énergie, augmentant votre Puissance Mentale proportionnellement à votre niveau de vapeur : %d à pleine vapeur et 0 à zéro vapeur.
+		The effects increase with your Willpower.]], [[Vous laissez votre esprit puiser dans vos générateurs de vapeur pour obtenir de l'énergie, augmentant votre Puissance Mentale proportionnellement à votre niveau de vapeur : %d à pleine vapeur et 0 à zéro vapeur.
 		L'utilisation d'un talent psionique alimentera en retour vos générateurs, augmentant votre Puissance de vapeur de %d pour votre prochain talent de vapotech.
 		L'utilisation d'un talent de vapotech alimentera en retour votre concentration psionique, augmentant votre niveau de psi de %d.
 		Les effets sont proportionnels à votre Volonté.]], "tformat")
@@ -4495,12 +4495,12 @@ t([[You imbue a steamsaw with arcane and temporal forces, making it spin very fa
 		Toute attaque de mêlée réussie contre vous déclenche également une attaque automatique de scie à vapeur qui ne peut pas rater, infligeant %d%% dégâts d'arme sous forme de dégâts occultes (arcanique et temporel).
 		La scie à vapeur utilisée fournira ses bonus comme si elle était équipée, mais vous ne pouvez pas Bloquer avec elle.
 		Augmente les dégâts d'arme des scies à vapeur de %d%% et utilise la Magie plutôt que la Force pour déterminer leurs dégâts.
-		Si vous utilisez Avatar d'Ether, tous les sorts de Technomancie Occulte deviennent utilisables pendant sa durée et tous les dégâts occultes deviennent des dégâts arcaniques purs.
+		Si vous utilisez Avatar d'Éther, tous les sorts de Technomancie Occulte deviennent utilisables pendant sa durée et tous les dégâts occultes deviennent des dégâts arcaniques purs.
 
 		#{italic}#Lorsque vous apprenez ce talent pour la première fois, vous apprenez également à créer la babiole Scie à Vapeur si vous ne le saviez pas déjà.#{normal}#]], "tformat")
 t("Reality Breach", "Brèche de Réalité", "talent name")
 t("You need to activate Metatemporal Spinner to cast this spell.", "Vous devez activer Rotation Métaphasique pour lancer ce sort.", "logPlayer")
-t("#Source# annihilates '#Target#'!", "#Source# anéantit #Target# !", "logCombat")
+t("#Source# annihilates '#Target#'!", "#Source# anéantit #Target# !", "logCombat")
 t([[Spin your saw at incredible speeds for an instant, fully breaking reality in a 3-wide beam in front of you.
 		Any creatures caught by the beam take %0.2f occult damage and are untethered from reality, reducing their global speed by %d%% and the speed of any projectiles they fire by %d%% for 4 turns.
 		At level 3 any projectiles caught in the beam are instantly annihilated.
@@ -4632,7 +4632,7 @@ t([[You surge with a life draining energy for %d turns.
 		While the effect lasts, you heal yourself for %d%% of all damage you deal.]], [[Vous êtes submergé d'une énergie drainant la vie pendant %d tours.
 		Pendant la durée de l'effet, vous vous soignez de %d%% de tous les dégâts que vous infligez.]], "tformat")
 t("Necrotic Breath", "Souffle Nécrotique", "talent name")
-t("@Source@ breathes a wave of darkness!", "@Source@ exhale une vague d'obscurité !", "_t")
+t("@Source@ breathes a wave of darkness!", "@Source@ exhale une vague d'obscurité !", "_t")
 t([[You breathe a wave of deathly miasma in a cone of radius %d. Any target caught in the area will take %0.2f darkness damage over 4 turns and receive either a bane of confusion or a bane of blindness for 4 turns.
 		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[Vous expirez une vague de miasme mortel en cône de rayon %d. Toute cible prise dans la zone subira %0.2f dégâts d'obscurité sur 4 tours et recevra soit un fléau de confusion soit un fléau d'aveuglement pendant 4 tours.
 		Les dégâts sont proportionnels à votre Magie et la chance de critique est basée sur votre taux de Critique de Sorts.]], "tformat")
@@ -4640,9 +4640,9 @@ t([[You breathe a wave of deathly miasma in a cone of radius %d. Any target caug
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/artillery.lua"
 
-t("Rocket Pod", "Lance Roquettes", "talent name")
+t("Rocket Pod", "Lance-Roquettes", "talent name")
 t([[You equip an automated, shoulder mounted rocket launcher. Each turn it will launch rockets at up to %d enemies in weapon range, dealing %d%% steamgun damage as fire.
-		The rockets will pass harmlessly through allies, but on-hit effects triggered by them only deal 50%% of their usual damage.]], [[Vous équipez un lance roquettes automatisé monté sur l'épaule. À chaque tour, il lancera des roquettes sur jusqu'à %d ennemis à portée d'arme, infligeant %d%% dégâts de feu.
+		The rockets will pass harmlessly through allies, but on-hit effects triggered by them only deal 50%% of their usual damage.]], [[Vous équipez un lance-roquettes automatisé monté sur l'épaule. À chaque tour, il lancera des roquettes sur jusqu'à %d ennemis à portée d'arme, infligeant %d%% dégâts de feu.
 		Les roquettes traversent inoffensivement les alliés, mais les effets déclenchés lors des impacts n'infligent que 50%% de leurs dégâts habituels.]], "tformat")
 t("Incendiary Powder", "Poudre Incendiaire", "talent name")
 t([[Augment your rockets with highly flammable materials, causing them to burn targets for %0.2f fire damage over 3 turns. Subsequent shots against burning targets refresh the effect of the duration (but do not stack) and inflict %0.2f additional fire damage.
@@ -4655,10 +4655,10 @@ t("You require a steamgun for this talent.", "Vous devez posséder un pistolet �
 t([[Lock on to your target with your rocket pod for 5 turns.
 While locked on your regular rocket pod attacks are disabled. However, each turn you automatically fire a rocket barrage dealing %d%% increased damage at your target.
 Marked targets also lose %d defense and cannot benefit from concealment or evasion.
-The defense loss will increase with your Steampower.]], [[Verrouillez votre cible avec votre lance roquettes pendant 5 tours.
-Pendant le verrouillage, les attaques normales du lance roquettes sont désactivées. Cependant, à chaque tour, vous tirez automatiquement un barrage de roquettes infligeant %d%% dégâts supplémentaires à votre cible.
+The defense loss will increase with your Steampower.]], [[Verrouillez votre cible avec votre lance-roquettes pendant 5 tours.
+Pendant le verrouillage, les attaques normales du lance-roquettes sont désactivées. Cependant, à chaque tour, vous tirez automatiquement un barrage de roquettes infligeant %d%% dégâts supplémentaires à votre cible.
 Les cibles marquées perdent également %d en défense et ne peuvent pas bénéficier de la dissimulation ou de l'évasion.
-La perte de défense est proportionnel à votre Puissance de Vapeur.]], "tformat")
+La perte de défense est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 t("Death From Above", "Mort Venue d'en Haut", "talent name")
 t([[You use your rocket pods to launch yourself into the air for 3 turns, firing a radius 2 barrage of rockets that deal %d%% steamgun damage as fire in radius 2. 
 		While flying you gain %d%% movement speed, %d%% chance to evade melee and ranged attacks, and can reactivate this talent at will to repeat the rocket barrage.
@@ -4679,7 +4679,7 @@ t([[You attune your saws to a specific target for 5 turns.
 		#{italic}#Metal your foes to death!#{normal}#]], [[Vous accordez vos scies à une cible spécifique pendant 5 tours.
 		Chaque fois que vous frappez cette cible, tous les dégâts infligés avec des scies à vapeur (y compris par d'autres talents) sont augmentés de +%d%%.
 		Si vous frappez un autre ennemi, le bonus prend fin.
-		#{italic}#Tuez vos ennemis à coups de métal !#{normal}#]], "tformat")
+		#{italic}#Tuez vos ennemis à coups de métal !#{normal}#]], "tformat")
 t("Explosive Saw", "Scie Explosive", "talent name")
 t([[You send a saw mounted on an automated steam propulsor to assault a foe, dealing %0.2f physical damage each turn for 4 turns and silencing it.
 		At the end of the duration, the saw explodes for %0.2f fire damage and flies back, pulling the target up to %d tiles towards you.
@@ -4693,13 +4693,13 @@ t([[When you kill a foe with a melee strike you quickly throw some of their rema
 		#{italic}#To the meat grinder!#{normal}#]], [[Lorsque vous tuez un ennemi avec une frappe de mêlée, vous jetez rapidement quelques-uns de ses restes dans votre moteur à vapeur, régénérant instantanément %d de vapeur.
 		Lorsque vous effectuez une frappe de mêlée critique, vous avez également %d%% de chance de couper une partie de votre ennemi et de l'utiliser dans votre moteur à vapeur.
 		Lorsque l'un ou l'autre se produit, cela sème la terreur chez tous les ennemis dans un rayon de 4 de la victime, les frappant d'une Paralysie Mentale pendant %d tours.
-		#{italic}#Direction le broyeur à viande !#{normal}#]], "tformat")
+		#{italic}#Direction le broyeur à viande !#{normal}#]], "tformat")
 t("Tech Overload", "Surcharge Technologique", "talent name")
 t([[You override all security measures of your tinkers, allowing you to reset the cooldown of %d of most of your steamtech talents of tier %d or less and instantly increases your steam level by %d%% of the maximum.
 		In addition for 6 turns your maximum steam capacity is doubled, but steam regeneration is halved.
 		#{italic}#Master of Tech, Master of Death!#{normal}#]], [[Vous court-circuitez toutes les mesures de sécurité de vos babioles, vous permettant de réinitialiser le rechargement de %d de vos talents vapotech de rang %d ou inférieur et d'augmenter instantanément votre niveau de vapeur de %d%% du maximum.
 		De plus, pendant 6 tours, votre capacité maximale de vapeur est doublée, mais la régénération de vapeur est réduite de moitié.
-		#{italic}#Maître de la Technologie, Maître de la Mort !#{normal}#]], "tformat")
+		#{italic}#Maître de la Technologie, Maître de la Mort !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/automation.lua"
@@ -4710,7 +4710,7 @@ t([[Sends a pulse detonator to the target. Upon arrival it explodes in radius 4 
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Flying Grapple", "Grappin Volant", "talent name")
 t("Flying Grapple", "Grappin Volant", "_t")
-t("A flying grapple pull %s into %s!", "Un grappin volant attire %s vers %s !", "logSeen")
+t("A flying grapple pull %s into %s!", "Un grappin volant attire %s vers %s !", "logSeen")
 t([[You send a small steam-powered flying grapple to a target. The drone is homing so if the target moves it will follow.
 		When it reaches its target it deploys grapples in all directions around it in radius 4.
 		The grapples latch onto any foes and pull them toward the target. If they are stopped by a creature (or the target) both them and the creature take %0.2f physical damage.
@@ -4720,7 +4720,7 @@ t([[You send a small steam-powered flying grapple to a target. The drone is homi
 t("Net Projector", "Projecteur de Filet", "talent name")
 t("%s resists the net.", "%s résiste au filet.", "logSeen")
 t([[Sends a lightly electrified net of radius 2 toward a target, all creatures caught inside will be pinned in place for 5 turns.
-		While the electricity is not enough to do damage it does shock their body, reducing all resistances by %d%%.]], [[Envoie un filet légèrement électrifié de rayon 2 vers une cible ; toutes les créatures prises à l'intérieur seront immobilisées pendant 5 tours.
+		While the electricity is not enough to do damage it does shock their body, reducing all resistances by %d%%.]], [[Envoie un filet légèrement électrifié de rayon 2 vers une cible ; toutes les créatures prises à l'intérieur seront immobilisées pendant 5 tours.
 		Bien que l'électricité ne soit pas suffisante pour causer des dégâts, elle choque leur corps, réduisant toutes les résistances de %d%%.]], "tformat")
 t("Sawfield", "Champ de Scies", "talent name")
 t([[For 4 turns many small saws circle around the target in radius %d, making any creature caught inside bleed for %0.2f physical damage.
@@ -4731,14 +4731,14 @@ t([[For 4 turns many small saws circle around the target in radius %d, making an
 section "tome-orcs/data/talents/steam/avoidance.lua"
 
 t("Automated Cloak Tessellation", "Tessellation de Cape Automatisée", "talent name")
-t("@Source@ tessellates @hisher@ cloak!", "@Source@ tessellise sa cape !", "_t")
+t("@Source@ tessellates @hisher@ cloak!", "@Source@ tessellise sa cape !", "_t")
 t("You require a cloak to use this talent.", "Vous avez besoin d'une cape pour utiliser ce talent.", "logPlayer")
 t([[You tessellate your cloak with small pieces of metal, providing %d damage reduction against all attacks.
 		The myriad metal scraps also help against incoming projectiles, providing a %d%% chance of deflecting them to a nearby spot.]], [[Vous tessellisez votre cape avec de petits morceaux de métal, procurant %d de réduction de dégâts contre toutes les attaques.
 		La myriade de fragments de métal aide également contre les projectiles entrants, offrant %d%% de chance de les dévier vers un endroit proche.
-		La réduction de dégâts et la chance de déviation sont proportionnels à votre Puissance de Vapeur.]], "tformat")
+		La réduction de dégâts et la chance de déviation sont proportionnelles à votre Puissance de Vapeur.]], "tformat")
 t("Cloak Gesture", "Geste de Cape", "talent name")
-t("@Source@ weaves @hisher@ cloak!", "@Source@ agite sa cape !", "_t")
+t("@Source@ weaves @hisher@ cloak!", "@Source@ agite sa cape !", "_t")
 t([[With a gesture of your cloak, you drop a small incendiary device in front of you, creating a wall of thick steam of %d length that burns creatures passing it for %0.2f fire damage and blocks sight for 5 turns.
 		At level 5 the action is so perfect that your foes even lose track of you entirely.
 		Damage increases with your steampower.]], [[D'un geste de votre cape, vous lâchez un petit dispositif incendiaire devant vous, créant un mur de vapeur épaisse de longueur %d qui brûle les créatures qui le traversent pour %0.2f dégâts de feu et bloque la vue pendant 5 tours.
@@ -4746,7 +4746,7 @@ t([[With a gesture of your cloak, you drop a small incendiary device in front of
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Embedded Restoration Systems", "Systèmes de Restauration Intégrés", "talent name")
 t("#LIGHT_BLUE#%s's embedded restoration system activate.", "#LIGHT_BLUE#Le système de restauration intégré de %s s'active.", "logSeen")
-t("%s activates %s cloak's restoration systems!", "%s active %sson système de restauration intégré !", "logSeen")
+t("%s activates %s cloak's restoration systems!", "%s active %sson système de restauration intégré !", "logSeen")
 t("%s deactivates %s cloak's restoration systems.", "%s désactive %sson système de restauration intégré.", "logSeen")
 t([[Your cloak is lined with an automated health system that activate when no enemies are visible.
 		When it triggers, you will be healed for %d life.
@@ -4760,7 +4760,7 @@ t([[Trigger an array of small mirrors to appear all over your cloak.
 		The mirrors are positioned to reflect all light shining on you, granting %d stealth power for 10 turns.
 		Stealth power increases with your steampower.]], [[Déclenchez un réseau de petits miroirs qui apparaissent sur toute votre cape.
 		Les miroirs sont positionnés pour réfléchir toute la lumière qui brille sur vous, accordant %d de puissance de furtivité pendant 10 tours.
-		La puissance de furtivité est proportionnel à votre Puissance de Vapeur.]], "tformat")
+		La puissance de furtivité est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/battle-machinery.lua"
@@ -4776,7 +4776,7 @@ t([[Throw a small, unstable steam engine on the battlefield that will go critica
 		Il créera alors une explosion de vapeur chaude dans un rayon de %d, brûlant tous les ennemis pour %0.2f dégâts de feu.
 		Tout ennemi saignant pris dans les flammes subira 40%% de dégâts supplémentaires.
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.
-		#{italic}#Tic Tac Tic BOUM !#{normal}#]], "tformat")
+		#{italic}#Tic Tac Tic BOUM !#{normal}#]], "tformat")
 t("Lingering Cloud", "Nuage Persistant", "talent name")
 t([[Explosive Steam Engine vapour now lingers for 5 turns.
 		Each turn, bleeding foes inside the cloud will take %0.2f fire damage.
@@ -4786,14 +4786,14 @@ t([[Explosive Steam Engine vapour now lingers for 5 turns.
 		À chaque tour, les ennemis saignants à l'intérieur du nuage subissent %0.2f dégâts de feu.
 		Toute créature utilisant la vapotech régénère également %d vapeur supplémentaire par tour dans le nuage.
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.
-		#{italic}#La technologie moderne au service de l'incinération !#{normal}#]], "tformat")
+		#{italic}#La technologie moderne au service de l'incinération !#{normal}#]], "tformat")
 t("Tremor Engine", "Moteur à Tremblements", "talent name")
 t("tremor engine", "moteur à tremblements", "_t")
 t([[Throw a tremor engine on the battlefield that will trigger after 2 turns.
 		For 5 turns after triggering, it will constantly shake the ground and stun, pin, or disarm any creature in radius %d for %d turns.
 		#{italic}#The ground is mere paper to you!#{normal}#]], [[Lancez un moteur à tremblements sur le champ de bataille qui se déclenchera après 2 tours.
 		Pendant 5 tours après déclenchement, il secouera constamment le sol et étourdira, immobilisera ou désarmera toute créature dans un rayon de %d pendant %d tours.
-		#{italic}#Le sol n'est que du papier pour vous !#{normal}#]], "tformat")
+		#{italic}#Le sol n'est que du papier pour vous !#{normal}#]], "tformat")
 t("Seismic Activity", "Activité Sismique", "talent name")
 t("raging volcano", "volcan furieux", "_t")
 t([[On its last pulse, your Tremor Engine shakes violently, raising a volcano for %d turns.
@@ -4802,7 +4802,7 @@ t([[On its last pulse, your Tremor Engine shakes violently, raising a volcano fo
 		#{italic}#All the fury of fire at your disposal!#{normal}#]], [[À son dernier souffle, votre Moteur à Tremblements tremble violemment, faisant surgir un volcan pendant %d tours.
 		À chaque tour, le volcan envoie des rochers enflammés qui infligent %0.2f dégâts de feu et %0.2f dégâts physiques.
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.
-		#{italic}#Toute la fureur du feu à votre disposition !#{normal}#]], "tformat")
+		#{italic}#Toute la fureur du feu à votre disposition !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/battlefield-management.lua"
@@ -4816,21 +4816,21 @@ t([[Firmly plant your steamsaws in the ground, using them to propel yourself ver
 		#{italic}#The wheels of death! Amazing!#{normal}#]], [[Plantez fermement vos scies à vapeur dans le sol pour vous propulser très rapidement (+%d%% vitesse de déplacement).
 		Tous les ennemis des deux côtés de votre déplacement sont frappés par les scies, les repoussant de 3 cases.
 		Attaquer ou utiliser tout talent brisera cet effet.
-		Lorsque cet effet est brisé ou annulé, le changement soudain de mouvement inflige %d%% dégâts d'arme à tous les ennemis autour de vous. Pour infliger les dégâts complets, vous devez vous être déplacé au moins 5 fois ; sinon, les dégâts seront inférieurs (ou nuls sans déplacement).
-		#{italic}#Les roues de la mort ! Incroyable !#{normal}#]], "tformat")
+		Lorsque cet effet est brisé ou annulé, le changement soudain de mouvement inflige %d%% dégâts d'arme à tous les ennemis autour de vous. Pour infliger les dégâts complets, vous devez vous être déplacé au moins 5 fois ; sinon, les dégâts seront inférieurs (ou nuls sans déplacement).
+		#{italic}#Les roues de la mort ! Incroyable !#{normal}#]], "tformat")
 t("Grinding Shield", "Bouclier Broyeur", "talent name")
 t([[Spin your saws wildly around you to create a wall of steamy sawteeth.
 		All melee damage against you is reduced by %d%%, you have %d%% chance to evade projectiles and you can never take a blow that deals more than %d%% of your max life.
 		#{italic}#Split their bones on the saws of death!#{normal}#]], [[Faites tournoyer vos scies sauvagement autour de vous pour créer un mur de dents de scie fumantes.
 		Tous les dégâts de mêlée subis sont réduits de %d%%, vous avez %d%% de chance d'esquiver les projectiles et vous ne pouvez jamais recevoir un coup infligeant plus de %d%% de votre vie maximale.
-		#{italic}#Brisez leurs os sur les scies de la mort !#{normal}#]], "tformat")
+		#{italic}#Brisez leurs os sur les scies de la mort !#{normal}#]], "tformat")
 t("Punishment", "Punition", "talent name")
-t("#CRIMSON#%s unleashes a punishing strike for %d%% bonus damage!", "#CRIMSON#%s déchaîne un coup punitif avec %d%% de dégâts bonus !", "logSeen")
+t("#CRIMSON#%s unleashes a punishing strike for %d%% bonus damage!", "#CRIMSON#%s déchaîne un coup punitif avec %d%% de dégâts bonus !", "logSeen")
 t([[Slam your saws into your target, dealing 100%% weapon damage + %d%% per physical, magical, or mental effect on them (up to 7 effects).
 			Sustains are not effects.
 		#{italic}#The Metal Punisher!#{normal}#]], [[Frappez votre cible avec vos scies, infligeant 100%% de dégâts d'arme + %d%% par effet physique, magique ou mental sur elle (jusqu'à 7 effets).
 		Les talents soutenus ne sont pas des effets.
-		#{italic}#Le Punisseur de Métal !#{normal}#]], "tformat")
+		#{italic}#Le Punisseur de Métal !#{normal}#]], "tformat")
 t("Battlefield Veteran", "Vétéran de Champ de Bataille", "talent name")
 t([[You have lived through many battles, and your experience makes you a gritty veteran.
 		Saw Wheels end of effect attack increased by %d%%.
@@ -4840,7 +4840,7 @@ t([[You have lived through many battles, and your experience makes you a gritty 
 		L'attaque de fin d'effet de Roues de Scies est augmentée de %d%%.
 		Bouclier Broyeur vous permet de vivre en dessous de vos limites normales, jusqu'à -%d de vie.
 		Punition a %d%% de chance d'avoir son rechargement réduit de 1 pour chaque effet.
-		#{italic}#Domination pour tous !#{normal}#]], "tformat")
+		#{italic}#Domination pour tous !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/blacksmith.lua"
@@ -4854,7 +4854,7 @@ t([[Working long hours at a forge has made you incredibly slow to tire and given
 		Your healing factor is increased by %d%% and your life regeneration by %0.2f.
 		Stopping you is nearly impossible; your pinning resistance is increased by %d%%.]], [[Travailler de longues heures à la forge vous a rendu incroyablement résistant à la fatigue et vous a donné une vitalité sans fin.
 		Votre facteur de soin est augmenté de %d%% et votre régénération de vie de %0.2f.
-		Vous arrêter est presque impossible ; votre résistance à l'immobilisation est augmentée de %d%%.]], "tformat")
+		Vous arrêter est presque impossible ; votre résistance à l'immobilisation est augmentée de %d%%.]], "tformat")
 t("Life in the Flames", "Vie dans les Flammes", "talent name")
 t([[Slaving for many years at the forge has made you more resilient to physical pain and fire burns.
 		Your fire resistance is increased by %d%% and your physical resistance by %d%%.
@@ -4895,7 +4895,7 @@ t([[You swap your bullets for more massive ones for %d turns.
 t("Combustive Bullets", "Balles Combustibles", "talent name")
 t([[You coat your bullets with flammable materials, for the next %d turns each bullet will explode when it hits its target, dealing %0.2f fire damage to all foes within radius 2 (most of your shooting talents fire two bullets at once).
 		Damage will increase with Steampower.
-		Only one bullet enhancement can be used at once.]], [[Vous enduisez vos balles de matériaux inflammables ; pendant les %d prochains tours, chaque balle explosera en touchant sa cible, infligeant %0.2f dégâts de feu à tous les ennemis dans un rayon de 2 (la plupart de vos talents de tir tirent deux balles à la fois).
+		Only one bullet enhancement can be used at once.]], [[Vous enduisez vos balles de matériaux inflammables ; pendant les %d prochains tours, chaque balle explosera en touchant sa cible, infligeant %0.2f dégâts de feu à tous les ennemis dans un rayon de 2 (la plupart de vos talents de tir tirent deux balles à la fois).
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.
 		Une seule amélioration de balle peut être utilisée à la fois.]], "tformat")
 
@@ -4907,20 +4907,20 @@ t("Increases weapon damage by %d%% and Physical Power by 30 when using steamsaws
 t("Overheat Saws", "Surchauffer les Scies", "talent name")
 t("You require two steamsaws for this talent.", "Vous devez posséder deux scies à vapeur pour utiliser ce talent.", "logPlayer")
 t([[Channel hot steam around your saws, burning foes you strike in melee for %0.2f fire damage over 3 turns (which can stack)!
-		#{italic}#Hot, steamy maiming!#{normal}#]], [[Canalisez de la vapeur brûlante autour de vos scies, brûlant les ennemis que vous frappez au corps à corps pour %0.2f dégâts de feu sur 3 tours (cumulable) !
-		#{italic}#Mutilation chaude et vapeureuse !#{normal}#]], "tformat")
+		#{italic}#Hot, steamy maiming!#{normal}#]], [[Canalisez de la vapeur brûlante autour de vos scies, brûlant les ennemis que vous frappez au corps à corps pour %0.2f dégâts de feu sur 3 tours (cumulable) !
+		#{italic}#Mutilation chaude et vapeureuse !#{normal}#]], "tformat")
 t("Tempest of Metal", "Tempête de Métal", "talent name")
 t([[Continuously swing your steamsaws around you, dealing %d%% weapon damage to adjacent foes each time you attack.
 		Your chaotic motions make it difficult for anything to hit you, granting %d%% chance to completely negate all damage.
 		Damage avoidance chance increases with Steampower.
 		#{italic}#Make the metal talk!#{normal}#]], [[Faites tournoyer sans cesse vos scies à vapeur autour de vous, infligeant %d%% dégâts d'arme aux ennemis adjacents à chaque attaque.
 		Vos mouvements chaotiques rendent difficile toute tentative de vous toucher, vous accordant %d%% de chance d'annuler complètement tous les dégâts.
-		La chance d'éviter les dégâts est proportionnel à la Puissance de Vapeur.
-		#{italic}#Faites parler le métal !#{normal}#]], "tformat")
+		La chance d'éviter les dégâts est proportionnelle à la Puissance de Vapeur.
+		#{italic}#Faites parler le métal !#{normal}#]], "tformat")
 t("Overcharge Saws", "Surcharger les Scies", "talent name")
 t([[You temporarily overcharge the saw motors, increasing the effective talent level of all saw talents by %d%% for %d turns.
 		#{italic}#The pain shall never stop!#{normal}#]], [[Vous surchargez temporairement les moteurs de vos scies, augmentant le niveau effectif de tous vos talents de scie de %d%% pendant %d tours.
-		#{italic}#La douleur ne s'arrêtera jamais !#{normal}#]], "tformat")
+		#{italic}#La douleur ne s'arrêtera jamais !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/chemical-warfare.lua"
@@ -4957,7 +4957,7 @@ t([[Allows you to create therapeutic tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles thérapeutiques de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Chemistry", "Chimie", "talent name")
 t([[Allows you to create chemical tinkers of level %d.
@@ -4965,7 +4965,7 @@ t([[Allows you to create chemical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles chimiques de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Explosives", "Explosifs", "talent name")
 t([[Allows you to create explosive tinkers of level %d.
@@ -4973,7 +4973,7 @@ t([[Allows you to create explosive tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles explosives de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Steam Power", "Puissance de Vapeur", "talent name")
 t("Increases the efficiency of all steamtech you operate, granting %d steampower.", "Augmente l'efficacité de toutes les vapotechs que vous utilisez, accordant %d Puissance de Vapeur.", "tformat")
@@ -4986,7 +4986,7 @@ t([[You mount a grenade launcher on your steamgun that launches high explosive r
 		This talent also reinforces the armor of you and your minions to give you immunity to your own grenades.
 		You can only fire a single grenade once every 9 turns.]], [[Vous montez un lance-grenades sur votre pistolet à vapeur, qui tire des munitions hautement explosives. Chaque fois que vous effectuez une attaque de base avec votre pistolet à vapeur ou une arme lourde, vous tirez une grenade sur la cible qui explose pour %d%% dégâts de pistolet à vapeur dans un rayon de %d.
 		Ce talent renforce également votre armure et celle de vos serviteurs, vous rendant immunisé à vos propres grenades.
-		Vous ne pouvez tirer qu'une seule grenade toutes les 9 tours.]], "tformat")
+		Vous ne pouvez tirer qu'une seule grenade tous les 9 tours.]], "tformat")
 t("Reactive Armor", "Armure Réactive", "talent name")
 t([[You line your armor with explosive plating that detonates when struck. On taking a melee or ranged hit that deals more than 8%% of your maximum life a plate detonates, reducing the damage taken by %d%% and triggering a basic grenade attack in a radius %d cone projected at the target dealing %d%% of its usual damage.
 		This cannot trigger more than once per turn.
@@ -4994,7 +4994,7 @@ t([[You line your armor with explosive plating that detonates when struck. On ta
 		You have up to 3 plates at a time, and regain one every %d turns.]], [[Vous doublez votre armure d'un blindage explosif qui détone lorsqu'il est frappé. Lorsque vous subissez un coup au corps à corps ou à distance infligeant plus de 8%% de votre vie maximale, une plaque détone, réduisant les dégâts subis de %d%% et déclenchant une attaque de grenade de base dans un cône de rayon %d projeté sur la cible, infligeant %d%% de ses dégâts habituels.
 		Cet effet ne peut se déclencher plus d'une fois par tour.
 		Bloquer une attaque avec votre bouclier déclenche également ces dégâts de représailles, s'ils ne se sont pas déjà déclenchés ce tour-ci.
-		Vous disposez d'un maximum de 3 plaques à la fois, et en récupérez une toutes les %d tours.]], "tformat")
+		Vous disposez d'un maximum de 3 plaques à la fois, et en récupérez une tous les %d tours.]], "tformat")
 t("Sapper", "Sapeur", "talent name")
 t([[You load advanced grenades into your launcher.
 	Incendiary Grenade: Deals fire damage over 3 turns, increasing damage taken by %d%%.
@@ -5002,9 +5002,9 @@ t([[You load advanced grenades into your launcher.
 	Shock Grenade: Deals lightning damage and shocks targets for %d turns, reducing stun and pin resistance by 50%%.
 	In addition, your turrets now explode when destroyed, dealing %0.2f physical damage to enemies in radius 3.
 	You can only choose a single type of grenade at a time.]], [[Vous chargez des grenades avancées dans votre lance-grenades.
-	Grenade Incendiaire : Inflige des dégâts de feu sur 3 tours, augmentant les dégâts subis de %d%%.
-	Grenade Chimique : Inflige des dégâts d'acide et ralentit les cibles de %d%% pendant 3 tours.
-	Grenade de Choc : Inflige des dégâts de foudre et électrocute les cibles pendant %d tours, réduisant de 50%% leur résistance à l'assommement et à l'immobilisation.
+	Grenade Incendiaire : Inflige des dégâts de feu sur 3 tours, augmentant les dégâts subis de %d%%.
+	Grenade Chimique : Inflige des dégâts d'acide et ralentit les cibles de %d%% pendant 3 tours.
+	Grenade de Choc : Inflige des dégâts de foudre et électrocute les cibles pendant %d tours, réduisant de 50%% leur résistance à l'assommement et à l'immobilisation.
 	De plus, vos tourelles explosent désormais lorsqu'elles sont détruites, infligeant %0.2f dégâts physiques aux ennemis dans un rayon de 3.
 	Vous ne pouvez choisir qu'un seul type de grenade à la fois.]], "tformat")
 t("Barrage", "Barrage de Grenades", "talent name")
@@ -5056,7 +5056,7 @@ t([[Using small steam motors to enhance your movements, you are able to slip pas
 t("Agile Gunner", "Tireur Agile", "talent name")
 t([[The thrill of the hunt invigorates you. For each foe in radius %d around you, you gain 20%% movement speed (up to %d%%).
 		Current bonus: %d%%.]], [[Le frisson de la chasse vous revigore. Pour chaque ennemi dans un rayon de %d autour de vous, vous gagnez 20%% de vitesse de déplacement (jusqu'à %d%%).
-		Bonus actuel : %d%%.]], "tformat")
+		Bonus actuel : %d%%.]], "tformat")
 t("Awesome Toss", "Lancer Spectaculaire", "talent name")
 t("You require two steamguns for this talent.", "Vous devez posséder deux pistolets à vapeur pour utiliser ce talent.", "logPlayer")
 t([[In an awesome feat of agility and technological prowess, you toss both of your steamguns in the air, causing them to spin madly for 3 turns.
@@ -5080,7 +5080,7 @@ t([[You open all steam valves at once, releasing a radius %d wave of superheated
 		If you had at least 35 steam, the vapours will be so hot that they can burn sensory organs, blinding affected creatures for %d turns.
 		The effects scale with your current steam value; at 1 steam they are only 15%% as effective as at 50 or more (current factor %d%%).]], [[Vous ouvrez toutes vos valves à vapeur en même temps, libérant autour de vous une onde de vapeur surchauffée d'un rayon de %d, infligeant %0.2f dégâts de feu (mais ne pouvant jamais être un coup critique).
 		Si vous aviez au moins 35 de vapeur, les vapeurs seront si chaudes qu'elles pourront brûler les organes sensoriels, aveuglant les créatures affectées pendant %d tour(s).
-		Les effets évoluent avec votre valeur de vapeur actuelle ; à 1 de vapeur, ils ne sont efficaces qu'à 15%% par rapport à 50 ou plus (facteur actuel : %d%%).]], "tformat")
+		Les effets évoluent avec votre valeur de vapeur actuelle ; à 1 de vapeur, ils ne sont efficaces qu'à 15%% par rapport à 50 ou plus (facteur actuel : %d%%).]], "tformat")
 t([[Your knowledge of physical laws allows you to use and improve equipment in ways their creators never dreamed.
 		Increases all stats, saves, armour, and defense bonuses by %d%% on equipment that is crafted by a master or powered by steamtech.]], [[Votre connaissance des lois physiques vous permet d'utiliser et d'améliorer l'équipement d'une manière dont leurs créateurs n'auraient jamais rêvé.
 		Augmente tous les bonus de caractéristiques, de sauvegardes, d'armure et de défense de %d%% sur l'équipement fabriqué par un maître ou alimenté par la vapotech.]], "tformat")
@@ -5090,7 +5090,7 @@ t([[Using a huge amount of steam, you temporarily supercharge your tinkers and o
 		Pendant %d tours, vous gagnez %d Puissance de Vapeur et %d%% de chance de critique vapotech.]], "tformat")
 t("Last Engineer Standing", "Dernier Ingénieur Debout", "talent name")
 t([[Sometimes, being a master tinker requires taking risks; yours are more calculated than others.
-		Gain %d cunning, %d physical save, %d%% resistance to self-inflicted damage, and %d%% chance to avoid being critically hit.]], [[Être un maître bricoleur exige parfois de prendre des risques ; les vôtres sont plus calculés que ceux des autres.
+		Gain %d cunning, %d physical save, %d%% resistance to self-inflicted damage, and %d%% chance to avoid being critically hit.]], [[Être un maître bricoleur exige parfois de prendre des risques ; les vôtres sont plus calculés que ceux des autres.
 		Gagnez %d Ruse, %d sauvegarde physique, %d%% de résistance aux dégâts auto-infligés, et %d%% de chance d'éviter les coups critiques.]], "tformat")
 -- texte non traduit
 --[==[
@@ -5107,7 +5107,7 @@ t([[You add a portable furnace to your steam generators.
 		#{italic}#Burninate all with awesome Steam power!#{normal}#
 		]], [[Vous ajoutez un fourneau portable à vos générateurs de vapeur.
 		Tant qu'il est actif, vos dégâts de feu et physiques augmentent de %d%% et votre pénétration de résistance au feu et physique de %d%%.
-		#{italic}#Embrasez tout grâce à l'incroyable puissance de la Vapeur !#{normal}#]], "tformat")
+		#{italic}#Embrasez tout grâce à l'incroyable puissance de la Vapeur !#{normal}#]], "tformat")
 t("Molten Metal", "Métal en Fusion", "talent name")
 t([[While Furnace is on your armour is so hot from the furnace it dissipates parts of all energy based attacks against you.
 		All non physical, non mind damage is reduced by %d (current %d).
@@ -5118,7 +5118,7 @@ t([[While Furnace is on your armour is so hot from the furnace it dissipates par
 		Tous les dégâts non physiques et non mentaux sont réduits de %d (actuellement %d).
 		Chaque tour où cela se produit, vous gagnez un point de fusion (jusqu'à 10), diminuant l'efficacité de la réduction de 25%%.
 		Les points de fusion sont retirés lorsque vous courez ou vous reposez.
-		#{italic}#Métal liquide brûlant, quel plaisir !#{normal}#]], "tformat")
+		#{italic}#Métal liquide brûlant, quel plaisir !#{normal}#]], "tformat")
 t("Furnace Vent", "Évent du Fourneau", "talent name")
 t([[Open the vents on your furnace, creating a conic blast dealing up to %0.2f fire damage at 10 molten points (currently %0.2f).
 		All molten points are consumed.
@@ -5127,7 +5127,7 @@ t([[Open the vents on your furnace, creating a conic blast dealing up to %0.2f f
 		]], [[Ouvrez les évents de votre fourneau, créant une explosion conique infligeant jusqu'à %0.2f dégâts de feu à 10 points de fusion (actuellement %0.2f).
 		Tous les points de fusion sont consommés.
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.
-		#{italic}#Soyez purifiés par le feu !#{normal}#]], "tformat")
+		#{italic}#Soyez purifiés par le feu !#{normal}#]], "tformat")
 t("Melting Point", "Point de Fusion", "talent name")
 t([[When you reach 10 molten points your armour overheats, reaching temperatures so high that they cauterize up to %d detrimental physical effects on you.
 		A special medical injector injects you with a fire immunity serum at that precise moment to make you immune to the burning effect.
@@ -5138,7 +5138,7 @@ t([[When you reach 10 molten points your armour overheats, reaching temperatures
 		Un injecteur médical spécial vous injecte à cet instant précis un sérum d'immunité au feu, vous rendant immunisé à l'effet de brûlure.
 		Lorsque cela se produit, tous les points de fusion sont consommés et déclenchent un Évent du Fourneau sur la créature qui a provoqué le dernier point de fusion.
 		Cet effet draine 15 de vapeur lorsqu'il se déclenche, et ne se déclenchera pas si le niveau de vapeur est trop bas.
-		#{italic}#Ce n'est qu'une brûlure superficielle !#{normal}#]], "tformat")
+		#{italic}#Ce n'est qu'une brûlure superficielle !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/gadgets.lua"
@@ -5160,10 +5160,10 @@ t("#STEEL_BLUE#(%d exoskeleton)#LAST#", "#STEEL_BLUE#(%d exosquelette)#LAST#", "
 t([[Current exoskeleton life: %d/%d
 		You craft a set of steam powered armor that fits over your regular armor, enhancing your defense. The armor has %d life, and 50%% of all damage taken is redirected to it.
 		Your powered armour repairs 5%% of it’s maximum life each turn, and each time you spend steam it will be repaired for %d%% of the steam cost.
-		The armor's maximum life will increase with your Steampower.]], [[Vie actuelle de l'exosquelette : %d/%d
+		The armor's maximum life will increase with your Steampower.]], [[Vie actuelle de l'exosquelette : %d/%d
 		Vous fabriquez une armure alimentée à la vapeur qui se pose par-dessus votre armure habituelle, renforçant votre défense. L'armure possède %d de vie, et 50%% de tous les dégâts subis lui sont redirigés.
 		Votre armure motorisée répare 5%% de sa vie maximale par tour, et chaque fois que vous dépensez de la vapeur, elle est réparée d'un montant égal à %d%% du coût en vapeur.
-		La vie maximale de l'armure est proportionnel à votre Puissance de Vapeur.]], "tformat")
+		La vie maximale de l'armure est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 t("Hypervision Goggles", "Lunettes Hypervision", "talent name")
 t([[Enhance your vision for %d turns, giving you vision of all targets in range %d, even through walls. While the goggles are active you also spot flaws in your opponent's defenses, increasing your resistance penetration by %d%%.
 In addition, the goggles passively increase your stealth, invisibility and trap detection by %d.]], [[Améliorez votre vision pendant %d tours, vous donnant une vue sur toutes les cibles à portée %d, même à travers les murs. Tant que les lunettes sont actives, vous repérez également les failles dans les défenses de vos adversaires, augmentant votre pénétration de résistance de %d%%.
@@ -5186,12 +5186,12 @@ t([[Increases weapon damage by %d%% and Physical Power by 30 when using steamgun
 		Augmente également votre taux de rechargement de %d.]], "tformat")
 t("Double Shots", "Tirs Doubles", "talent name")
 t("You require a steamgun for this talent.", "Vous devez posséder un pistolet à vapeur pour utiliser ce talent.", "logPlayer")
-t("%s resists!", "%s résiste !", "logSeen")
+t("%s resists!", "%s résiste !", "logSeen")
 t([[In an overpowering display of marksmanship, you fire your steamgun(s) twice in rapid succession.
 Each shot (targeted separately) deals %d%% damage and stuns its target for %d turns.
 		The stun chance increases with your Steampower.]], [[Dans une démonstration écrasante d'adresse au tir, vous tirez avec votre/vos pistolet(s) à vapeur deux fois en succession rapide.
 Chaque tir (visé séparément) inflige %d%% dégâts et assomme sa cible pendant %d tour(s).
-		La chance d'assommer est proportionnel à votre Puissance de Vapeur.]], "tformat")
+		La chance d'assommer est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 t("Uncanny Reload", "Rechargement Insolite", "talent name")
 t([[You focus on managing your steamgun ammo for %d turns.
 		While the effect lasts your attacks do not consume shots.]], [[Vous vous concentrez sur la gestion de vos munitions de pistolet à vapeur pendant %d tour(s).
@@ -5209,7 +5209,7 @@ t([[You fire a special, electrically charged shot with your steamgun(s) at a spo
 section "tome-orcs/data/talents/steam/gunslinging.lua"
 
 t("Strafe", "Tir en Mouvement", "talent name")
-t("@Source@ strafes with @hisher@ steamguns!", "@Source@ tire en mouvement avec @hisher@ pistolets à vapeur !", "_t")
+t("@Source@ strafes with @hisher@ steamguns!", "@Source@ tire en mouvement avec ses pistolets à vapeur !", "_t")
 t("You must dual wield steamguns for this talent.", "Vous devez manier deux pistolets à vapeur simultanément pour ce talent.", "logPlayer")
 t([[You have learned to fire while moving.
 		In one motion, you fire your double steamguns (100%% weapon damage, 1 tile range penalty) and may then move to an adjacent tile (unless pinned to the ground or immobilized).
@@ -5226,7 +5226,7 @@ t([[You deliberately fire a missing shot at a target, startling it for 3 turns.
 		The next shot that hits the startled creature will deal %d%% more damage.]], [[Vous tirez délibérément un coup manqué sur une cible, la surprenant pendant 3 tours.
 		Si la cible échoue sa sauvegarde mentale, elle recule instinctivement de deux pas.
 		Le prochain tir qui touche la créature surprise infligera %d%% dégâts supplémentaires.]], "tformat")
-t("#Source# fires a retaliatory shot at #Target#!", "#Source# tire un coup de représailles sur #Target# !", "logCombat")
+t("#Source# fires a retaliatory shot at #Target#!", "#Source# tire un coup de représailles sur #Target# !", "logCombat")
 t("Evasive Shots", "Tirs Évasifs", "talent name")
 t([[Using small engines to augment your reflexes you are able to automatically fire retaliatory shots at your foes doing %d%% weapon damage.
 		Retaliation shots are fired when you evade/are missed by a melee or ranged attack.
@@ -5254,16 +5254,16 @@ t([[You gain the ability to equip one of 3 heavy weapons listed below, temporari
 		
 		The damage dealt by your Heavy Weapons is based off your currently equipped ammunition, and are treated as Steamguns for the purposes of weapon mastery talents and other effects.
 		Firing your Steamgun will immediately unequip your heavy weapon.		
-		]], [[Vous gagnez la capacité d'équiper l'une des 3 armes lourdes listées ci-dessous, vous accordant temporairement une attaque spéciale. Les armes lourdes sont bien plus puissantes qu'un pistolet à vapeur, mais nécessitent des munitions lourdes pour tirer. Vous pouvez stocker jusqu'à %d munitions à la fois, et en régénérez 1 toutes les 3 tours tant qu'une arme lourde n'est pas équipée.
+		]], [[Vous gagnez la capacité d'équiper l'une des 3 armes lourdes listées ci-dessous, vous accordant temporairement une attaque spéciale. Les armes lourdes sont bien plus puissantes qu'un pistolet à vapeur, mais nécessitent des munitions lourdes pour tirer. Vous pouvez stocker jusqu'à %d munitions à la fois, et en régénérez 1 tous les 3 tours tant qu'une arme lourde n'est pas équipée.
 		
-		#AQUAMARINE#Lance-Flammes#LAST# : Un dispositif incendiaire qui projette des jets de flammes liquides sur vos ennemis. Inflige %d%% dégâts de feu de pistolet à vapeur sur 3 tours à ceux se trouvant dans un rayon de 5. Le lance-flammes ignore l'armure, touche toujours, et compte comme un tir de pistolet à vapeur pour les effets de toucher.
+		#AQUAMARINE#Lance-Flammes#LAST# : Un dispositif incendiaire qui projette des jets de flammes liquides sur vos ennemis. Inflige %d%% dégâts de feu de pistolet à vapeur sur 3 tours à ceux se trouvant dans un rayon de 5. Le lance-flammes ignore l'armure, touche toujours, et compte comme un tir de pistolet à vapeur pour les effets de toucher.
 		
-		#AQUAMARINE#Bâton de Choc#LAST# : Une matraque chargée électriquement, maniée au corps à corps. Inflige %d%% dégâts de foudre aux ennemis dans un arc frontal, tout en réduisant les dégâts qu'ils infligent de %d%% pendant 3 tours. Ceci compte comme une attaque de corps à corps mais déclenche les effets de toucher des munitions. Toutes les attaques au Bâton de Choc effectuent également une attaque de bouclier infligeant les mêmes dégâts de foudre. Vous pouvez charger jusqu'à la portée de votre pistolet à vapeur pour attaquer avec le Bâton de Choc.
+		#AQUAMARINE#Bâton de Choc#LAST# : Une matraque chargée électriquement, maniée au corps à corps. Inflige %d%% dégâts de foudre aux ennemis dans un arc frontal, tout en réduisant les dégâts qu'ils infligent de %d%% pendant 3 tours. Ceci compte comme une attaque de corps à corps mais déclenche les effets de toucher des munitions. Toutes les attaques au Bâton de Choc effectuent également une attaque de bouclier infligeant les mêmes dégâts de foudre. Vous pouvez charger jusqu'à la portée de votre pistolet à vapeur pour attaquer avec le Bâton de Choc.
 		
-		#AQUAMARINE#Fusil à Boulons#LAST# : Un pistolet à vapeur à canons multiples qui tire d'efficaces boulons chargées de produits chimiques. Tire deux fois pour %d%% dégâts d'acide de pistolet à vapeur et génère %d de vapeur par coup touché.
+		#AQUAMARINE#Pistolet à Boulons#LAST# : Un pistolet à vapeur à canons multiples qui tire d'efficaces boulons chargés de produits chimiques. Tire deux fois pour %d%% dégâts d'acide de pistolet à vapeur et génère %d de vapeur par coup touché.
 		
 		Les dégâts infligés par vos Armes Lourdes dépendent des munitions actuellement équipées, et elles sont traitées comme des Pistolets à Vapeur pour les besoins des talents de maîtrise d'armes et autres effets.
-		Tirer avec votre Pistolet à Vapeur déséquipera immédiatement votre arme lourde.		
+		Tirer avec votre Pistolet à Vapeur déséquipera immédiatement votre arme lourde.	
 		]], "tformat")
 t("Flamethrower", "Lance-Flammes", "talent name")
 t("You require a steamgun for this talent.", "Vous devez posséder un pistolet à vapeur pour utiliser ce talent.", "logPlayer")
@@ -5298,31 +5298,31 @@ t([[Sweep your shockstaff, striking all enemies in a frontal arc for %d%% weapon
 		While active this replaces your normal melee attack.]], [[Balayez avec votre bâton de choc, frappant tous les ennemis dans un arc frontal pour %d%% dégâts d'arme sous forme de dégâts de foudre et réduisant leurs dégâts infligés de %d%% pendant 3 tours.
 		Si vous possédez un bouclier, vous les frapperez également avec.
 		Tant qu'il est actif, ceci remplace votre attaque de corps à corps normale.]], "tformat")
-t("Boltgun", "Fusil à Boulons", "talent name")
-t("You require heavy ammunition to fire your boltgun.", "Vous devez posséder des munitions lourdes pour tirer avec votre fusil à boulons.", "logPlayer")
+t("Boltgun", "Pistolet à Boulons", "talent name")
+t("You require heavy ammunition to fire your boltgun.", "Vous devez posséder des munitions lourdes pour tirer avec votre pistolet à boulons.", "logPlayer")
 t([[You replace your steamgun and attack with a multi-barreled bolt launcher, firing deadly chemical-infused flechettes.
 		
-		Each attack fires twice for %d%% weapon damage as acid and generates %d steam per hit.]], [[Vous remplacez votre pistolet à vapeur par un lanceur à canons multiples, tirant de mortelles boulons chargées de produits chimiques.
+		Each attack fires twice for %d%% weapon damage as acid and generates %d steam per hit.]], [[Vous remplacez votre pistolet à vapeur par un lanceur à canons multiples, tirant de mortels boulons chargés de produits chimiques.
 		
 		Chaque attaque tire deux fois pour %d%% dégâts d'arme sous forme de dégâts d'acide et génère %d vapeur par coup touché.]], "tformat")
 t("Flechette Burst", "Rafale de Boulons", "talent name")
-t("%s resists the disarm!", "%s résiste au désarmement !", "logSeen")
+t("%s resists the disarm!", "%s résiste au désarmement !", "logSeen")
 t("Fire two chemical flechettes, dealing %d%% weapon damage as acid and generating %d steam per hit.", "Tirez deux boulons chimiques, infligeant %d%% dégâts d'arme sous forme de dégâts d'acide et générant %d vapeur par coup touché.", "tformat")
 t("Heavy Weapon Expertise", "Expertise en Armes Lourdes", "talent name")
 t("You require heavy ammunition and a heavy weapon to use this talent.", "Vous devez posséder des munitions lourdes et une arme lourde pour utiliser ce talent.", "logPlayer")
-t("%s resists the stunning blow!", "%s résiste au coup assommant !", "logSeen")
-t("%s resists the stunning shock!", "%s résiste au choc assommant !", "logSeen")
+t("%s resists the stunning blow!", "%s résiste au coup assommant !", "logSeen")
+t("%s resists the stunning shock!", "%s résiste au choc assommant !", "logSeen")
 t([[Your advanced training unlocks specialised techniques, triggering an effect based on your current heavy weapon at the cost of 1 heavy weapon ammunition.
 #AQUAMARINE#Flamethrower#LAST#: Sweep your flamethrower across the ground, dealing %d%% steamgun damage as fire and raising a length 7 wall of fire for 5 turns. Those inside the wall take %0.2f fire damage and have their fire resistance reduced by %d%% for 2 turns.
 #AQUAMARINE#Shockstaff#LAST#: Slam your staff into the target, creating a radius 3 shockwave that deals %d%% shockstaff damage as lightning and stuns those within for %d turns.
 #AQUAMARINE#Boltgun#LAST#: Fire %d boltgun shots dealing %d%% steamgun damage as acid and disarming the target for 5 turns.
 The damage dealt by the fire wall and the chance to apply effects will increase with your Steampower.]], [[Votre entraînement avancé débloque des techniques spécialisées, déclenchant un effet selon votre arme lourde actuelle au coût de 1 munition d'arme lourde.
 
-#AQUAMARINE#Lance-Flammes#LAST# : Balayez le sol avec votre lance-flammes, infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts de feu et érigeant un mur de feu de 7 de long pendant 5 tours. Ceux qui se trouvent à l'intérieur du mur subissent %0.2f dégâts de feu et voient leur résistance au feu réduite de %d%% pendant 2 tours.
+#AQUAMARINE#Lance-Flammes#LAST# : Balayez le sol avec votre lance-flammes, infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts de feu et érigeant un mur de feu de 7 de long pendant 5 tours. Ceux qui se trouvent à l'intérieur du mur subissent %0.2f dégâts de feu et voient leur résistance au feu réduite de %d%% pendant 2 tours.
 
-#AQUAMARINE#Bâton de Choc#LAST# : Frappez le sol avec votre bâton sur la cible, créant une onde de choc de rayon 3 qui inflige %d%% dégâts de bâton de choc sous forme de dégâts de foudre et assomme ceux qui s'y trouvent pendant %d tours.
+#AQUAMARINE#Bâton de Choc#LAST# : Frappez le sol avec votre bâton sur la cible, créant une onde de choc de rayon 3 qui inflige %d%% dégâts de bâton de choc sous forme de dégâts de foudre et assomme ceux qui s'y trouvent pendant %d tours.
 
-#AQUAMARINE#Fusil à Boulons#LAST# : Tirez %d coups de fusil à boulons infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts d'acide et désarmant la cible pendant 5 tours.
+#AQUAMARINE#Pistolet à Boulons#LAST# : Tirez %d coups de pistolet à boulons infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts d'acide et désarmant la cible pendant 5 tours.
 Les dégâts infligés par le mur de feu et la chance d'appliquer les effets sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Automated Defenses", "Défenses Automatisées", "talent name")
 t([[You augment your shield with your heavy weapon technology, causing an effect when you Block with a heavy weapon equipped.
@@ -5332,27 +5332,27 @@ t([[You augment your shield with your heavy weapon technology, causing an effect
 These attacks will not trigger Counterstrike.
 The chance to silence will increase with your Steampower.]], [[Vous augmentez votre bouclier avec votre technologie d'arme lourde, provoquant un effet lorsque vous Bloquez avec une arme lourde équipée.
 
-#AQUAMARINE#Lance-Flammes#LAST# : Libère une fumée suffocante et brûlante dans une zone de même rayon que votre lance-flammes. Les ennemis pris dans la zone subissent %d%% dégâts de bouclier sous forme de dégâts de feu et sont réduits au silence pendant %d tours.
+#AQUAMARINE#Lance-Flammes#LAST# : Libère une fumée suffocante et brûlante dans une zone de même rayon que votre lance-flammes. Les ennemis pris dans la zone subissent %d%% dégâts de bouclier sous forme de dégâts de feu et sont réduits au silence pendant %d tours.
 
-#AQUAMARINE#Bâton de Choc#LAST# : Enveloppez votre bouclier de foudre et attaquez tous les ennemis dans un rayon de 3, infligeant %d%% dégâts de bouclier sous forme de dégâts de foudre et gagnant une barrière absorbant une quantité de dégâts égale à 100%% des dégâts les plus élevés infligés, pendant 6 tours.
+#AQUAMARINE#Bâton de Choc#LAST# : Enveloppez votre bouclier de foudre et attaquez tous les ennemis dans un rayon de 3, infligeant %d%% dégâts de bouclier sous forme de dégâts de foudre et gagnant une barrière absorbant une quantité de dégâts égale à 100%% des dégâts les plus élevés infligés, pendant 6 tours.
 
-#AQUAMARINE#Fusil à Boulons#LAST# : Tirez une rafale de boulons depuis votre bouclier sur tous les ennemis dans un rayon de 7, infligeant %d%% dégâts de bouclier sous forme de dégâts d'acide. %d boulons restent plantées dans chaque cible pendant 6 tours, et lorsqu'elle est touchée par une attaque de corps à corps ou à distance, une boulon détone et cause des dégâts d'acide égaux à 50%% des dégâts de bouclier infligés.
+#AQUAMARINE#Pistolet à Boulons#LAST# : Tirez une rafale de boulons depuis votre bouclier sur tous les ennemis dans un rayon de 7, infligeant %d%% dégâts de bouclier sous forme de dégâts d'acide. %d boulons restent plantés dans chaque cible pendant 6 tours, et lorsqu'elle est touchée par une attaque de corps à corps ou à distance, un boulon détone et cause des dégâts d'acide égaux à 50%% des dégâts de bouclier infligés.
 
 Ces attaques ne déclenchent pas de Contre-Attaque.
-La chance de réduire au silence est proportionnel à votre Puissance de Vapeur.]], "tformat")
+La chance de réduire au silence est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 t("Safety Override", "Dépassement de Sécurité", "talent name")
-t("%s resists the stun!", "%s résiste à l'assommement !", "logSeen")
-t("%s slams into something solid, emitting a pulse of stunning lightning!", "%s percute quelque chose de solide, émettant une impulsion de foudre assommante !", "logSeen")
+t("%s resists the stun!", "%s résiste à l'assommement !", "logSeen")
+t("%s slams into something solid, emitting a pulse of stunning lightning!", "%s percute quelque chose de solide, émettant une impulsion de foudre assommante !", "logSeen")
 t([[Push your heavy weapon beyond its normal limits to trigger a powerful effect. This will immediately disable your heavy weapon and expends all remaining ammunition.
 #AQUAMARINE#Flamethrower#LAST#: Detonate your fuel tanks, creating a radius 4 explosion that launches you to a chosen tile in range %d. Enemies caught within the explosion take %0.2f fire damage, and further fire damage equal to %d%% of their current burning damage from the volatile fuel.
 #AQUAMARINE#Shockstaff#LAST#: Drive your staff into the ground, discharging all remaining power to deal %d%% shockstaff damage as lightning in radius %d. Those struck will be knocked back %d tiles, and if they strike a wall they will emit a static pulse dealing %0.2f lightning damage in radius 1 and stunning them for 5 turns.
 #AQUAMARINE#Boltgun#LAST#: Overcharge your boltgun, firing a single deadly bolt dealing %d%% steamgun damage as acid in a piercing line. For each negative physical, magical, or mental effect on the target, they take an additional %d%% damage (to a maximum of %d%%) and the duration of each negative effect is increased by %d turns.]], [[Poussez votre arme lourde au-delà de ses limites normales pour déclencher un puissant effet. Cela désactivera immédiatement votre arme lourde et épuisera toutes les munitions restantes.
 
-#AQUAMARINE#Lance-Flammes#LAST# : Faites détoner vos réservoirs de carburant, créant une explosion de rayon 4 qui vous propulse vers une case choisie à portée %d. Les ennemis pris dans l'explosion subissent %0.2f dégâts de feu, ainsi que des dégâts de feu supplémentaires égaux à %d%% de leurs dégâts de combustion actuels dus au carburant volatile.
+#AQUAMARINE#Lance-Flammes#LAST# : Faites détoner vos réservoirs de carburant, créant une explosion de rayon 4 qui vous propulse vers une case choisie à portée %d. Les ennemis pris dans l'explosion subissent %0.2f dégâts de feu, ainsi que des dégâts de feu supplémentaires égaux à %d%% de leurs dégâts de combustion actuels dus au carburant volatile.
 
-#AQUAMARINE#Bâton de Choc#LAST# : Plantez votre bâton dans le sol, déchargeant toute la puissance restante pour infliger %d%% dégâts de bâton de choc sous forme de dégâts de foudre dans un rayon de %d. Ceux qui sont frappés sont repoussés de %d cases, et s'ils percutent un mur, ils émettent une impulsion statique infligeant %0.2f dégâts de foudre dans un rayon de 1 et les assommant pendant 5 tours.
+#AQUAMARINE#Bâton de Choc#LAST# : Plantez votre bâton dans le sol, déchargeant toute la puissance restante pour infliger %d%% dégâts de bâton de choc sous forme de dégâts de foudre dans un rayon de %d. Ceux qui sont frappés sont repoussés de %d cases, et s'ils percutent un mur, ils émettent une impulsion statique infligeant %0.2f dégâts de foudre dans un rayon de 1 et les assommant pendant 5 tours.
 
-#AQUAMARINE#Fusil à Boulons#LAST# : Surchargez votre fusil à boulons, tirant un unique projectile mortel infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts d'acide en ligne perforante. Pour chaque effet physique, magique ou mental négatif présent sur la cible, elle subit %d%% dégâts supplémentaires (jusqu'à un maximum de %d%%) et la durée de chaque effet négatif est augmentée de %d tours.]], "tformat")
+#AQUAMARINE#Pistolet à Boulons#LAST# : Surchargez votre pistolet à boulons, tirant un unique projectile mortel infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts d'acide en ligne perforante. Pour chaque effet physique, magique ou mental négatif présent sur la cible, elle subit %d%% dégâts supplémentaires (jusqu'à un maximum de %d%%) et la durée de chaque effet négatif est augmentée de %d tours.]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/inscriptions.lua"
@@ -5360,16 +5360,16 @@ section "tome-orcs/data/talents/steam/inscriptions.lua"
 t("\
 Its effects scale with your %s stat.", "\
 Ses effets sont proportionnels à votre attribut %s.", "tformat")
-t("Implant: Steam Generator", "Implant : Générateur de Vapeur", "talent name")
+t("Implant: Steam Generator", "Implant : Générateur de Vapeur", "talent name")
 t([[Steam generator that permanently creates %0.1f steam per turn.
 		Can be activated for an instant burst of %d steam.]], [[Générateur de vapeur qui produit en permanence %0.1f de vapeur par tour.
 		Peut être activé pour une décharge instantanée de %d de vapeur.]], "tformat")
-t("steam %d", "vapeur : %d", "tformat")
-t("Implant: Medical Injector", "Implant : Injecteur Médical", "talent name")
+t("steam %d", "vapeur : %d", "tformat")
+t("Implant: Medical Injector", "Implant : Injecteur Médical", "talent name")
 t("#LIGHT_BLUE#Medical injector selected to be used first by salves.", "#LIGHT_BLUE#Injecteur médical sélectionné pour être utilisé en priorité par les onguents.", "saySimple")
 t("This medical injector will now be used first if available when using medical salves.", "Cet injecteur médical sera désormais utilisé en priorité, si disponible, lors de l'utilisation d'onguents médicaux.", "logPlayer")
 t("Medical injector allows using therapeutics with %d%% efficiency and cooldown mod of %d%%.", "L'injecteur médical permet d'utiliser des soins thérapeutiques avec %d%% d'efficacité et un modificateur de recharge de %d%%.", "tformat")
-t("efficiency %d%% / cooldown %d%%", "efficacité : %d%% / recharge : %d%%", "tformat")
+t("efficiency %d%% / cooldown %d%%", "efficacité : %d%% / recharge : %d%%", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/magnetism.lua"
@@ -5416,12 +5416,12 @@ t([[The mecharachnid self-destructs, destroying itself and generating a blast of
 		This spell is only usable when the mecharachnid's master is dead.]], [[Le mécarachnide s'autodétruit, se détruisant lui-même et générant une explosion de feu dans un rayon de %d, infligeant %0.2f dégâts de feu.
 		Ce sort n'est utilisable que lorsque le maître du mécarachnide est mort.]], "tformat")
 t("A heavily armored mechachnical spider, armed to the teeth with advanced weaponry.", "Une araignée mécanique lourdement blindée, armée jusqu'aux dents d'un armement avancé.", "_t")
-t("Your mecharachnid is out of sight; you cannot establish direct control.", "Votre mécarachnide est hors de vue ; vous ne pouvez pas établir de contrôle direct.", "logPlayer")
+t("Your mecharachnid is out of sight; you cannot establish direct control.", "Votre mécarachnide est hors de vue ; vous ne pouvez pas établir de contrôle direct.", "logPlayer")
 t("Mecharachnid", "Mécarachnide", "talent name")
 t("mecharachnid", "mécarachnide", "_t")
 t("%s (servant of %s)", "%s (serviteur de %s)", "tformat")
 t("mecharachnid (servant of %s)", "mécarachnide (serviteur de %s)", "tformat")
-t("Not enough space to invoke!", "Pas assez d'espace pour l'invocation !", "logPlayer")
+t("Not enough space to invoke!", "Pas assez d'espace pour l'invocation !", "logPlayer")
 t("Your mecharachnid is not dead.", "Votre mécarachnide n'est pas mort.", "logPlayer")
 t([[You build a mighty mechanical arachnid to assist you in combat. You can equip the mecharachnid with 2 steamguns, ammunition, and armor of your choice.
 If your mecharachnid is dead, this will resurrect it with %d%% of its maximum life. Your mecharachnid is automatically rebuilt at full life when combat ends.
@@ -5438,7 +5438,7 @@ t("Armament", "Armement", "_t")
 t("#LIGHT_RED#You must not be in combat to change the chassis.", "#LIGHT_RED#Vous ne devez pas être en combat pour changer de châssis.", "logPlayer")
 t("#LIGHT_RED#Your mecharachnid must not be in combat to change its chassis.", "#LIGHT_RED#Votre mécarachnide ne doit pas être en combat pour changer de châssis.", "logPlayer")
 t("#LIGHT_RED#Your mecharachnid is already in chassis %s.", "#LIGHT_RED#Votre mécarachnide possède déjà le châssis %s.", "logPlayer")
-t("Mecharachnid chassis changed to: #GOLD#%s", "Châssis du mécarachnide changé pour : #GOLD#%s", "logPlayer")
+t("Mecharachnid chassis changed to: #GOLD#%s", "Châssis du mécarachnide changé pour : #GOLD#%s", "logPlayer")
 t("You require your mecharachnid to be adjacent, and must be out of combat.", "Vous devez avoir votre mécarachnide à proximité, et être hors combat.", "logPlayer")
 t([[You craft a new chassis for your mecharachnid, allowing you to tailor it to different situations. Each chassis grants the mecharachnid a new talent category, the ability to attach a weapon to their tail, as well as granting them %d class talent points to spend in a new category based off their chassis.
 
@@ -5448,9 +5448,9 @@ t([[You craft a new chassis for your mecharachnid, allowing you to tailor it to 
 
 		Tail weapons do not attack by default, and are instead used for special talents.]], [[Vous fabriquez un nouveau châssis pour votre mécarachnide, vous permettant de l'adapter à différentes situations. Chaque châssis accorde au mécarachnide une nouvelle catégorie de talents, la capacité d'attacher une arme à sa queue, ainsi que %d points de talent de classe à dépenser dans une nouvelle catégorie basée sur son châssis.
 
-		Vous pouvez choisir parmi les 2 châssis ci-dessous en activant ce talent hors combat (châssis par défaut : Assaut)
-		- Assaut : Un châssis blindé axé sur le combat rapproché et la défense, spécialisé dans le maniement d'une scie à vapeur.
-		- Armement : Un châssis lourdement armé axé sur le combat à distance, spécialisé dans le maniement d'un pistolet à vapeur supplémentaire.
+		Vous pouvez choisir parmi les 2 châssis ci-dessous en activant ce talent hors combat (châssis par défaut : Assaut)
+		- Assaut : Un châssis blindé axé sur le combat rapproché et la défense, spécialisé dans le maniement d'une scie à vapeur.
+		- Armement : Un châssis lourdement armé axé sur le combat à distance, spécialisé dans le maniement d'un pistolet à vapeur supplémentaire.
 
 		Les armes de queue n'attaquent pas par défaut, et sont plutôt utilisées pour des talents spéciaux.]], "tformat")
 t("Mecharachnid Piloting", "Pilotage du Mécarachnide", "talent name")
@@ -5471,7 +5471,7 @@ t([[You rush to the target and strike with your tailsaw, dealing %d%% damage and
 t("Defensive Protocol", "Protocole Défensif", "talent name")
 t("Enhancements to your mecharachnid combat skill increases your melee and ranged evasion by %d%%, and causes you to automatically strike adjacent enemies with your tailsaw for %d%% damage each turn.", "Des améliorations de vos compétences de combat mécarachnides augmentent votre évasion au corps à corps et à distance de %d%%, et vous font frapper automatiquement les ennemis adjacents avec votre scie de queue pour %d%% dégâts par tour.", "tformat")
 t("Pincer Strike", "Frappe de Pince", "talent name")
-t("#Target# resists the pincer strike from #Source#!", "#Target# résiste à la frappe de pince de #Source# !", "logCombat")
+t("#Target# resists the pincer strike from #Source#!", "#Target# résiste à la frappe de pince de #Source# !", "logCombat")
 t("You strike the target with your tailsaw for %d%% damage. If this hits, you attempt to clamp them with your pincers for %d turns. This pins, reduces their attack, spell and mind speed by %d%%, and lets you make a free, unavoidable strike with your tailsaw against them each turn for %d%% damage. This ends if you move more than 1 tile from the target.", "Vous frappez la cible avec votre scie de queue pour %d%% dégâts. Si le coup touche, vous tentez de la serrer avec vos pinces pendant %d tours. Ceci l'immobilise, réduit sa vitesse d'attaque, de sort et mentale de %d%%, et vous permet de porter un coup gratuit et inévitable avec votre scie de queue contre elle par tour, pour %d%% dégâts. Cet effet prend fin si vous vous éloignez de plus d'une case de la cible.", "tformat")
 t("Automated Repair System", "Système de Réparation Automatisé", "talent name")
 t([[On falling below 0 life, you engage an automated repair mode. While in this mode you cannot act, but can survive below -%d life, heal for %0.1f life each turn and have all resistances increased by %d%%. This will last until you are destroyed or until you are fully healed.
@@ -5485,20 +5485,20 @@ t([[Fire a charged shot at the farthest target with your tail-mounted steamgun t
 t("Magnetic Accelerator", "Accélérateur Magnétique", "talent name")
 t("You must have an empty space to leap to.", "Vous devez disposer d'un espace vide vers lequel bondir.", "logPlayer")
 t([[Improved power output increases the speed of your projectiles by %d%%, critical damage by %d%%, and allows you to automatically reload each turn.
-		In addition, you can instantly activate this talent to gain a sudden burst of speed, moving to a tile in range %d.]], [[Une puissance de sortie améliorée augmente la vitesse de vos projectiles de %d%%, vos dégâts critiques de %d%%, et vous permet de recharger automatiquement chaque tour.
+		In addition, you can instantly activate this talent to gain a sudden burst of speed, moving to a tile in range %d.]], [[Une Puissance des Sortsie améliorée augmente la vitesse de vos projectiles de %d%%, vos dégâts critiques de %d%%, et vous permet de recharger automatiquement chaque tour.
 		De plus, vous pouvez activer instantanément ce talent pour obtenir une soudaine poussée de vitesse, vous déplaçant vers une case à portée %d.]], "tformat")
 t("Haywire Missiles", "Missiles Détraqués", "talent name")
 t("You require a steamgun for this talent.", "Vous devez posséder un pistolet à vapeur pour utiliser ce talent.", "logPlayer")
 t([[Fires a barrage of charged missiles from your tail-mounted steamgun at a radius %d area, dealing %d%% steamgun damage as lightning as well as dazing those within for 2 turns.
 		The daze chance increases with your Accuracy.]], [[Tire, depuis votre pistolet à vapeur monté sur la queue, une salve de missiles chargés dans une zone de rayon %d, infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts de foudre ainsi qu'étourdissant ceux qui s'y trouvent pendant 2 tours.
-		La chance d'étourdir est proportionnel à votre Précision.]], "tformat")
+		La chance d'étourdir est proportionnelle à votre Précision.]], "tformat")
 t("Advanced Targeting System", "Système de Ciblage Avancé", "talent name")
 t([[Enhancements to your targeting systems give all ranged attacks a %d%% chance to trigger an immediate shot from your tail-mounted steamgun for 100%% damage as lightning.
 		In addition, your physical and lightning resistance penetration is increased by %d%%.]], [[Des améliorations de vos systèmes de ciblage donnent à toutes les attaques à distance %d%% de chance de déclencher un tir immédiat depuis votre pistolet à vapeur monté sur la queue, pour 100%% de dégâts sous forme de dégâts de foudre.
 		De plus, votre pénétration de résistance physique et de foudre est augmentée de %d%%.]], "tformat")
 t("Tail Attachment", "Attache de Queue", "talent name")
 t("%s mounts %s to its tail.", "%s monte %s sur sa queue.", "logSeen")
-t("Attach which item?", "Attacher quel objet ?", "_t")
+t("Attach which item?", "Attacher quel objet ?", "_t")
 t("Attach the chosen weapon to your tail.", "Attache l'arme choisie à votre queue.", "_t")
 
 ------------------------------------------------
@@ -5534,26 +5534,26 @@ t("#LIGHT_BLUE#Medical Urgency Vest selected to be used first by salves.", "#LIG
 t("This medical injector will now be used first if available when using medical salves.", "Cet injecteur médical sera désormais utilisé en priorité, si disponible, lors de l'utilisation d'onguents médicaux.", "logPlayer")
 t("The medical urgency vest allows using therapeutics with %d%% efficiency and cooldown mod of %d%%.", "Le gilet d'urgence médicale permet d'utiliser des soins thérapeutiques avec %d%% d'efficacité et un modificateur de recharge de %d%%.", "tformat")
 t("Life Support", "Assistance Vitale", "talent name")
-t("#LIGHT_BLUE#Life Support Suit selected to be used first by salves.", "#LIGHT_BLUE#Combinaison d'Assistance Vitale sélectionné pour être utilisé en priorité avec les onguents.", "saySimple")
+t("#LIGHT_BLUE#Life Support Suit selected to be used first by salves.", "#LIGHT_BLUE#Combinaison d'Assistance Vitale sélectionnée pour être utilisé en priorité avec les onguents.", "saySimple")
 t("The life support suit allows using therapeutics with %d%% efficiency and cooldown mod of %d%%.", "La Combinaison d'Assistance Vitale permet d'utiliser des soins thérapeutiques avec %d%% d'efficacité et un modificateur de recharge de %d%%.", "tformat")
 t("Create Tinker", "Créer une Babiole", "talent name")
 t("Allows you to create tinkers.", "Vous permet de créer des babioles.", "_t")
-t("Weapon Automaton: One Handed", "Automate Armé : Une Main", "talent name")
-t("You cannot use %s without a one handed melee weapon in your inventory!", "Vous ne pouvez pas utiliser %s sans une arme de corps à corps à une main dans votre inventaire !", "logPlayer")
+t("Weapon Automaton: One Handed", "Automate Armé : Une Main", "talent name")
+t("You cannot use %s without a one handed melee weapon in your inventory!", "Vous ne pouvez pas utiliser %s sans une arme de corps à corps à une main dans votre inventaire !", "logPlayer")
 t("Select a weapon for your Automaton", "Sélectionnez une arme pour votre Automate", "_t")
-t("Weapon Automaton: %s", "Automate Armé : %s", "tformat")
+t("Weapon Automaton: %s", "Automate Armé : %s", "tformat")
 t("An Automaton wielding a chosen weapon.", "Un automate maniant une arme choisie.", "_t")
 t("#F53CBE#%s runs out of power.", "#F53CBE#%s manque d'énergie.", "logSeen")
 t("Summon", "Invocation", "_t")
 t([[Deploy a Weapon Automaton based on a selected one handed melee item.  The Automaton will wield the selected weapon and drop it when it times out or is destroyed.  Aside from the weapon selected, the Automaton will scale off Tinker talent levels, your own stats, and other things that will be described in this tooltip at some point.  
 		]], "Déploie un Automate Armé basé sur un objet de corps à corps à une main sélectionné. L'Automate maniera l'arme sélectionnée et la laissera tomber lorsqu'il expirera ou sera détruit. En dehors de l'arme sélectionnée, l'Automate évolue selon les niveaux de talent de Babiole, vos propres caractéristiques, et d'autres éléments qui seront décrits dans cette info-bulle à un moment donné.", "tformat")
 t("Hand Cannon", "Canon à Main", "talent name")
-t("You have no ammo!", "Vous n'avez pas de munitions !", "logPlayer")
+t("You have no ammo!", "Vous n'avez pas de munitions !", "logPlayer")
 t([[Fires your ammo at an enemy in range %d for %d%% weapon damage.  If this tinker is made of voratun you will fire an additional shot.
 			This shot is a ranged melee attack but will use the ranged procs of your ammo as well.]], [[Tire votre munition sur un ennemi à portée %d pour %d%% dégâts d'arme. Si cette babiole est faite de voratun, vous tirez un coup supplémentaire.
 			Ce tir est une attaque de corps à corps à distance mais déclenche également les effets à distance de votre munition.]], "tformat")
 t("Fatal Attractor", "Attracteur Fatal", "talent name")
-t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
+t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
 t("fatal attractor", "attracteur fatal", "_t")
 t("A psionic contraption that reflects damage and forces things to attack it.", "Une engeance psionique qui reflète les dégâts et force les créatures à l'attaquer.", "_t")
 t([[Quickly create a psionic-enhanced metal contraption that lures all your foes to it and reflects %d%% of the damage it takes to its attackers.
@@ -5568,16 +5568,16 @@ t([[Activate the rocket boots, firing huge flames from your boots increasing you
 		#{italic}#Burninate them all!#{normal}#]], [[Activez les bottes-fusées, projetant d'immenses flammes depuis vos bottes et augmentant votre vitesse de déplacement de %d%%.
 		Chaque déplacement laissera une traînée de flammes infligeant %0.2f dégâts de feu pendant 4 tours.
 		Effectuer toute autre action rompra l'effet.
-		#{italic}#Embrasez-les tous !#{normal}#]], "tformat")
+		#{italic}#Embrasez-les tous !#{normal}#]], "tformat")
 t("Iron Grip", "Poigne de Fer", "talent name")
-t("%s resists the iron grip!", "%s résiste à la poigne de fer !", "logSeen")
+t("%s resists the iron grip!", "%s résiste à la poigne de fer !", "logSeen")
 t([[Activate the pistons to crush your target for %d turns and dealing %d%% unarmed melee damage.
 		While the target is held it can not move and its armour and defense are reduced by %d.
 		#{italic}#Crush their bones!#{normal}#]], [[Activez les pistons pour écraser votre cible pendant %d tours, infligeant %d%% dégâts de corps à corps à mains nues.
 		Tant que la cible est maintenue, elle ne peut pas bouger et son armure et sa défense sont réduites de %d.
-		#{italic}#Broyez leurs os !#{normal}#]], "tformat")
+		#{italic}#Broyez leurs os !#{normal}#]], "tformat")
 t("Spring Grapple", "Grappin à Ressort", "talent name")
-t("%s resists the pin!", "%s résiste à l'immobilisation !", "logSeen")
+t("%s resists the pin!", "%s résiste à l'immobilisation !", "logSeen")
 t("Grab the target and pull them towards you, striking for %d%% unarmed melee damage, and if you hit, pinning them for %d turns.", "Agrippe la cible et la tire vers vous, frappant pour %d%% dégâts de corps à corps à mains nues, et si le coup touche, l'immobilise pendant %d tours.", "tformat")
 t("Toxic Cannister Launcher", "Lance-Cylindre Toxique", "talent name")
 t("toxic cannister", "cylindre toxique", "_t")
@@ -5601,17 +5601,17 @@ t([[Activate the armour's active defense system.
 		The effects increase with your Steampower.]], [[Activez le système de défense actif de l'armure.
 		Un flux d'électricité recouvre votre armure pour atténuer la force des attaques énergétiques, tandis que de petits moteurs à vapeur déplacent des pièces clés de l'armure pour atténuer les attaques physiques.
 		Tous les dégâts, à l'exception des dégâts mentaux, sont réduits d'une valeur fixe de %d.
-		De plus, l'énergie électrique de l'armure fuit parfois : chaque tour, il y a 50%% de chance de produire un arc électrique en direction d'un ennemi, infligeant entre %0.2f et %0.2f dégâts de foudre à tous les ennemis dans un rayon de 1.
+		De plus, l'énergie électrique de l'armure fuit parfois : chaque tour, il y a 50%% de chance de produire un arc électrique en direction d'un ennemi, infligeant entre %0.2f et %0.2f dégâts de foudre à tous les ennemis dans un rayon de 1.
 		Les effets sont proportionnels à votre Puissance de Vapeur.]], "tformat")
-t("Viral Needlegun", "Fusil à Aiguilles Viral", "talent name")
+t("Viral Needlegun", "Pistolet à Aiguilles Viral", "talent name")
 t([[You fire a cone of blighted needles, hitting everything in a frontal cone of radius %d for %0.2f physical damage.
 		Each creature hit has a %d%% chance of being infected by a random disease, doing %0.2f blight damage and reducing either Constitution, Strength or Dexterity by %d for 20 turns.
 		The damage and disease effects increase with your Steampower.]], [[Vous tirez un cône d'aiguilles infectées, touchant tout dans un cône frontal de rayon %d pour %0.2f dégâts physiques.
 		Chaque créature touchée a %d%% de chance d'être infectée par une maladie aléatoire, infligeant %0.2f dégâts de fléau et réduisant soit la Constitution, soit la Force, soit la Dextérité de %d pendant 20 tours.
 		Les effets de dégâts et de maladie sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Sand Shredder", "Déchiqueteuse de Sable", "talent name")
-t("%s shreds through sandwalls!", "%s déchiquette à travers les murs de sable !", "logSeen")
-t("You shred pieces of sandwalls. Brrrmmm!.", "Vous déchiquetez des morceaux de murs de sable. Brrrmmm !", "_t")
+t("%s shreds through sandwalls!", "%s déchiquette à travers les murs de sable !", "logSeen")
+t("You shred pieces of sandwalls. Brrrmmm!.", "Vous déchiquetez des morceaux de murs de sable. Brrrmmm !", "_t")
 t("Flamethrower", "Lance-Flammes", "talent name")
 t([[Throw a cone of flame with radius %d
 		The damage will increase with your Steampower.]], [[Projette un cône de flammes d'un rayon de %d.
@@ -5623,9 +5623,9 @@ t([[Throw a cone of healing with radius %d, healing other mechanical creatures (
 t("Arcane Disruption Wave", "Onde de Disruption Arcanique", "talent name")
 t([[Let out a technopsionic wave that silences for %d turns all those affected in a radius of %d, including the user.
 		The silence chance will increase with your Steampower.]], [[Libère une onde technopsionique qui réduit au silence pendant %d tours tous ceux qui sont affectés dans un rayon de %d, y compris l'utilisateur.
-		La chance de silence est proportionnel à votre Puissance de Vapeur.]], "tformat")
+		La chance de silence est proportionnelle à votre Puissance de Vapeur.]], "tformat")
 t("Mind Crush", "Écrasement Mental", "talent name")
-t("%s resists the mental assault!", "%s résiste à l'assaut mental !", "logSeen")
+t("%s resists the mental assault!", "%s résiste à l'assaut mental !", "logSeen")
 t([[Shatters the mind of your victim, giving you full control over its actions for 6 turns.
 		When the effect ends, you pull out your mind and the victim's body collapses, dead.
 		This effect does not work on rares, bosses, or undead.
@@ -5641,21 +5641,21 @@ t([[Touch a creature to release a nasty electrical charge into them, doing %0.2f
 		Le nombre d'ennemis touchés est au maximum égal au palier de la babiole.
 		Les dégâts sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Flash Powder", "Poudre Aveuglante", "talent name")
-t("%s resists the blinding light!", "%s résiste à la lumière aveuglante !", "logSeen")
+t("%s resists the blinding light!", "%s résiste à la lumière aveuglante !", "logSeen")
 t([[Throw a handful of dust that rapidly oxidises, releasing a blinding light.
 		Creatures in a cone of radius %d are blinded for %d turns.
 		The blindness effect is applied with your Steampower.]], [[Lance une poignée de poussière qui s'oxyde rapidement, libérant une lumière aveuglante.
 		Les créatures dans un cône de rayon %d sont aveuglées pendant %d tours.
 		L'effet d'aveuglement est appliqué avec votre Puissance de Vapeur.]], "tformat")
 t("Itching Powder", "Poudre Grattante", "talent name")
-t("%s resists the itching powder!", "%s résiste à la poudre grattante !", "logSeen")
+t("%s resists the itching powder!", "%s résiste à la poudre grattante !", "logSeen")
 t([[Throw a handful of dust that is very itchy to touch.
 		Creatures in a cone of radius %d are itchy for %d turns, causing them to fail talents %d%% of the time.
 		The itchiness effect is applied with your Steampower.]], [[Lance une poignée de poussière très irritante au toucher.
 		Les créatures dans un cône de rayon %d sont irritées pendant %d tours, les faisant échouer leurs talents %d%% du temps.
 		L'effet d'irritation est appliqué avec votre Puissance de Vapeur.]], "tformat")
 t("Thunder Grenade", "Grenade Tonnerre", "talent name")
-t("%s resists the explosion!", "%s résiste à l'explosion !", "logSeen")
+t("%s resists the explosion!", "%s résiste à l'explosion !", "logSeen")
 t([[Throw a grenade at your foes, dealing %0.2f physical damage in radius %d.
 		Creatures hit will also be stunned for %d turns.
 		The stun effect is applied with your Steampower.]], [[Lance une grenade sur vos ennemis, infligeant %0.2f dégâts physiques dans un rayon de %d.
@@ -5708,8 +5708,8 @@ t([[You fire a special explosive shot with your steamgun(s) at a spot within ran
 		Ces charges explosent peu après, infligeant %0.2f dégâts de feu dans un rayon de 1.
 		Ce talent n'utilise pas de munitions, car il en est une.]], "tformat")
 t("Solid Shell", "Munition Solide", "talent name")
-t("%s is knocked back!", "%s est repoussé !", "logSeen")
-t("%s resists the knockback!", "%s résiste au recul !", "logSeen")
+t("%s is knocked back!", "%s est repoussé !", "logSeen")
+t("%s resists the knockback!", "%s résiste au recul !", "logSeen")
 t([[You fire a special solid shot with your steamgun(s) at a target for %d%% physical weapon damage.
 		The weight of the shot will knock the target back %d tiles.
 		This talent does not use ammo as it is the ammo.]], [[Vous tirez, avec votre/vos pistolet(s) à vapeur, un projectile solide spécial sur une cible pour %d%% dégâts d'arme physiques.
@@ -5728,7 +5728,7 @@ t([[You fire a special steamsaw shot with your steamgun(s) at a target for %d%% 
 		La scie à vapeur entaille la cible, infligeant %d%% de dégâts d'arme physiques sur 5 tours.
 		Ce talent n'utilise pas de munitions, car il en est une.]], "tformat")
 t("Hook Shell", "Munition à Crochet", "talent name")
-t("%s resists the pull!", "%s résiste à l'attraction !", "logSeen")
+t("%s resists the pull!", "%s résiste à l'attraction !", "logSeen")
 t([[You fire a special hook shot with your steamgun(s) at a target creature or location.
 		If you target a creature, they are pulled up to %d tiles towards you.
 		If you target an empty tile, you are pulled up to %d tiles towards it.
@@ -5743,7 +5743,7 @@ t([[You fire a special magnetic shot with your steamgun(s) at a target for norma
 		Effect strength scales with Steampower.]], [[Vous tirez, avec votre/vos pistolet(s) à vapeur, un projectile magnétique spécial sur une cible, pour des dégâts d'arme normaux.
 		Le tir magnétise la cible pendant %d tours. Ceci réduit sa défense et augmente sa fatigue de %d.
 		Ce talent n'utilise pas de munitions, car il en est une.
-		La force de l'effet est proportionnel à la Puissance de Vapeur.]], "tformat")
+		La force de l'effet est proportionnelle à la Puissance de Vapeur.]], "tformat")
 t("Voltaic Shell", "Munition Voltaïque", "talent name")
 t([[You fire a special voltaic shot with your steamgun(s) at a target for 100%% weapon damage as lightning.
 		The shot will release powerful electrical currents at up to %d nearby enemies. 
@@ -5781,16 +5781,16 @@ t([[You fire a special corrosive shot with your steamgun(s) at a target for %d%%
 		Corrosion strength scales with Steampower.]], [[Vous tirez, avec votre/vos pistolet(s) à vapeur, un projectile corrosif spécial sur une cible, pour %d%% de dégâts d'arme sous forme de dégâts d'acide.
 		L'acide libéré par le tir corrode également la cible, réduisant sa précision, sa défense et son armure de %d.
 		Ce talent n'utilise pas de munitions, car il en est une.
-		La force de la corrosion est proportionnel à la Puissance de Vapeur.]], "tformat")
+		La force de la corrosion est proportionnelle à la Puissance de Vapeur.]], "tformat")
 t("Toxic Shell", "Munition Toxique", "talent name")
-t("%s resists the toxin!", "%s résiste à la toxine !", "logSeen")
+t("%s resists the toxin!", "%s résiste à la toxine !", "logSeen")
 t([[You fire a special toxic shot with your steamgun(s) at a target for 100%% weapon damage as blight.
 		The shot will release heavy metals into the target, inflicting %0.2f blight damage per turn and reducing their global speed by %d%% for %d turns.
 		This talent does not use ammo as it is the ammo.
 		Toxin strength scales with Steampower.]], [[Vous tirez, avec votre/vos pistolet(s) à vapeur, un projectile toxique spécial sur une cible, pour 100%% de dégâts d'arme sous forme de dégâts de fléau.
 		Le tir libère des métaux lourds dans la cible, infligeant %0.2f dégâts de fléau par tour et réduisant sa vitesse globale de %d%% pendant %d tours.
 		Ce talent n'utilise pas de munitions, car il en est une.
-		La force de la toxine est proportionnel à la Puissance de Vapeur.]], "tformat")
+		La force de la toxine est proportionnelle à la Puissance de Vapeur.]], "tformat")
 t("Moss Tread", "Foulée Moussue", "talent name")
 t([[For %d turns, you lay down Grasping Moss where you walk or stand.
 		The moss is placed automatically every step and lasts %d turns.
@@ -5808,9 +5808,9 @@ t([[Allows the use of Technomancy spells.
 		Outside of combat, you relax and let your steam reserve slowly wither away.
 		#{italic}#Metal Arcane Power!#{normal}#]], [[Permet l'utilisation de sorts de Technomancie.
 		Accorde une réserve magique de vapeur qui régénère %d vapeur pour 10 mana dépensé.
-		Accorde de la Puissance des sorts en fonction du niveau de vapeur actuel (actuellement %d ; %d%% de vapeur remplie).
+		Accorde de la Puissance des sorts en fonction du niveau de vapeur actuel (actuellement %d ; %d%% de vapeur remplie).
 		Hors combat, vous vous détendez et laissez votre réserve de vapeur lentement se dissiper.
-		#{italic}#Le pouvoir arcanique du métal !#{normal}#]], "tformat")
+		#{italic}#Le pouvoir arcanique du métal !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/physics.lua"
@@ -5821,7 +5821,7 @@ t([[Allows you to create smithed tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles forgées de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Mechanical", "Mécanique", "talent name")
 t([[Allows you to create mechanical tinkers of level %d.
@@ -5829,7 +5829,7 @@ t([[Allows you to create mechanical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles mécaniques de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Electricity", "Électricité", "talent name")
 t([[Allows you to create electrical tinkers of level %d.
@@ -5837,7 +5837,7 @@ t([[Allows you to create electrical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[Vous permet de créer des babioles électriques de niveau %d.
 		Vous apprendrez un nouveau schéma au niveau 1.
-		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
+		À chaque autre niveau de talent, vous avez 20%% de chance d'apprendre un schéma aléatoire supplémentaire ; si vous ne l'avez pas obtenu d'ici le niveau 5, il vous est garanti (sauf si vous les connaissez déjà tous).
 		%s]], "tformat")
 t("Compact Steam Tank", "Réservoir de Vapeur Compact", "talent name")
 t("Increases the capacity of your steam tank by %d.", "Augmente la capacité de votre réservoir de vapeur de %d.", "tformat")
@@ -5852,7 +5852,7 @@ t([[Increases weapon damage by %d%% and Physical Power by 30 when using steamgun
 
 		Also activable for a shot that deals %d%% weapon damage as mind damage.]], [[Augmente les dégâts d'arme de %d%% et la Puissance Physique de 30 lors de l'utilisation de pistolets à vapeur.
 		Lorsque vos balles touchent une cible, vous atteignez instinctivement le point d'impact et utilisez la force cinétique pour projeter une attaque d'étoile d'âme infligeant %d%% dégâts (touche garantie), si vous en maniez une en main secondaire.
-		Cette projection nécessite une étoile d'âme pure ; elle ne fonctionne pas si celle-ci est étendue en lame psi.
+		Cette projection nécessite une étoile d'âme pure ; elle ne fonctionne pas si celle-ci est étendue en lame psi.
 
 		Également activable pour un tir infligeant %d%% dégâts d'arme sous forme de dégâts mentaux.]], "tformat")
 t("Boiling Shot", "Tir Bouillant", "talent name")
@@ -5861,7 +5861,7 @@ t([[Using psionic energies you overheat your shot, making it deal %d%% damage.
 		If the shot hits a wet foe it will vaporize, removing the wet effect and dealing %0.2f fire damage in a radius 4.]], [[En utilisant des énergies psioniques, vous surchauffez votre tir, le faisant infliger %d%% dégâts.
 		Si le tir touche un ennemi trempé, il se vaporise, retirant l'effet trempé et infligeant %0.2f dégâts de feu dans un rayon de 4.]], "tformat")
 t("Blunt Shot", "Tir Contondant", "talent name")
-t("Fire a relatively low-powered shot at a foe doing %d%% weapon damage, if it hits a cone-shaped shockwave of radius 4 emanates from the impact, stunning it and all creatures caught inside for %d turns.", "Tire un coup relativement peu puissant sur un ennemi, infligeant %d%% dégâts d'arme ; si le tir touche, une onde de choc en forme de cône d'un rayon de 4 émane de l'impact, assommant l'ennemi et toutes les créatures prises à l'intérieur pendant %d tours.", "tformat")
+t("Fire a relatively low-powered shot at a foe doing %d%% weapon damage, if it hits a cone-shaped shockwave of radius 4 emanates from the impact, stunning it and all creatures caught inside for %d turns.", "Tire un coup relativement peu puissant sur un ennemi, infligeant %d%% dégâts d'arme ; si le tir touche, une onde de choc en forme de cône d'un rayon de 4 émane de l'impact, assommant l'ennemi et toutes les créatures prises à l'intérieur pendant %d tours.", "tformat")
 t("Vacuum Shot", "Tir sous Vide", "talent name")
 t([[Attach a psionic steam device to a shot doing %d%% weapon damage.
 		When it hits a foe the device activates, violently sucking all the air nearby, pulling in all creatures in radius %d.]], [[Attache un dispositif psionique à vapeur à un tir infligeant %d%% dégâts d'arme.
@@ -5877,8 +5877,8 @@ t([[Hits the target on the arms with one rotating saw doing %d%% damage and tryi
 		The chance improves with your Physical power.
 		#{italic}#Cutting your foes has never been so simple!#{normal}#]], [[Frappe la cible aux bras avec une scie rotative, infligeant %d%% dégâts et tentant de la mutiler pendant %d tours.
 		Les ennemis mutilés infligent %d%% dégâts en moins.
-		La chance est proportionnel à votre Puissance Physique.
-		#{italic}#Découper vos ennemis n'a jamais été aussi simple !#{normal}#]], "tformat")
+		La chance est proportionnelle à votre Puissance Physique.
+		#{italic}#Découper vos ennemis n'a jamais été aussi simple !#{normal}#]], "tformat")
 t("Bloodstream", "Flux Sanguin", "talent name")
 t([[You "gently" slam your saws into the wounds of a creature, dealing %d%% weapon damage and deepening the wounds.
 		All bleeding wounds durations are increased by %d turns and the damage by %d%% (this may be done only once per bleeding effect).
@@ -5887,8 +5887,8 @@ t([[You "gently" slam your saws into the wounds of a creature, dealing %d%% weap
 		#{italic}#The marvels of technology, now at the service of true butchery!#{normal}#]], [[Vous enfoncez "délicatement" vos scies dans les blessures d'une créature, infligeant %d%% dégâts d'arme et approfondissant les blessures.
 		La durée de toutes les blessures saignantes est augmentée de %d tour et leurs dégâts de %d%% (ceci ne peut se produire qu'une fois par effet de saignement).
 		Lorsque cela se produit, un jet de sang est projeté dans un cône étroit de rayon 4, infligeant %0.2f dégâts physiques à toutes les créatures.
-		La puissance et les dégâts sont proportionnels à votre Puissance de Vapeur.
-		#{italic}#Les merveilles de la technologie, désormais au service de la vraie boucherie !#{normal}#]], "tformat")
+		La puissance et les dégâts sont proportionnelles à votre Puissance de Vapeur.
+		#{italic}#Les merveilles de la technologie, désormais au service de la vraie boucherie !#{normal}#]], "tformat")
 t("Spinal Break", "Rupture de la Colonne", "talent name")
 t([[You try to sever the spine of your foe, reducing its global speed by %d%% for 4 turns and dealing %d%% weapon damage.
 		The power of the blow also removes up to %d physical effects.
@@ -5896,13 +5896,13 @@ t([[You try to sever the spine of your foe, reducing its global speed by %d%% fo
 		#{italic}#Break them, grind them, mow them down!#{normal}#]], [[Vous tentez de sectionner la colonne vertébrale de votre ennemi, réduisant sa vitesse globale de %d%% pendant 4 tours et infligeant %d%% dégâts d'arme.
 		La puissance du coup retire également jusqu'à %d effet physique.
 		Si votre niveau de talent est d'au moins 3, %d talent soutenus physique ou magique sont également retirés.
-		#{italic}#Brisez-les, broyez-les, fauchez-les !#{normal}#]], "tformat")
+		#{italic}#Brisez-les, broyez-les, fauchez-les !#{normal}#]], "tformat")
 t("Goresplosion", "Sangexplosion", "talent name")
 t([[When you kill a foe you place small explosives with shrapnels inside its body, making it explode in radius %d.
 		Any foes hit will bleed for %0.2f damage per turn for 6 turns. The shrapnels also damage the vocal cords (or related organ), silencing them for %d turns.
 		#{italic}#Use the finest of wartech now: shrapnels. For blood and mayhem!#{normal}#]], [[Lorsque vous tuez un ennemi, vous placez de petits explosifs avec des éclats à l'intérieur de son corps, le faisant exploser dans un rayon de %d.
 		Tout ennemi touché saignera, subissant %0.2f dégâts par tour pendant 6 tours. Les éclats endommagent également les cordes vocales (ou l'organe équivalent), les réduisant au silence pendant %d tours.
-		#{italic}#Utilisez désormais le meilleur de la technologie de guerre : les éclats d'obus. Pour le sang et le chaos !#{normal}#]], "tformat")
+		#{italic}#Utilisez désormais le meilleur de la technologie de guerre : les éclats d'obus. Pour le sang et le chaos !#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/steam.lua"
@@ -5920,11 +5920,11 @@ t("Learn the chemistry side of steamtech.", "Apprenez le côté chimique de la v
 t("blacksmith", "Forgeron", "talent type")
 t("All this metalworking has improved you.", "Tout ce travail du métal vous a amélioré.", "_t")
 t("engineering", "Ingénierie", "talent type")
-t("You don't just know how tinkering works, you know all the interesting details too!", "Vous ne savez pas seulement comment fonctionnent les babioles, vous en connaissez aussi tous les détails intéressants !", "_t")
+t("You don't just know how tinkering works, you know all the interesting details too!", "Vous ne savez pas seulement comment fonctionnent les babioles, vous en connaissez aussi tous les détails intéressants !", "_t")
 t("butchery", "Boucherie", "talent type")
-t("Strap saws to your arms and rush into battle!", "Attachez des scies à vos bras et foncez au combat !", "_t")
+t("Strap saws to your arms and rush into battle!", "Attachez des scies à vos bras et foncez au combat !", "_t")
 t("sawmaiming", "Sciage", "talent type")
-t("Use steam powered saws to their maximum efficiency! Maim! Cut! Shred!", "Utilisez les scies à vapeur à leur efficacité maximale ! Mutilez ! Tranchez ! Déchiquetez !", "_t")
+t("Use steam powered saws to their maximum efficiency! Maim! Cut! Shred!", "Utilisez les scies à vapeur à leur efficacité maximale ! Mutilez ! Tranchez ! Déchiquetez !", "_t")
 t("battlefield management", "Gestion du Champ de Bataille", "talent type")
 t("Use steam powered saws to maneuver around the battlefield, gaining strategic advantage.", "Utilisez des scies à vapeur pour manoeuvrer sur le champ de bataille et obtenir un avantage stratégique.", "_t")
 t("battle machinery", "Machine de Combat", "talent type")
@@ -5934,19 +5934,19 @@ t("Improve your saws and tinkers with automated processes to help shred your foe
 t("furnace", "Fourneau", "talent type")
 t("Harness the power of fire.", "Exploitez le pouvoir du feu.", "_t")
 t("gunner training", "Entraînement de Pistolier", "talent type")
-t("Use steam powered guns to rain bullets of death on your foes!  (Learning these talents allow you to fire two steamguns at once.)", "Utilisez des armes à vapeur pour faire pleuvoir des balles mortelles sur vos ennemis ! (Apprendre ces talents vous permet de tirer avec deux pistolets à vapeur simultanément.)", "_t")
+t("Use steam powered guns to rain bullets of death on your foes!  (Learning these talents allow you to fire two steamguns at once.)", "Utilisez des armes à vapeur pour faire pleuvoir des balles mortelles sur vos ennemis ! (Apprendre ces talents vous permet de tirer avec deux pistolets à vapeur simultanément.)", "_t")
 t("gunslinging", "Arme à Feu", "talent type")
-t("Use advanced marksmanship to confound and overwhelm your foes!  (Learning these talents allow you to fire two steamguns at once.)", "Utilisez une adresse au tir avancée pour confondre et submerger vos ennemis ! (Apprendre ces talents vous permet de tirer avec deux pistolets à vapeur simultanément.)", "_t")
+t("Use advanced marksmanship to confound and overwhelm your foes!  (Learning these talents allow you to fire two steamguns at once.)", "Utilisez une adresse au tir avancée pour confondre et submerger vos ennemis ! (Apprendre ces talents vous permet de tirer avec deux pistolets à vapeur simultanément.)", "_t")
 t("bullets mastery", "Maîtrise des Balles", "talent type")
 t("Use various kinds of technology to temporarily enhance your bullets.  (Learning these talents allow you to fire two steamguns at once.)", "Utilisez différents types de technologie pour améliorer temporairement vos balles. (Apprendre ces talents vous permet de tirer avec deux pistolets à vapeur simultanément.)", "_t")
 t("avoidance", "Atténuation", "talent type")
 t("Using various enhancements of your cloak you are able to manage incoming damage.", "Grâce à divers amplificateurs de votre cape, vous êtes capable de gérer les dégâts entrants.", "_t")
 t("elusiveness", "Insaisissable", "talent type")
-t("Incredible feats of slipperiness!", "D'incroyables prouesses d'insaisissabilité !", "_t")
+t("Incredible feats of slipperiness!", "D'incroyables prouesses d'insaisissabilité !", "_t")
 t("automation", "Automatisation", "talent type")
 t("Use small automated devices to control the battlefield.", "Utilisez de petits dispositifs automatisés pour contrôler le champ de bataille.", "_t")
 t("psytech gunnery", "Artillerie Psychique", "talent type")
-t("Meld your psionic powers with awesome steamtech! For mayhem!", "Fusionnez vos pouvoirs psioniques avec l'incroyable vapotech ! Pour le chaos !", "_t")
+t("Meld your psionic powers with awesome steamtech! For mayhem!", "Fusionnez vos pouvoirs psioniques avec l'incroyable vapotech ! Pour le chaos !", "_t")
 t("thoughts of iron", "Pensées de Fer", "talent type")
 t("Apply some of your formidable willpower through steam devices.", "Appliquez une partie de votre formidable volonté à travers des dispositifs à vapeur.", "_t")
 t("mechstar", "Vapétoile", "talent type")
@@ -5966,12 +5966,12 @@ t("Deploy steam powered turrets to assist you in combat.", "Déployez des tourel
 t("The various kinds of turrets.", "Les divers types de tourelles.", "_t")
 t("artillery", "Artillerie", "talent type")
 t("Advanced explosive weaponry.", "Un armement explosif avancé.", "_t")
-t("mecharachnid", "Mécaraigné", "talent type")
+t("mecharachnid", "Mécarachnide", "talent type")
 t("Build and deploy a powerful mechanical arachnid to assist you.", "Construisez et déployez un puissant arachnide mécanique pour vous assister.", "_t")
 t("chemical warfare", "Guerre Chimique", "talent type")
 t("Unleash toxic steamtech weaponry on your enemies.", "Déchaînez un armement vapotech toxique sur vos ennemis.", "_t")
-t("#VIOLET#EUREKA!", "#VIOLET#EUREKA !", "log")
-t("#VIOLET#EUREKA!#WHITE# Schematic learnt: #LIGHT_BLUE#%s", "#VIOLET#EUREKA !#WHITE# Schéma appris : #LIGHT_BLUE#%s", "saySimple")
+t("#VIOLET#EUREKA!", "#VIOLET#EUREKA !", "log")
+t("#VIOLET#EUREKA!#WHITE# Schematic learnt: #LIGHT_BLUE#%s", "#VIOLET#EUREKA !#WHITE# Schéma appris : #LIGHT_BLUE#%s", "saySimple")
 t("This talent is required for the following tinkers (you still need to learn/find the schematics):", "Ce talent est requis pour les babioles suivantes (vous devez encore apprendre/trouver les schémas) :", "_t")
 t(" #LIGHT_BLUE#(known)#LAST#", " #LIGHT_BLUE#(connu)#LAST#", "_t")
 t("#{italic}#* ...perhaps more to discover...#{normal}#", "#{italic}#* ...peut-être encore d'autres à découvrir...#{normal}#", "_t")
@@ -6036,7 +6036,7 @@ Ce talent augmente également la Dextérité, la Constitution et la Ruse de tout
 Toutes les tourelles gagnent une armure bonus égale à la moitié de votre niveau, sont immunisées à tous les effets néfastes, et héritent de votre augmentation de dégâts, de pénétration de résistance, de Puissance de Vapeur, de Puissance Physique, et de Précision.
 Le bonus de caractéristiques ainsi que les dégâts et soins infligés par les Tourelles Lance-Flammes et Médicales sont proportionnels à votre Puissance de Vapeur.]], "tformat")
 t("Steamgun Turret", "Tourelle à Vapeur", "talent name")
-t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
+t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
 t("steamgun turret", "tourelle à vapeur", "_t")
 t("An automated turret equipped with a steamgun.", "Une tourelle automatisée équipée d'un pistolet à vapeur.", "_t")
 t("Turret", "Tourelle", "_t")
@@ -6069,13 +6069,13 @@ t("Upgrade", "Amélioration", "talent name")
 t([[Upgrade the target turret, granting it %d%% increased maximum life and enhanced abilities based on type:
 		Steamgun: Gains a second steamgun dealing %d%% damage, and every 3 turns will fire a rocket dealing %d%% steamgun damage as fire in radius 2.
 		Flame: Increases damage by %d%%, range by %d, and every 3 turns will project a vortex of superheated air that drags targets within range %d towards the turret as well as dealing normal flamethrower damage.
-		Medic: Increases healing on affected targets by %d%%, and has a %d%% chance to cleanse a negative effect each turn.]], [[Améliore la tourelle ciblée, lui accordant %d%% de vie maximale supplémentaire et des capacités améliorées selon son type :
+		Medic: Increases healing on affected targets by %d%%, and has a %d%% chance to cleanse a negative effect each turn.]], [[Améliore la tourelle ciblée, lui accordant %d%% de vie maximale supplémentaire et des capacités améliorées selon son type :
 		
-		À Vapeur : Gagne un second pistolet à vapeur infligeant %d%% dégâts, et tire une roquette toutes les 3 tours infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts de feu dans un rayon de 2.
+		À Vapeur : Gagne un second pistolet à vapeur infligeant %d%% dégâts, et tire une roquette tous les 3 tours infligeant %d%% dégâts de pistolet à vapeur sous forme de dégâts de feu dans un rayon de 2.
 		
-		Lance-Flammes : Augmente les dégâts de %d%%, la portée de %d, et projette toutes les 3 tours un vortex d'air surchauffé qui traîne les cibles dans un rayon de %d vers la tourelle, en plus d'infliger les dégâts normaux de lance-flammes.
+		Lance-Flammes : Augmente les dégâts de %d%%, la portée de %d, et projette tous les 3 tours un vortex d'air surchauffé qui traîne les cibles dans un rayon de %d vers la tourelle, en plus d'infliger les dégâts normaux de lance-flammes.
 		
-		Médicale : Augmente le soin sur les cibles affectées de %d%%, et a %d%% de chance de purifier un effet négatif par tour.]], "tformat")
+		Médicale : Augmente le soin sur les cibles affectées de %d%%, et a %d%% de chance de purifier un effet négatif par tour.]], "tformat")
 t("Hunker Down", "Se Retrancher", "talent name")
 t("guardian turret", "tourelle gardienne", "_t")
 t("An advanced turret equipped with dual steamguns.", "Une tourelle avancée équipée de deux pistolets à vapeur.", "_t")
@@ -6098,7 +6098,7 @@ t([[When your life dips below 50%% of your total life an automated process turns
 		While the effect lasts all damage done to you is reduced by a flat amount equal to 100%% of your Constitution.
 		This effect can only trigger once every %d turns.]], [[Lorsque votre vie descend sous 50%% de votre vie totale, un processus automatisé transforme certaines de vos couches de peau inférieures (ou d'autres organes internes) en une épaisse couche métallique pendant 6 tours.
 		Tant que l'effet dure, tous les dégâts qui vous sont infligés sont réduits d'un montant fixe égal à 100%% de votre Constitution.
-		Cet effet ne peut se déclencher qu'une fois toutes les %d tours.]], "tformat")
+		Cet effet ne peut se déclencher qu'une fois tous les %d tours.]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/uber/cun.lua"
@@ -6108,7 +6108,7 @@ t([[You are adept at wreaking havoc onto your foes!
 		Any time you deal damage to a creature you apply the Incoming Disasters effect for 20 turns.
 		Each time you (or any others) would try to apply a cross-tier effect to this creature, you also try to apply the other two.
 		In addition your physical, steam, spell and mind powers are increased by %d.
-		The powers increase scales of your Cunning.]], [[Vous excellez dans l'art de semer le chaos chez vos ennemis !
+		The powers increase scales of your Cunning.]], [[Vous excellez dans l'art de semer le chaos chez vos ennemis !
 		Chaque fois que vous infligez des dégâts à une créature, vous lui appliquez l'effet Désastres Imminents pendant 20 tours.
 		Chaque fois que vous (ou quiconque) tenteriez d'appliquer un effet trans-palier à cette créature, vous tentez également d'appliquer les deux autres.
 		De plus, vos puissances physique, de vapeur, des sorts et mentale sont augmentées de %d.
@@ -6118,9 +6118,9 @@ t("Quaffed the Blood of Undeath, not already undead and not antimagic.", "A bu l
 t("Rak'Shor's Cunning", "Ruse de Rak'Shor", "_t")
 t([[#GREY#Applying you cunning plans, you escape death by turning to undeath in an instant!
 
-#{italic}#You may now choose to customize your undead appearance, this can not be changed afterwards.]], [[#GREY#Appliquant vos plans rusés, vous échappez à la mort en vous transformant instantanément en mort-vivant !
+#{italic}#You may now choose to customize your undead appearance, this can not be changed afterwards.]], [[#GREY#Appliquant vos plans rusés, vous échappez à la mort en vous transformant instantanément en mort-vivant !
 
-#{italic}#Vous pouvez maintenant choisir de personnaliser votre apparence de mort-vivant ; ce choix ne pourra plus être modifié par la suite.]], "_t")
+#{italic}#Vous pouvez maintenant choisir de personnaliser votre apparence de mort-vivant ; ce choix ne pourra plus être modifié par la suite.]], "_t")
 t("Cosmetic Options", "Options Cosmétiques", "_t")
 t("Customize Appearance", "Personnaliser l'Apparence", "_t")
 t("Use Default", "Utiliser le Modèle par Défaut", "_t")
@@ -6143,8 +6143,8 @@ section "tome-orcs/data/talents/uber/dex.lua"
 t("Automated Reflex System", "Système de Réflexes Automatisé", "talent name")
 t("Have gained the #{italic}#Matrix Style#{normal}# achievement with this or any previous character for the current difficulty & permadeath settings.", "A obtenu le succès #{italic}#Style Matrix#{normal}# avec ce personnage ou un personnage précédent, pour les paramètres actuels de difficulté et de mort permanente.", "_t")
 t([[A small automatic detection system is always looking for incoming projectiles, when one is about to hit you it injects drugs into your system to boost your reactivity, granting you a free turn.
-		This effect can not happen more than once every 5 turns.]], [[Un petit système de détection automatique surveille en permanence les projectiles entrants ; lorsque l'un d'eux est sur le point de vous toucher, il injecte des substances dans votre organisme pour stimuler votre réactivité, vous accordant un tour gratuit.
-		Cet effet ne peut se produire plus d'une fois toutes les 5 tours.]], "tformat")
+		This effect can not happen more than once every 5 turns.]], [[Un petit système de détection automatique surveille en permanence les projectiles entrants ; lorsque l'un d'eux est sur le point de vous toucher, il injecte des substances dans votre organisme pour stimuler votre réactivité, vous accordant un tour gratuit.
+		Cet effet ne peut se produire plus d'une fois tous les 5 tours.]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/uber/mag.lua"
@@ -6153,7 +6153,7 @@ t("Arcane Amplification Drone Effect", "Effet du Drone d'Amplification Arcanique
 t("Spell damage done to it ripples in radius 4 doing 130% arcane damage.", "Les dégâts de sort qui lui sont infligés se propagent dans un rayon de 4, infligeant 130% de dégâts arcaniques.", "_t")
 t("Arcane Amplification Drone", "Drone d'Amplification Arcanique", "talent name")
 t("Have gained the #{italic}#Tales of the Spellblaze#{normal}# achievement with this or any previous character for the current difficulty & permadeath settings.", "A obtenu le succès #{italic}#Contes de la Brûlure Magique#{normal}# avec ce personnage ou un personnage précédent, pour les paramètres actuels de difficulté et de mort permanente.", "_t")
-t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
+t("Not enough space to summon!", "Pas assez d'espace pour une invocation !", "logPlayer")
 t("arcane amplification drone", "drone d'amplification arcanique", "_t")
 t("Any spell damage you deal to it will ripple around in radius 4 as 160% arcane damage.", "Tous les dégâts de sort que vous lui infligez se propagent dans un rayon de 4, sous forme de 130% de dégâts arcaniques.", "_t")
 t([[You create an Arcane Amplification Drone at the selected location for 3 turns.
@@ -6165,12 +6165,12 @@ t("Technomancer", "Technomancien", "_t")
 t("Occult Technomancy", "Technomancie Occulte", "_t")
 t("These talents focus on arcane and temporal damage, using a super-spinned steamsaw to rip holes in reality.", "Ces talents se concentrent sur les dégâts arcaniques et temporels, utilisant une scie à vapeur suralimentée pour déchirer des trous dans la réalité.", "_t")
 t("Galvanic Technomancy", "Technomancie Galvanique", "_t")
-t("These talents focus on fire and lightning damage, strategically placing galvanic rods to create fields of death and stuns.", "Ces talents se concentrent sur les dégâts de feu et de foudre, plaçant stratégiquement des tiges galvaniques pour créer des zones de mort et d'assommement.", "_t")
+t("These talents focus on fire and lightning damage, strategically placing galvanic rods to create fields of death and stuns.", "Ces talents se concentrent sur les dégâts de feu et de foudre, plaçant stratégiquement des bâtonnets galvaniques pour créer des zones de mort et d'assommement.", "_t")
 t("Terrene Technomancy", "Technomancie Terrène", "_t")
 t("These talents focus on cold and physical damage, summoning micro spiderbots to harass and pin their foes or protect themselves.", "Ces talents se concentrent sur les dégâts de froid et physiques, invoquant de micro robots-araignées pour harceler et immobiliser leurs ennemis, ou se protéger.", "_t")
 t("Choose your free Technomancy unlock?", "Choisissez votre déblocage gratuit de Technomancie :", "_t")
 t([[Available talents:
-]], [[Talents disponibles :
+]], [[Talents disponibles :
 ]], "_t")
 t([[Technomancers are Archmages that dabble in steam technology to enhance their already formidable arsenal of spells.
 		Once this class evolution is taken, you gain the following:
@@ -6187,15 +6187,15 @@ t([[Technomancers are Archmages that dabble in steam technology to enhance their
 		Once put in a robe, the Arcane Dynamo will regenerate Steam each time mana is spent and increase Spellpower based on current steam level.
 
 		#{bold}#As soon as this evolution is used you will need to craft the Arcane Dynamo to place in a robe to benefit from all the powers of the Technomancer.#{normal}#]], [[Les Technomanciens sont des Archimages qui s'essayent à la technologie à vapeur pour renforcer leur déjà formidable arsenal de sorts.
-		Une fois cette évolution de classe adoptée, vous gagnez ce qui suit :
-		- Le schéma de babiole Dynamo Arcanique ;
-		- La catégorie Vapotech/Physique (débloquée) ;
-		- La catégorie Vapotech/Chimie (verrouillée) ;
-		- Un Extracteur Portable Automatisé (E.P.A.) ;
-		- Un point dans le talent de Physique Forgeron, et deux dans Mécanique et Électricité ;
-		- La catégorie Sorts/Technomancie Galvanique (verrouillée) - traite du feu et de la foudre ;
-		- La catégorie Sorts/Technomancie Terrène (verrouillée) - traite de la terre et de l'eau ;
-		- La catégorie Sorts/Technomancie Occulte (verrouillée) - traite du temps et de l'arcane ;
+		Une fois cette évolution de classe adoptée, vous gagnez ce qui suit :
+		- Le schéma de babiole Dynamo Arcanique ;
+		- La catégorie Vapotech/Physique (débloquée) ;
+		- La catégorie Vapotech/Chimie (verrouillée) ;
+		- Un Extracteur Portable Automatisé (E.P.A.) ;
+		- Un point dans le talent de Physique Forgeron, et deux dans Mécanique et Électricité ;
+		- La catégorie Sorts/Technomancie Galvanique (verrouillée) - traite du feu et de la foudre ;
+		- La catégorie Sorts/Technomancie Terrène (verrouillée) - traite de la terre et de l'eau ;
+		- La catégorie Sorts/Technomancie Occulte (verrouillée) - traite du temps et de l'arcane ;
 		- La capacité de débloquer gratuitement l'une des trois catégories de Technomancie.
 
 		Une fois placé dans une robe, le Dynamo Arcanique régénère de la Vapeur chaque fois que du mana est dépensé, et augmente la Puissance des Sorts en fonction du niveau de vapeur actuel.
@@ -6240,7 +6240,7 @@ t("disease", "maladie", "effect subtype")
 t("blight", "fléau", "effect subtype")
 t("Viral Injection", "Injection Virale", "_t")
 t("The target is infected by a disease, reducing its highest %d stats by %d and doing %0.2f blight damage per turn.", "La cible est infectée par une maladie, réduisant ses %d caractéristiques les plus élevées de %d et infligeant %0.2f dégâts de fléau par tour.", "tformat")
-t("#Target# is injected with a pathogen!", "#Target# est injecté d'un pathogène !", "_t")
+t("#Target# is injected with a pathogen!", "#Target# est injecté d'un pathogène !", "_t")
 t("#Target# is free from the pathogen.", "#Target# est libéré du pathogène.", "_t")
 t("arcane", "arcanique", "effect subtype")
 t("shield", "bouclier", "effect subtype")
@@ -6260,29 +6260,29 @@ t("The light damage the target has taken is echoed, slowing them by %d%%. Taking
 t("temporal", "temporel", "effect subtype")
 t("Mirror Worlded", "Mondes Miroir", "_t")
 t("This unit will flip spaces soon.", "Cette unité échangera bientôt de position.", "_t")
-t("That space is occupied!", "Cet espace est occupé !", "logPlayer")
+t("That space is occupied!", "Cet espace est occupé !", "logPlayer")
 t("celestial", "Céleste", "effect subtype")
 t("Starscape", "Dimension Stellaire", "_t")
 t("Has summoned the starscape, slowing all creatures 67%.", "A invoqué la dimension stellaire, ralentissant toutes les créatures de 67%.", "_t")
 t("Vampiric Surge", "Sursaut Vampirique", "_t")
 t("This unit is recovering %d%% of all damage it deals as health.", "Cette unité récupère %d%% de tous les dégâts qu'elle inflige sous forme de vie.", "tformat")
-t("#Target# is overflowing with dark power!", "#Target# déborde de pouvoir sombre !", "_t")
+t("#Target# is overflowing with dark power!", "#Target# déborde de pouvoir sombre !", "_t")
 t("+Vamp Surge", "+Sursaut Vamp", "_t")
 t("#Target#'s dark aura fades.", "L'aura sombre de #Target# s'estompe.", "_t")
 t("-Vamp Surge", "-Sursaut Vamp", "_t")
 t("chronomancy", "chronomancie", "effect subtype")
 t("Temporal Ripples", "Ondulations Temporelles", "_t")
 t("Attackers dealing damage will be healed for %d%% of the damage done.", "Les attaquants qui infligent des dégâts sont soignés de %d%% des dégâts infligés.", "tformat")
-t("#Target# is fluctuating in time!", "#Target# fluctue dans le temps !", "_t")
+t("#Target# is fluctuating in time!", "#Target# fluctue dans le temps !", "_t")
 t("#Target# is no longer fluctuating.", "#Target# ne fluctue plus.", "_t")
 t("undead", "mort-vivant", "effect subtype")
-t("Death Momentum", "Élan de la Mort", "_t")
+t("Death Momentum", "Élan de Mort", "_t")
 t("You have %d charges.", "Vous avez %d charge(s).", "tformat")
 t("steam", "vapeur", "effect subtype")
 t("technomancy", "technomancie", "effect subtype")
 t("Ethereal Steam", "Vapeur Éthérée", "_t")
 t("Deals %0.2f occult damage per turn and each time a talent is used, the caster regens one turn of a random cooldown.", "Inflige %0.2f dégâts occultes (arcaniques et temporels) par tour et, chaque fois qu'un talent est utilisé, le lanceur récupère un tour de recharge sur un talent aléatoire.", "tformat")
-t("#Target# covered in arcane-infused steam!", "#Target# est couvert de vapeur infusée d'arcane !", "_t")
+t("#Target# covered in arcane-infused steam!", "#Target# est couvert de vapeur infusée d'arcane !", "_t")
 t("#Target# is free from the steam.", "#Target# est libéré de la vapeur.", "_t")
 t("Ethereal Link", "Lien Éthéré", "_t")
 t("While Ethereal Steam exists the cooldown of Metaphasic Spin is reduced to 6.", "Tant que la Vapeur Éthérée existe, le temps de recharge de Rotation Métaphasique est réduit à 6.", "tformat")
@@ -6290,15 +6290,15 @@ t("Metaphasic Echoes", "Échos Métaphasiques", "_t")
 t("Project your saw along the leftover breaches.", "Projette votre scie le long des brèches restantes.", "tformat")
 t("Spiderbots Shield", "Bouclier de Robots-Araignées", "_t")
 t("%d spiderbots are protecting you, each with %d life. Current top spiderbot has %d life remaining.", "%d robots-araignées vous protègent, chacun avec %d de vie. Le robot-araignée actuel au sommet a %d de vie restante.", "tformat")
-t("#Target# covered with micro spiderbots!", "#Target# est couvert de micro robots-araignées !", "_t")
+t("#Target# covered with micro spiderbots!", "#Target# est couvert de micro robots-araignées !", "_t")
 t("#Target# is no longer protected by spiderbots.", "#Target# n'est plus protégé par des robots-araignées.", "_t")
 t("#SLATE#(%d to spiderbot - destructed)#LAST#", "#SLATE#(%d au robot-araignée - détruit)#LAST#", "tformat")
 t("#SLATE#(%d to spiderbot)#LAST#", "#SLATE#(%d au robot-araignée)#LAST#", "tformat")
 t("spell", "sort", "effect subtype")
 t("Electron Incantation", "Incantation d'Électrons", "_t")
 t("Arcane Dynamo returns %d more steam per 10 mana spent.", "Le Dynamo Arcanique restitue %d de vapeur supplémentaire pour 10 mana dépensé.", "tformat")
-t("Defensive Circuit: Dynamo Boost", "Circuit Défensif : Amplification du Dynamo", "_t")
-t("Defensive Circuit: Resistances Boost", "Circuit Défensif : Amplification des Résistances", "_t")
+t("Defensive Circuit: Dynamo Boost", "Circuit Défensif : Amplification du Dynamo", "_t")
+t("Defensive Circuit: Resistances Boost", "Circuit Défensif : Amplification des Résistances", "_t")
 t("All resistances increased by %d%%.", "Résistance générale augmentée de %d%%.", "tformat")
 -- texte non traduit
 --[==[
@@ -6322,7 +6322,7 @@ t("steam", "vapeur", "effect subtype")
 t("disrupt", "perturbation", "effect subtype")
 t("Mind Drone", "Drone Mental", "_t")
 t("Talents fail chance %d%%, fear and sleep immunity reduced by %d%%.", "%d%% de chance d'échec des talents, immunité à la peur et au sommeil réduite de %d%%.", "tformat")
-t("A mind drone bores into #Target#!", "Un drone mental fore #Target# !", "_t")
+t("A mind drone bores into #Target#!", "Un drone mental fore #Target# !", "_t")
 t("#Target# is free from the mind drone.", "#Target# est libéré du drone mental.", "_t")
 t("biologic", "biologique", "effect subtype")
 t("physical", "physique", "effect subtype")
@@ -6332,25 +6332,25 @@ t("Physical save reduced by %d, armour and defense by %d.", "Sauvegarde physique
 t("confusion", "confus", "effect subtype")
 t("Unclear Thoughts", "Pensées Confuses", "_t")
 t("Can not discern foes from friends.", "Incapable de distinguer les ennemis des alliés.", "tformat")
-t("#Target# wakes up from the nightmare very confused!", "#Target# se réveille du cauchemar très confus !", "_t")
+t("#Target# wakes up from the nightmare very confused!", "#Target# se réveille du cauchemar très confus !", "_t")
 t("#Target# is less afraid.", "#Target# a moins peur.", "_t")
 t("Psy Worm", "Ver Psy", "_t")
-t("Infected by a psionic worm, doing %0.2f mind damage per turn. Damage doubled on stunned or feared foes, can spread to nearby creatures.", "Infecté par un ver psionique, infligeant %0.2f dégâts mentaux par tour. Dégâts doublés sur les ennemis assommés ou effrayés ; peut se propager aux créatures proches.", "tformat")
-t("#Target# is infected by a psy worm!", "#Target# est infecté par un ver psy !", "_t")
+t("Infected by a psionic worm, doing %0.2f mind damage per turn. Damage doubled on stunned or feared foes, can spread to nearby creatures.", "Infecté par un ver psionique, infligeant %0.2f dégâts mentaux par tour. Dégâts doublés sur les ennemis assommés ou effrayés ; peut se propager aux créatures proches.", "tformat")
+t("#Target# is infected by a psy worm!", "#Target# est infecté par un ver psy !", "_t")
 t("#Target# is free from the psy worm.", "#Target# est libéré du ver psy.", "_t")
 t("fear", "peur", "effect subtype")
 t("No Hope", "Sans Espoir", "_t")
 t("All damage reduced by 40%%.", "Tous les dégâts réduits de 40%%.", "tformat")
-t("#Target# loses all hope of winning!", "#Target# perd tout espoir de victoire !", "_t")
+t("#Target# loses all hope of winning!", "#Target# perd tout espoir de victoire !", "_t")
 t("#Target# is once more confident.", "#Target# retrouve confiance.", "_t")
 t("All Seeing", "Tout Voir", "_t")
 t("Can see all other beings around them.", "Peut voir tous les autres êtres alentour.", "tformat")
-t("#Target# sees all!", "#Target# voit tout !", "_t")
+t("#Target# sees all!", "#Target# voit tout !", "_t")
 t("#Target# loses their telepathy.", "#Target# perd sa télépathie.", "_t")
 t("curse", "malédiction", "effect subtype")
 t("Curse of Amakthel", "Malédiction d'Amakthel", "_t")
 t("All new negative effects on you will have their duration doubled.", "Tous les nouveaux effets négatifs que vous subissez voient leur durée doublée.", "tformat")
-t("#Target# is cursed!", "#Target# est maudit !", "_t")
+t("#Target# is cursed!", "#Target# est maudit !", "_t")
 t("#Target# is no longer cursed.", "#Target# n'est plus maudit.", "_t")
 -- texte non traduit
 --[==[
@@ -6375,23 +6375,23 @@ t("This unit is outside of the starscape and cannot be harmed from within it,", 
 t("confusion", "confus", "effect subtype")
 t("Mindblasted", "Rafale Mentale", "_t")
 t("The target is confused, acting randomly (chance %d%%) and unable to perform complex actions.", "La cible est confuse, agit au hasard (chance %d%%) et est incapable d'effectuer des actions complexes.", "tformat")
-t("#Target# wanders around!", "#Target# erre dans tous les sens !", "_t")
+t("#Target# wanders around!", "#Target# erre dans tous les sens !", "_t")
 t("+Confused", "+Confus", "_t")
 t("#Target# seems more focused.", "#Target# semble plus attentif.", "_t")
 t("-Confused", "-Confus", "_t")
 t("sun", "soleil", "effect subtype")
 t("Shield of the Sun", "Bouclier Solaire", "_t")
 t("The power of the Sun itself shields the target.", "Le pouvoir du Soleil lui-même protège la cible.", "_t")
-t("TO THE MOUNTAINS!", "VERS LES MONTAGNES !", "_t")
+t("TO THE MOUNTAINS!", "VERS LES MONTAGNES !", "_t")
 t("A Light in the Darkness", "Une Lumière dans les Ténèbres", "_t")
 t("The power of the Sun imbues the target.", "Le pouvoir du Soleil imprègne la cible.", "_t")
 t("other", "Autre", "effect subtype")
 t("X-Ray Vision", "Vision à Rayons X", "_t")
 t("Can see EVERYTHING.", "Peut TOUT voir.", "_t")
-t("Aiming!", "En Visée !", "_t")
-t("Aiming a powerful beam. MOVE OUT!", "Pointer un puissant faisceau. DÉGAGEZ !", "_t")
-t("#PURPLE#NEKTOSH AIMS A POWERFUL BEAM! #{bold}#MOVE!!#{normal}#", "#PURPLE#NEKTOSH POINTE UN PUISSANT FAISCEAU ! #{bold}#BOUGEZ !!#{normal}#", "saySimple")
-t("%s blinks away and summons some help!", "%s se téléporte au loin et invoque de l'aide !", "logSeen")
+t("Aiming!", "En Visée !", "_t")
+t("Aiming a powerful beam. MOVE OUT!", "Pointer un puissant faisceau. DÉGAGEZ !", "_t")
+t("#PURPLE#NEKTOSH AIMS A POWERFUL BEAM! #{bold}#MOVE!!#{normal}#", "#PURPLE#NEKTOSH POINTE UN PUISSANT FAISCEAU ! #{bold}#BOUGEZ !!#{normal}#", "saySimple")
+t("%s blinks away and summons some help!", "%s se téléporte au loin et invoque de l'aide !", "logSeen")
 t("lightning", "foudre", "effect subtype")
 t("Capacitor Discharge", "Décharge de Condensateur", "_t")
 t("Storing damage to unleash as a powerful lightning bolt (%d/%d).", "Stocke des dégâts pour les libérer sous forme d'un puissant éclair de foudre (%d/%d).", "tformat")
@@ -6403,28 +6403,28 @@ t("Guardian Shield", "Bouclier Gardien", "_t")
 t("%d%% of all incoming damage is redirected to the adjacent Guardian Turret.", "%d%% de tous les dégâts entrants sont redirigés vers la Tourelle Gardienne adjacente.", "tformat")
 t("#STEEL_BLUE#(%d shared)#LAST#", "#STEEL_BLUE#(%d partagés)#LAST#", "tformat")
 t("Countdown", "Compte à Rebours", "_t")
-t("At the end of this effect, your missile will explode!", "À la fin de cet effet, votre missile explosera !", "tformat")
+t("At the end of this effect, your missile will explode!", "À la fin de cet effet, votre missile explosera !", "tformat")
 t("Locked On", "Verrouillé", "_t")
 t("Automatically firing a missile barrage against a target for %d%% increased damage.", "Tire automatiquement une salve de missiles sur une cible pour %d%% dégâts augmentés.", "tformat")
-t("The target has been marked by a rocket pod, reducing defence by %d and negating all evasion effects.", "La cible a été marquée par un lance roquettes, réduisant sa défense de %d et annulant tous ses effets d'évasion.", "tformat")
-t("#Target# has been marked by a rocket pod!", "#Target# a été marqué par un lance roquettes !", "_t")
+t("The target has been marked by a rocket pod, reducing defence by %d and negating all evasion effects.", "La cible a été marquée par un lance-roquettes, réduisant sa défense de %d et annulant tous ses effets d'évasion.", "tformat")
+t("#Target# has been marked by a rocket pod!", "#Target# a été marqué par un lance-roquettes !", "_t")
 t("+Locked On", "+Verrouillé", "_t")
-t("#Target# is no longer being marked by a rocket pod.", "#Target# n'est plus marqué par un lance roquettes.", "_t")
+t("#Target# is no longer being marked by a rocket pod.", "#Target# n'est plus marqué par un lance-roquettes.", "_t")
 t("-Locked On", "-Verrouillé", "_t")
 t("miscellaneous", "divers", "effect subtype")
 t("Mecharachnid out of sight", "Mécarachnide hors de vue", "_t")
-t("The Mecharachnid is out of sight of the annihilator; direct control will be lost!", "Le Mécarachnide est hors de vue de l'annihilateur ; le contrôle direct sera perdu !", "_t")
-t("#LIGHT_RED##Target# is out of sight of its master; direct control will break!", "#LIGHT_RED##Target# est hors de vue de son maître ; le contrôle direct est rompu !", "_t")
+t("The Mecharachnid is out of sight of the annihilator; direct control will be lost!", "Le Mécarachnide est hors de vue de l'annihilateur ; le contrôle direct sera perdu !", "_t")
+t("#LIGHT_RED##Target# is out of sight of its master; direct control will break!", "#LIGHT_RED##Target# est hors de vue de son maître ; le contrôle direct est rompu !", "_t")
 t("+Out of sight", "+Hors de vue", "_t")
-t("#LIGHT_RED#You lost sight of your mecharachnid for too long; direct control is broken!", "#LIGHT_RED#Vous avez perdu de vue votre mécarachnide trop longtemps ; le contrôle direct est rompu !", "logPlayer")
+t("#LIGHT_RED#You lost sight of your mecharachnid for too long; direct control is broken!", "#LIGHT_RED#Vous avez perdu de vue votre mécarachnide trop longtemps ; le contrôle direct est rompu !", "logPlayer")
 t("mecharachnid out of sight", "Mécarachnide hors de vue", "_t")
 t("Piloted", "Piloté", "_t")
 t("Currently piloted.", "Actuellement sous contrôle manuel.", "tformat")
-t("#GREEN#%s takes direct control of their mecharachnid!", "#GREEN#%s prend le contrôle direct de son mécarachnide !", "logSeen")
+t("#GREEN#%s takes direct control of their mecharachnid!", "#GREEN#%s prend le contrôle direct de son mécarachnide !", "logSeen")
 t("Direct Control", "Contrôle Direct", "_t")
 t("Direct control by the pilot increases damage by %d%% and resistances by %d%%.", "Le contrôle direct par le pilote augmente les dégâts de %d%% et les résistances de %d%%.", "tformat")
 t("Heavy Ammunition", "Munition Lourde", "_t")
-t("%d Ammo", "Munitions : %d", "tformat")
+t("%d Ammo", "Munitions : %d", "tformat")
 t("Has %d heavy ammunition loaded. Current heavy weapon will be unequiped when no ammunitions are left.", "Possède %d munition(s) lourde(s) chargée(s). L'arme lourde actuelle sera déséquipée lorsqu'il ne restera plus de munitions.", "tformat")
 t("Stormstrike", "Frappe de l'Orage", "_t")
 t("The target has been staggered, reducing all damage dealt by %d%%.", "La cible a été déséquilibrée, réduisant tous ses dégâts infligés de %d%%.", "tformat")
@@ -6442,15 +6442,15 @@ t("Demagnetized", "Démagnétisé", "_t")
 t("Beneficial effects of Magnetic Field lost.", "Effets bénéfiques du Champ Magnétique perdus.", "tformat")
 t("technomancy", "technomancie", "effect subtype")
 t("spell", "sort", "effect subtype")
-t("Galvanic Rods", "Tiges Galvaniques", "_t")
+t("Galvanic Rods", "Bâtonnets Galvaniques", "_t")
 t([[Rods available:
-]], [[Tiges disponibles :
+]], [[Bâtonnets disponibles :
 ]], "_t")
 t([[#LIGHT_GREEN#- Rod (%d): available
-]], [[#LIGHT_GREEN#- Tige (%d) : disponible
+]], [[#LIGHT_GREEN#- Tige (%d) : disponible
 ]], "tformat")
 t([[#LIGHT_RED#- Rod (%d): %d turns
-]], [[#LIGHT_RED#- Tige (%d) : %d tours
+]], [[#LIGHT_RED#- Tige (%d) : %d tours
 ]], "tformat")
 t("cunning", "ruse", "effect subtype")
 t("Incoming Disasters", "Désastres Imminents", "_t")
@@ -6471,16 +6471,16 @@ t("#Target# is crushed by the iron grip.", "#Target# est écrasé par la poigne 
 t("+Iron Grip", "+Poigne de Fer", "_t")
 t("#Target# is free from the iron grip.", "#Target# est libéré de la poigne de fer.", "_t")
 t("-Iron Grip", "-Poigne de Fer", "_t")
-t("Bullet Mastery: Overheated", "Maîtrise des Balles : Surchauffées", "_t")
-t("Bullets shot are overheated:  When striking their target, they set it on fire for %d fire damage over 5 turns", "Les balles tirées sont surchauffées : en frappant leur cible, elles l'enflamment pour %d dégâts de feu sur 5 tours.", "tformat")
+t("Bullet Mastery: Overheated", "Maîtrise des Balles : Surchauffées", "_t")
+t("Bullets shot are overheated:  When striking their target, they set it on fire for %d fire damage over 5 turns", "Les balles tirées sont surchauffées : en frappant leur cible, elles l'enflamment pour %d dégâts de feu sur 5 tours.", "tformat")
 t("#Target# tweaks some of %s bullets.", "#Target# ajuste certaines de %sses balles.", "tformat")
 t("+Bullet Mastery", "+Maîtrise des Balles", "_t")
-t("Bullet Mastery: Supercharged", "Maîtrise des Balles : Surchargé", "_t")
-t("Bullets shot are supercharged:  They can pass through multiple targets and have %d additional armour penetration.", "Les balles tirées sont surchargé : elles peuvent traverser plusieurs cibles et ont %d de pénétration d'armure supplémentaire.", "tformat")
-t("Bullet Mastery: Percussive", "Maîtrise des Balles : Percutantes", "_t")
-t("Bullets shot are percussive:  When striking, they have a %d%% chance to knock back and a %d%% chance to stun.", "Les balles tirées sont percutantes : en touchant, elles ont %d%% de chance de repousser et %d%% de chance d'assommer.", "tformat")
-t("Bullet Mastery: Combustive", "Maîtrise des Balles : Combustibles", "_t")
-t("Bullets shot are combustive:  When striking their target, they explode (radius 2) for %d fire damage.", "Les balles tirées sont combustibles : en touchant leur cible, elles explosent (rayon 2) pour %d dégâts de feu.", "tformat")
+t("Bullet Mastery: Supercharged", "Maîtrise des Balles : Surchargé", "_t")
+t("Bullets shot are supercharged:  They can pass through multiple targets and have %d additional armour penetration.", "Les balles tirées sont surchargé : elles peuvent traverser plusieurs cibles et ont %d de pénétration d'armure supplémentaire.", "tformat")
+t("Bullet Mastery: Percussive", "Maîtrise des Balles : Percutantes", "_t")
+t("Bullets shot are percussive:  When striking, they have a %d%% chance to knock back and a %d%% chance to stun.", "Les balles tirées sont percutantes : en touchant, elles ont %d%% de chance de repousser et %d%% de chance d'assommer.", "tformat")
+t("Bullet Mastery: Combustive", "Maîtrise des Balles : Combustibles", "_t")
+t("Bullets shot are combustive:  When striking their target, they explode (radius 2) for %d fire damage.", "Les balles tirées sont combustibles : en touchant leur cible, elles explosent (rayon 2) pour %d dégâts de feu.", "tformat")
 t("Uncanny Reload", "Rechargement Insolite", "_t")
 t("Firing steamguns does not consume shots.", "Tirer avec des pistolets à vapeur ne consomme pas de munitions.", "tformat")
 t("#Target# is focuses on firing.", "#Target# se concentre sur le tir.", "_t")
@@ -6494,7 +6494,7 @@ t("+Cloak", "+Cape", "_t")
 t("#Target# re-appears.", "#Target# réapparaît.", "_t")
 t("-Cloak", "-Cape", "_t")
 t("Pain Suppressor Salve", "Onguent Suppresseur de Douleur", "_t")
-t("Fight to the brink of death, can not die before going under -%d life (but life under 0 is not shown) and increases all resistances by %d%%.", "Combattez jusqu'au bord de la mort : impossible de mourir avant de tomber sous -%d de vie (mais la vie sous 0 n'est pas affichée), et augmente toutes les résistances de %d%%.", "tformat")
+t("Fight to the brink of death, can not die before going under -%d life (but life under 0 is not shown) and increases all resistances by %d%%.", "Combattez jusqu'au bord de la mort : impossible de mourir avant de tomber sous -%d de vie (mais la vie sous 0 n'est pas affichée), et augmente toutes les résistances de %d%%.", "tformat")
 t("#Target# uses a pain suppressor salve.", "#Target# utilise un onguent suppresseur de douleur.", "_t")
 t("+Pain Suppressor", "+Suppresseur de Douleur", "_t")
 t("#Target# is not affected anymore by the salve.", "#Target# n'est plus affecté par l'onguent.", "_t")
@@ -6545,10 +6545,10 @@ t("disease", "maladie", "effect subtype")
 t("Larvae Infestation", "Infestation de Larves", "_t")
 t("The target has been impregnated with %d developing ritch larvae which are feeding on it%s.  After a %d turn gestation period, each will burst out violently, dealing %0.2f physical and %0.2f fire damage to its host.", "La cible a été imprégnée de %d larve(s) de ritch en développement qui se nourrissent d'elle%s. Après une période de gestation de %d tours, chacune éclatera violemment, infligeant %0.2f dégâts physiques et %0.2f dégâts de feu à son hôte.", "tformat")
 t(" for %0.2f physical damage (increasing) each turn", ", infligeant %0.2f dégâts physiques (croissants) par tour", "tformat")
-t("#Target# is #ORANGE#INFESTED#LAST# with ritch larvae!", "#Target# est #ORANGE#INFESTÉ#LAST# de larves de ritch !", "_t")
+t("#Target# is #ORANGE#INFESTED#LAST# with ritch larvae!", "#Target# est #ORANGE#INFESTÉ#LAST# de larves de ritch !", "_t")
 t("+Larvae Infestation", "+Infestation de Larves", "_t")
 t("developing ", "en développement ", "_t")
-t("A %s #ORANGE#BURSTS OUT#LAST# of %s%s!", "Un(e) %s #ORANGE#JAILLIT#LAST# de %s%s !", "logSeen")
+t("A %s #ORANGE#BURSTS OUT#LAST# of %s%s!", "Un(e) %s #ORANGE#JAILLIT#LAST# de %s%s !", "logSeen")
 t(" but is crushed", " mais est écrasé", "_t")
 t("Tech Overload", "Surcharge Technologique", "_t")
 t("Doubles your maximum steam and stops steam regeneration.", "Double votre vapeur maximale et arrête la régénération de vapeur.", "tformat")
@@ -6564,7 +6564,7 @@ t("#Target# is assailed by an automated saw blade.", "#Target# est assailli par 
 t("+Explosive Wounds", "+Blessures Explosives", "_t")
 t("The saw embedded in #Target# flies back its source.", "La scie plantée dans #Target# retourne vers sa source.", "_t")
 t("-Explosive Wounds", "-Blessures Explosives", "_t")
-t("The saw drags #Source# towards #Target#!", "La scie entraîne #Source# vers #Target# !", "logCombat")
+t("The saw drags #Source# towards #Target#!", "La scie entraîne #Source# vers #Target# !", "logCombat")
 t("resistance", "résistance", "effect subtype")
 t("Subcutaneous Metallisation", "Métallisation Sous-Cutanée", "_t")
 t("All damage reduced by %d.", "Tous les dégâts réduits de %d.", "tformat")
@@ -6602,16 +6602,16 @@ t("#Target# is no longer seared.", "#Target# n'est plus roussi.", "_t")
 t("awesome", "incroyable", "effect subtype")
 t("Awesome Toss", "Lancer Spectaculaire", "_t")
 t("All resistances increased by %d%%, randomly attacks two foes each turn at random.", "Résistance générale augmentée de %d%%, attaque aléatoirement deux ennemis par tour.", "tformat")
-t("#Target# tosses steamguns in the air, awesome!", "#Target# lance ses pistolets à vapeur dans les airs, impressionnant !", "_t")
+t("#Target# tosses steamguns in the air, awesome!", "#Target# lance ses pistolets à vapeur dans les airs, impressionnant !", "_t")
 t("#Target# somehow catches the falling steamguns.", "#Target# parvient tant bien que mal à rattraper ses pistolets à vapeur qui retombent.", "_t")
 t("Marked for Death", "Condamné Marqué", "_t")
 t("Ranged defense reduced by %d, takes %d%% extra damage from all sources.", "Défense à distance réduite de %d, subit %d%% de dégâts supplémentaires de toutes sources.", "tformat")
-t("#Target# is marked!", "#Target# est marqué !", "_t")
+t("#Target# is marked!", "#Target# est marqué !", "_t")
 t("+Marked for Death", "+Marqué pour la Mort", "_t")
 t("powder", "poudre", "effect subtype")
 t("Itching Powder", "Poudre Grattante", "_t")
 t("The target is very itchy, causing their actions to fail.", "La cible est très irritée, faisant échouer ses actions.", "tformat")
-t("#Target# is very itching!", "#Target# se gratte frénétiquement !", "_t")
+t("#Target# is very itching!", "#Target# se gratte frénétiquement !", "_t")
 t("+Itching Powder", "+Poudre Grattante", "_t")
 t("#Target# regains their concentration.", "#Target# retrouve sa concentration.", "_t")
 t("-Itching Powder", "-Poudre Grattante", "_t")
@@ -6628,6 +6628,7 @@ t("+Magnetised", "+Magnétisé", "_t")
 t("#Target# is free from the magnetism.", "#Target# est libéré du magnétisme.", "_t")
 t("-Magnetised", "-Magnétisé", "_t")
 t("blood", "sang", "effect subtype")
+t("drain", "drainage", "effect subtype")
 t("heal", "soin", "effect subtype")
 t("Bloodstar", "Étoile de Sang", "_t")
 t("Continuously drain blood, dealing %0.2f physical damage per turn and healing the caster for half of it.", "Draine continuellement le sang, infligeant %0.2f dégâts physiques par tour et soignant le lanceur de la moitié de ce montant.", "tformat")
@@ -6643,7 +6644,7 @@ t("poison", "dégâts de poison", "effect subtype")
 t("blight", "fléau", "effect subtype")
 t("Metal Poisoning", "Empoisonnement aux Métaux", "_t")
 t("The target is poisoned with heavy metals, taking %0.2f blight damage per turn and decreasing their global speed by %d%%.", "La cible est empoisonnée par des métaux lourds, subissant %0.2f dégâts de fléau par tour et voyant sa vitesse globale diminuer de %d%%.", "tformat")
-t("#Target# is poisoned!", "#Target# est empoisonné !", "_t")
+t("#Target# is poisoned!", "#Target# est empoisonné !", "_t")
 t("+Metal Poisoning", "+Empoisonnement aux Métaux", "_t")
 t("#Target# is no longer poisoned.", "#Target# n'est plus empoisonné.", "_t")
 t("-Metal Poisoning", "-Empoisonnement aux Métaux", "_t")
@@ -6661,7 +6662,7 @@ t("#Target# is suffering less.", "#Target# souffre moins.", "_t")
 t("acid", "dégâts d'acide", "effect subtype")
 t("Acid Burn", "Brûlure Acide", "_t")
 t("The target has been splashed with acid, taking %0.2f acid damage per turn.", "La cible a été aspergée d'acide et subit %0.2f dégâts d'acide par tour.", "tformat")
-t("#Target# is covered in acid!", "#Target# est recouvert d'acide !", "_t")
+t("#Target# is covered in acid!", "#Target# est recouvert d'acide !", "_t")
 t("#Target# is free from the acid.", "#Target# n'est plus recouvert d'acide.", "_t")
 t("lightning", "foudre", "effect subtype")
 t("Static Shield", "Bouclier Statique", "_t")
@@ -6677,28 +6678,28 @@ t("Incendiary Grenade", "Grenade Incendiaire", "_t")
 t("The target is burning for %d fire damage each turn and taking %d%% increased damage from all sources.", "La cible brûle pour %d dégâts de feu par tour et subit %d%% dégâts augmentés de toutes sources.", "tformat")
 t("Healing Mist", "Brume de Soin", "_t")
 t("Newly applied status effects durations are reduced by %d%%.", "La durée des effets de statut nouvellement appliqués est réduite de %d%%.", "tformat")
-t("#ORCHID#%s has recovered!#LAST#", "#ORCHID#%s s'est rétabli !#LAST#", "logSeen")
+t("#ORCHID#%s has recovered!#LAST#", "#ORCHID#%s s'est rétabli !#LAST#", "logSeen")
 t("shield", "bouclier", "effect subtype")
 t("The target is surrounded by a charged shield, absorbing %d/%d damage before it crumbles. While this holds, they will project a bolt of lightning against a random enemy within range 7 each turn for %0.2f lightning damage.", "La cible est entourée d'un bouclier chargé, absorbant %d/%d dégâts avant de s'effondrer. Tant qu'il tient, elle projette chaque tour un éclair de foudre contre un ennemi aléatoire à portée 7, pour %0.2f dégâts de foudre.", "tformat")
-t("#target# surges with power!", "#target# est traversé d'une poussée de puissance !", "_t")
+t("#target# surges with power!", "#target# est traversé d'une poussée de puissance !", "_t")
 t("#target# looks less powerful.", "#target# semble moins puissant.", "_t")
 t("#SLATE#(%d absorbed)#LAST#", "#SLATE#(%d absorbé)#LAST#", "tformat")
-t("Your shield crumbles under the damage!", "Votre bouclier s'effondre sous les dégâts !", "logPlayer")
+t("Your shield crumbles under the damage!", "Votre bouclier s'effondre sous les dégâts !", "logPlayer")
 t("sense", "sens", "effect subtype")
 t("Hypervision Goggles", "Lunettes Hypervision", "_t")
 t("Improves senses, allowing the detection of enemies in radius %d and increasing resistance penetration by %d%%.", "Améliore les sens, permettant la détection des ennemis dans un rayon de %d et augmentant la pénétration de résistance de %d%%.", "tformat")
 t("AED", "DEA", "_t")
 t("If life is brought below 0, cancels the attack, heals for %d and deals %0.2f lightning damage in radius %d as well as dazing for 2 turns.", "Si la vie tombe sous 0, annule l'attaque, soigne de %d et inflige %0.2f dégâts de foudre dans un rayon de %d, tout en étourdissant pendant 2 tours.", "tformat")
-t("#Target# prepares their AED!", "#Target# prépare son DEA !", "_t")
+t("#Target# prepares their AED!", "#Target# prépare son DEA !", "_t")
 t("+AED", "+DEA", "_t")
 t("#Target#'s AED deactivates.", "Le DEA de #Target# se désactive.", "_t")
 t("-AED", "-DEA", "_t")
-t("%s's AED triggers!", "Le DEA de %s se déclenche !", "logSeen")
+t("%s's AED triggers!", "Le DEA de %s se déclenche !", "logSeen")
 t("Burning Phosphorous", "Phosphore Brûlant", "_t")
 t("The target is covered in burning chemicals, taking %0.2f fire damage each turn. Subsequent shots deal %0.2f fire damage, and if they fall below 25%% life they have a %d%% chance to panic.", "La cible est couverte de produits chimiques en combustion, subissant %0.2f dégâts de feu par tour. Les tirs suivants infligent %0.2f dégâts de feu, et si sa vie tombe sous 25%%, elle a %d%% de chance de paniquer.", "tformat")
 t("#F53CBE#%s resists the fear.", "#F53CBE#%s résiste à la peur.", "logSeen")
-t("#F53CBE#%s panics and flees from %s!", "#F53CBE#%s panique et fuit %s !", "logSeen")
-t("#F53CBE#%s panics but fails to flee from %s!", "#F53CBE#%s panique mais échoue à fuir %s !", "logSeen")
+t("#F53CBE#%s panics and flees from %s!", "#F53CBE#%s panique et fuit %s !", "logSeen")
+t("#F53CBE#%s panics but fails to flee from %s!", "#F53CBE#%s panique mais échoue à fuir %s !", "logSeen")
 t("Scorched", "Calciné", "_t")
 t("Fire resistance decreased by %d%%.", "Résistance au feu diminuée de %d%%.", "tformat")
 t("#Target# is scorched.", "#Target# est calciné.", "_t")
@@ -6706,11 +6707,11 @@ t("#Target# is no longer scorched.", "#Target# n'est plus calciné.", "_t")
 t("grapple", "agrippement", "effect subtype")
 t("Pincer Strike", "Frappe de Pince", "_t")
 t("The target is grappled by %s, pinning them, reducing attack, spell and mind speed by %d%% and subjecting them to an automatic tailsaw strike each turn for %d%% damage.", "La cible est agrippée par %s, l'immobilisant, réduisant sa vitesse d'attaque, de sort et mentale de %d%%, et la soumettant à une frappe automatique de scie de queue par tour, infligeant %d%% de dégâts.", "tformat")
-t("%s clamps its pincers down on #Target#!", "%s referme ses pinces sur #Target# !", "tformat")
+t("%s clamps its pincers down on #Target#!", "%s referme ses pinces sur #Target# !", "tformat")
 t("+Pincer Strike", "+Frappe de Pince", "_t")
 t("#Target# is free from %s's pincers.", "#Target# est libéré des pinces de %s.", "tformat")
 t("-Pincer Strike", "-Frappe de Pince", "_t")
-t("#Source# #LIGHT_RED#strikes down at#LAST# #Target#!", "#Source# #LIGHT_RED#frappe#LAST# #Target# !", "logCombat")
+t("#Source# #LIGHT_RED#strikes down at#LAST# #Target#!", "#Source# #LIGHT_RED#frappe#LAST# #Target# !", "logCombat")
 t("Reactive Armor", "Armure Réactive", "_t")
 t("Next melee or ranged attack that deals more than 8%% of maximum life is reduced by %d%% and triggers a radius %d conal explosion dealing %d%% steamgun damage. %d stacks remaining.", "La prochaine attaque de corps à corps ou à distance infligeant plus de 8%% de la vie maximale est réduite de %d%% et déclenche une explosion conique de rayon %d infligeant %d%% dégâts de pistolet à vapeur. %d cumul(s) restant(s).", "tformat")
 t("#LIGHT_BLUE#(%d reactive armor)#LAST#", "#LIGHT_BLUE#(%d armure réactive)#LAST#", "tformat")
@@ -6723,23 +6724,22 @@ t("Immune to miasma engine effects.", "Immunisé aux effets du Moteur à Miasme.
 t("Miasma Engine", "Moteur à Miasme", "_t")
 t("The target is surrounded by a toxic cloud or radius %d. Enemies within will suffer %d%% talent failure, %d%% reduced healing, and take %0.2f additional acid damage from melee and ranged attacks.", "La cible est entourée d'un nuage toxique d'un rayon de %d. Les ennemis à l'intérieur subissent %d%% de chance d'échec de talent, %d%% de soins réduits, et subissent %0.2f dégâts d'acide supplémentaires des attaques de corps à corps et à distance.", "tformat")
 t("Smogscreen", "Rideau de Miasme", "_t")
-t("%d%% chance to fully absorb any damaging actions.", "%d%% chance d'absorber entièrement tout dégât subi.", "tformat")
+t("%d%% chance to fully absorb any damaging actions.", "%d%% chances d'absorber entièrement tout dégât subi.", "tformat")
 t("Miasma", "Miasme", "_t")
 t("Affected by toxic chemicals. Has %d%% talent failure, %d%% reduced healing, and takes %0.2f additional acid damage from melee and ranged attacks.", "Affecté par des produits chimiques toxiques. A %d%% de chance d'échec de talent, %d%% de soins réduits, et subit %0.2f dégâts d'acide supplémentaires des attaques de corps à corps et à distance.", "tformat")
 t("Death From Above", "Mort Venue d'en Haut", "_t")
 t("Hovering in place, gaining %d%% evasion, %d%% movement speed and launching a powerful rocket barrage each turn.", "En vol stationnaire, gagnant %d%% d'évasion, %d%% de vitesse de déplacement, et lançant chaque tour un puissant barrage de roquettes.", "tformat")
-t("#Target# takes flight!", "#Target# prend son envol !", "_t")
+t("#Target# takes flight!", "#Target# prend son envol !", "_t")
 t("+Death From Above", "+Mort Venue d'en Haut", "_t")
 t("#Target# lands.", "#Target# atterrit.", "_t")
 t("-Death From Above", "-Mort Venue d'en Haut", "_t")
 t("Corrosive Flechette", "Boulon Corrosive", "_t")
-t("%d corrosive flechettes are embedded in the target. Each melee and ranged attack against them will cause a flechette to burst for %0.2f acid damage", "%d boulon(s) corrosive(s) sont plantées dans la cible. Chaque attaque de corps à corps ou à distance contre elle fait exploser une boulon pour %0.2f dégâts d'acide.", "tformat")
+t("%d corrosive flechettes are embedded in the target. Each melee and ranged attack against them will cause a flechette to burst for %0.2f acid damage", "%d boulon(s) corrosive(s) sont plantés dans la cible. Chaque attaque de corps à corps ou à distance contre elle fait exploser un boulon pour %0.2f dégâts d'acide.", "tformat")
 -- texte non traduit
 --[==[
 t("technique", "technique", "effect subtype")
 t("nature", "nature", "effect subtype")
 t("sil", "sil", "_t")
-t("drain", "drain", "effect subtype")
 t("Stimulus", "Stimulus", "_t")
 t("Overclock", "Overclock", "_t")
 t("+Overclock", "+Overclock", "_t")
@@ -6759,15 +6759,15 @@ t("By mounting a brain in a jar in a stralite frame this marvel will increases y
 t("Brain Flare", "Éclat Cérébral", "_t")
 t("By mounting a brain in a jar in a stralite frame this marvel will increases your mental resistances and to invade your foe's minds, taking control.", "En montant un cerveau dans un bocal au sein d'un cadre de stralite, cette merveille augmentera vos résistances mentales et vous permettra d'envahir l'esprit de vos ennemis pour en prendre le contrôle.", "_t")
 t("Waterproof Coating", "Revêtement Imperméable", "_t")
-t("Old cloak not keeping you as dry as it used to? A waterproof coating it just what you need!", "Votre vieux manteau ne vous garde plus aussi sec qu'avant ? Un revêtement imperméable est exactement ce qu'il vous faut !", "_t")
+t("Old cloak not keeping you as dry as it used to? A waterproof coating it just what you need!", "Votre vieux manteau ne vous garde plus aussi sec qu'avant ? Un revêtement imperméable est exactement ce qu'il vous faut !", "_t")
 t("Fireproof Coating", "Revêtement Ignifuge", "_t")
-t("New cloak doesn't have all the resistances you wanted? A fireproof coating it just what you need!", "Votre nouveau manteau n'a pas toutes les résistances que vous vouliez ? Un revêtement ignifuge est exactement ce qu'il vous faut !", "_t")
+t("New cloak doesn't have all the resistances you wanted? A fireproof coating it just what you need!", "Votre nouveau manteau n'a pas toutes les résistances que vous vouliez ? Un revêtement ignifuge est exactement ce qu'il vous faut !", "_t")
 t("Flash Powder", "Poudre Aveuglante", "_t")
-t("What is better than throwing sand in someone's face? Throwing sand that shines as bright as the Sun!", "Qu'y a-t-il de mieux que de jeter du sable au visage de quelqu'un ? Jeter du sable qui brille aussi fort que le Soleil !", "_t")
+t("What is better than throwing sand in someone's face? Throwing sand that shines as bright as the Sun!", "Qu'y a-t-il de mieux que de jeter du sable au visage de quelqu'un ? Jeter du sable qui brille aussi fort que le Soleil !", "_t")
 t("Itching Powder", "Poudre Grattante", "_t")
 t("The 'Crawling Ants' itching powder will distract your enemies from any complicated actions.", "La poudre grattante \"Fourmis Rampantes\" détournera vos ennemis de toute action compliquée.", "_t")
 t("Rogue's Gallery", "Galerie du Brigand", "_t")
-t("Lined with reactive mechanisms, this cloak is equipped for any situation you might possibly encounter, and several you couldn't possibly encounter!", "Doublée de mécanismes réactifs, cette cape est équipée pour toute situation que vous pourriez rencontrer, et plusieurs que vous ne pourriez jamais rencontrer !", "_t")
+t("Lined with reactive mechanisms, this cloak is equipped for any situation you might possibly encounter, and several you couldn't possibly encounter!", "Doublée de mécanismes réactifs, cette cape est équipée pour toute situation que vous pourriez rencontrer, et plusieurs que vous ne pourriez jamais rencontrer !", "_t")
 t("flash powder", "poudre aveuglante", "_t")
 t("fire opal", "opale de feu", "_t")
 t("pearl", "perle", "_t")
@@ -6794,13 +6794,13 @@ t("amethyst", "améthyste", "_t")
 t("Shocking Touch", "Toucher Choquant", "_t")
 t("Gives you the Electric Touch. Higher tiers will chain.", "Vous accorde le Toucher Électrique. Les paliers supérieurs enchaînent les cibles.", "_t")
 t("Deflection Field", "Champ de Déviation", "_t")
-t("Protect yourself with the Power of Magnetism! Attach this device to your belt and watch those bullets miss every time! (not guaranteed to work every time)", "Protégez-vous grâce au pouvoir du magnétisme ! Attachez ce dispositif à votre ceinture et regardez les balles vous manquer à chaque fois ! (Ne fonctionne pas de manière garantie à chaque fois.)", "_t")
+t("Protect yourself with the Power of Magnetism! Attach this device to your belt and watch those bullets miss every time! (not guaranteed to work every time)", "Protégez-vous grâce au pouvoir du magnétisme ! Attachez ce dispositif à votre ceinture et regardez les balles vous manquer à chaque fois ! (Ne fonctionne pas de manière garantie à chaque fois.)", "_t")
 t("Galvanic Retributor", "Distributeur de Représailles Galvanique", "_t")
-t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUTION against your attackers!", "Fortifiez votre bouclier avec de l'électricité et préparez-vous à déchaîner des REPRÉSAILLES GALVANIQUES contre vos attaquants !", "_t")
+t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUTION against your attackers!", "Fortifiez votre bouclier avec de l'électricité et préparez-vous à déchaîner des REPRÉSAILLES GALVANIQUES contre vos attaquants !", "_t")
 t("Shocking Edge", "Fil Choquant", "_t")
 t("Attaching a capacitor to your weapon in just the right way is a great way to shock your enemies.", "Attacher un condensateur à votre arme, de la bonne manière, est un excellent moyen d'électrocuter vos ennemis.", "_t")
-t("Steamsaw: Stormcutter", "Scie à Vapeur : Trancheorage", "_t")
-t("The pinnacle of steamsaws technology. Every one of your hits will unleash the power of the storm onto your foes, chaining between them and stunning them!", "Le summum de la technologie des scies à vapeur. Chacun de vos coups déchaînera la puissance de l'orage sur vos ennemis, se propageant entre eux et les assommant !", "_t")
+t("Steamsaw: Stormcutter", "Scie à Vapeur : Trancheorage", "_t")
+t("The pinnacle of steamsaws technology. Every one of your hits will unleash the power of the storm onto your foes, chaining between them and stunning them!", "Le summum de la technologie des scies à vapeur. Chacun de vos coups déchaînera la puissance de l'orage sur vos ennemis, se propageant entre eux et les assommant !", "_t")
 t("shocking edge", "fil choquant", "_t")
 t("fire opal", "opale de feu", "_t")
 t("pearl", "perle", "_t")
@@ -6809,11 +6809,11 @@ t("bloodstone", "pierre de sang", "_t")
 t("Voltaic Sentry", "Sentinelle Voltaïque", "_t")
 t("Just drop it down and watch the sparks fly when your enemies get near.", "Il suffit de la poser et de regarder les étincelles voler lorsque vos ennemis s'approchent.", "_t")
 t("Mental Stimulator", "Stimulateur Mental", "_t")
-t("Supercharge your thinking and give your brain a boost with the Mental Stimulator!", "Surchargez votre réflexion et boostez votre cerveau avec le Stimulateur Mental !", "_t")
+t("Supercharge your thinking and give your brain a boost with the Mental Stimulator!", "Surchargez votre réflexion et boostez votre cerveau avec le Stimulateur Mental !", "_t")
 t("Power Distributor", "Distributeur d'Énergie", "_t")
 t("The Power Distributor V2 ensures you have the energy where and when you need it, without any of the side effects like V1 had.", "Le Distributeur d'Énergie V2 vous garantit de l'énergie où et quand vous en avez besoin, sans les effets secondaires du modèle V1.", "_t")
 t("White Light Emitter", "Émetteur de Lumière Blanche", "_t")
-t("Add more light to your light!", "Ajoutez encore plus de lumière à votre lumière !", "_t")
+t("Add more light to your light!", "Ajoutez encore plus de lumière à votre lumière !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/tinkers/explosive.lua"
@@ -6821,20 +6821,20 @@ section "tome-orcs/data/tinkers/explosive.lua"
 t("Thunderclap Coating", "Revêtement de Coup de Tonnerre", "_t")
 t("Coat your weapon in a substance that will react destructively on impact, causing your attacks to burst out in an area.", "Enduisez votre arme d'une substance qui réagit de manière destructrice à l'impact, faisant exploser vos attaques en une zone.", "_t")
 t("Steamgun", "Pistolet à Vapeur", "_t")
-t("Dismantle any one sling, add some amazing steampower to it and make a powerful steamgun to fire a bullet hell at your foes!", "Démontez n'importe quelle fronde, ajoutez-y une incroyable puissance de vapeur, et fabriquez un puissant pistolet à vapeur pour déchaîner un enfer de balles sur vos ennemis !", "_t")
+t("Dismantle any one sling, add some amazing steampower to it and make a powerful steamgun to fire a bullet hell at your foes!", "Démontez n'importe quelle fronde, ajoutez-y une incroyable puissance de vapeur, et fabriquez un puissant pistolet à vapeur pour déchaîner un enfer de balles sur vos ennemis !", "_t")
 t("a sling (not unique)", "une fronde (non unique)", "_t")
-t("Convert which sling?", "Convertir quelle fronde ?", "_t")
+t("Convert which sling?", "Convertir quelle fronde ?", "_t")
 t("Converted %s into %s", "%s converti en %s", "log")
 t("Headlamp", "Lampe Frontale", "_t")
 t("So much more convenient than a lantern on your waist.", "Tellement plus pratique qu'une lanterne à la ceinture.", "_t")
 t("Ablative Armour", "Armure Ablative", "_t")
-t("Reinforcing your armour with explosions isn't as crazy as it sounds!  Adds armor and resists very large hits.", "Renforcer votre armure avec des explosions n'est pas aussi fou que ça en a l'air ! Ajoute de l'armure et résiste aux coups très puissants.", "_t")
+t("Reinforcing your armour with explosions isn't as crazy as it sounds!  Adds armor and resists very large hits.", "Renforcer votre armure avec des explosions n'est pas aussi fou que ça en a l'air ! Ajoute de l'armure et résiste aux coups très puissants.", "_t")
 t("Incendiary Groove", "Rainure Incendiaire", "_t")
 t("A special reservoir seeps liquid fire onto the weapon, adding fire damage and setting the ground on fire when you hit.", "Un réservoir spécial infuse l'arme de feu liquide, ajoutant des dégâts de feu et embrasant le sol lorsque vous touchez.", "_t")
 t("Thunder Grenade", "Grenade Tonnerre", "_t")
 t("Small radius, but stuns quite well.", "Petit rayon, mais assomme plutôt bien.", "_t")
-t("Steamgun: Payload", "Pistolet à Vapeur : Charge Utile", "_t")
-t("The pinnacle of steamguns technology. Critical strikes with this gun will feel like a massive explosion of flames! And it actually will be one!", "Le summum de la technologie des pistolets à vapeur. Les coups critiques avec cette arme donneront l'impression d'une explosion massive de flammes ! Et ce sera exactement le cas !", "_t")
+t("Steamgun: Payload", "Pistolet à Vapeur : Charge Utile", "_t")
+t("The pinnacle of steamguns technology. Critical strikes with this gun will feel like a massive explosion of flames! And it actually will be one!", "Le summum de la technologie des pistolets à vapeur. Les coups critiques avec cette arme donneront l'impression d'une explosion massive de flammes ! Et ce sera exactement le cas !", "_t")
 t("incendiary groove", "rainure incendiaire", "_t")
 t("fire opal", "opale de feu", "_t")
 t("pearl", "perle", "_t")
@@ -6884,7 +6884,7 @@ t("pearl", "perle", "_t")
 t("diamond", "diamant", "_t")
 t("bloodstone", "pierre de sang", "_t")
 t("Saw Projector", "Projecteur de Scie", "_t")
-t("A mechanical device for launching a spinning buzzsaw! What else could you want?", "Un dispositif mécanique pour lancer une scie circulaire tournante ! Que pourriez-vous demander de plus ?", "_t")
+t("A mechanical device for launching a spinning buzzsaw! What else could you want?", "Un dispositif mécanique pour lancer une scie circulaire tournante ! Que pourriez-vous demander de plus ?", "_t")
 t("Kinetic Stabiliser", "Stabilisateur Cinétique", "_t")
 t("Helps keep your feet on the ground, but still allows mobility.", "Aide à garder les pieds sur terre, tout en préservant la mobilité.", "_t")
 
@@ -6892,27 +6892,27 @@ t("Helps keep your feet on the ground, but still allows mobility.", "Aide à gar
 section "tome-orcs/data/tinkers/smith.lua"
 
 t("Steamsaw", "Scie à Vapeur", "_t")
-t("Dismantle any one handed sword/axe/mace, add some amazing steampower to it and make a powerful steamsaw to shred your foes to pieces!", "Démontez n'importe quelle épée, hache ou masse à une main, ajoutez-y une incroyable puissance de vapeur, et fabriquez une puissante scie à vapeur pour déchiqueter vos ennemis en morceaux !", "_t")
+t("Dismantle any one handed sword/axe/mace, add some amazing steampower to it and make a powerful steamsaw to shred your foes to pieces!", "Démontez n'importe quelle épée, hache ou masse à une main, ajoutez-y une incroyable puissance de vapeur, et fabriquez une puissante scie à vapeur pour déchiqueter vos ennemis en morceaux !", "_t")
 t("a one handed sword/axe/mace (not unique, without a special damage type)", "une épée, hache ou masse à une main (non unique, sans type de dégâts spécial)", "_t")
-t("Convert which weapon?", "Convertir quelle arme ?", "_t")
+t("Convert which weapon?", "Convertir quelle arme ?", "_t")
 t("Converted %s into %s", "%s converti en %s", "log")
 t("Focus Lens", "Lentille de Concentration", "_t")
-t("A simple contraption consisting of a gem and some metal to enhance your sight, detection and infravision! At tier 4 it even allows you to fight while blinded. #{italic}#Amazing!#{normal}#", "Une simple engeance composée d'une gemme et de métal pour améliorer votre vue, votre détection et votre infravision ! Au palier 4, elle vous permet même de combattre aveuglé. #{italic}#Incroyable !#{normal}#", "_t")
+t("A simple contraption consisting of a gem and some metal to enhance your sight, detection and infravision! At tier 4 it even allows you to fight while blinded. #{italic}#Amazing!#{normal}#", "Une simple engeance composée d'une gemme et de métal pour améliorer votre vue, votre détection et votre infravision ! Au palier 4, elle vous permet même de combattre aveuglé. #{italic}#Incroyable !#{normal}#", "_t")
 t("aquamarine", "aigue-marine", "_t")
 t("ruby", "rubis", "_t")
 t("diamond", "diamant", "_t")
 t("Toxic Cannister Launcher", "Lance-Cylindre Toxique", "_t")
-t("Amaze your friends with this cannister launcher which lets you project deadly poison clouds with but a wave of your hand. #{italic}#Deadly!#{normal}#", "Impressionnez vos amis avec ce lance-cylindre qui vous permet de projeter des nuages de poison mortel d'un simple geste de la main. #{italic}#Mortel !#{normal}#", "_t")
-t("Viral Needlegun", "Fusil à Aiguilles Viral", "_t")
-t("Blight is not dirty to a Tinker, it is useful! By combining blighted materials with a simple mechanical gun, you can fire a low damaging attack that infects foes with terrible diseases.", "Le fléau n'est pas sale pour un bricoleur, il est utile ! En combinant des matériaux infectés à une simple arme mécanique, vous pouvez tirer une attaque à faibles dégâts qui infecte vos ennemis de terribles maladies.", "_t")
+t("Amaze your friends with this cannister launcher which lets you project deadly poison clouds with but a wave of your hand. #{italic}#Deadly!#{normal}#", "Impressionnez vos amis avec ce lance-cylindre qui vous permet de projeter des nuages de poison mortel d'un simple geste de la main. #{italic}#Mortel !#{normal}#", "_t")
+t("Viral Needlegun", "Pistolet à Aiguilles Viral", "_t")
+t("Blight is not dirty to a Tinker, it is useful! By combining blighted materials with a simple mechanical gun, you can fire a low damaging attack that infects foes with terrible diseases.", "Le fléau n'est pas sale pour un bricoleur, il est utile ! En combinant des matériaux infectés à une simple arme mécanique, vous pouvez tirer une attaque à faibles dégâts qui infecte vos ennemis de terribles maladies.", "_t")
 t("Razor Edge", "Fil de Rasoir", "_t")
 t("Properly working and tempering a metal can make it harder than normal, and hold a sharper edge.", "Travailler et tremper correctement un métal peut le rendre plus dur que la normale, et lui conférer un tranchant plus affûté.", "_t")
 t("Armour Reinforcement", "Renforcement d'Armure", "_t")
-t("Want more defense? Wear more armour!", "Vous voulez plus de défense ? Portez plus d'armure !", "_t")
+t("Want more defense? Wear more armour!", "Vous voulez plus de défense ? Portez plus d'armure !", "_t")
 t("Crystal Edge", "Lame de Cristal", "_t")
-t("Adding a crystal blade to your weapon will make it the flashiest around! (with added light damage and increased critical multiplier)", "Ajouter une lame de cristal à votre arme en fera la plus tape-à-l'oeil des environs ! (avec des dégâts de lumière supplémentaires et un multiplicateur critique augmenté)", "_t")
+t("Adding a crystal blade to your weapon will make it the flashiest around! (with added light damage and increased critical multiplier)", "Ajouter une lame de cristal à votre arme en fera la plus tape-à-l'oeil des environs ! (avec des dégâts de lumière supplémentaires et un multiplicateur critique augmenté)", "_t")
 t("Crystal Plating", "Placage de Cristal", "_t")
-t("Boring armour not fancy enough? Bling it up with crystal plating!  Increases all of your base stats.", "Votre armure terne n'est pas assez sophistiquée ? Faites-la briller avec un placage de cristal ! Augmente toutes vos caractéristiques de base.", "_t")
+t("Boring armour not fancy enough? Bling it up with crystal plating!  Increases all of your base stats.", "Votre armure terne n'est pas assez sophistiquée ? Faites-la briller avec un placage de cristal ! Augmente toutes vos caractéristiques de base.", "_t")
 t("Hands of Creation", "Mains de la Création", "_t")
 t("From your hands have been wrought incredible works. Your works have been forged in fire, and so have you.", "De vos mains sont nées des oeuvres extraordinaires. Vos créations ont été forgées dans le feu, tout comme vous.", "_t")
 t("shocking touch", "toucher choquant", "_t")
@@ -6924,7 +6924,7 @@ t("Adding metal spikes to anything makes it more dangerous. (and also unwieldy a
 t("Silver Filigree", "Filigrane d'Argent", "_t")
 t("In addition to making a weapon look more fancy, it also makes it more deadly against undead and other nasties.", "En plus de rendre une arme plus élégante, cela la rend aussi plus mortelle contre les morts-vivants et autres créatures répugnantes.", "_t")
 t("Back Support", "Soutien Lombaire", "_t")
-t("Just what you need to support your back when lifting heavy things; like armour, weapons or Yetis.", "Exactement ce qu'il vous faut pour soutenir votre dos en soulevant des choses lourdes ; comme des armures, des armes, ou des yétis.", "_t")
+t("Just what you need to support your back when lifting heavy things; like armour, weapons or Yetis.", "Exactement ce qu'il vous faut pour soutenir votre dos en soulevant des choses lourdes ; comme des armures, des armes, ou des yétis.", "_t")
 t("Grounding Strap", "Sangle de Mise à la Terre", "_t")
 t("Keeping yourself grounded is very important, especially around lightning mages.  Increases lightning and stun resistance.", "Rester ancré au sol est très important, surtout à proximité de mages de la foudre. Augmente la résistance à la foudre et à l'assommement.", "_t")
 -- texte non traduit
@@ -6969,20 +6969,20 @@ t("Poison grooves can be attached to weapons to apply a stacking poison on attac
 t("Viral Injector", "Injecteur Viral", "_t")
 t("Viral grooves allow your weapons to apply an infectious agent on contact, dealing immediate blight damage and reducing their highest stat.  While this strain is effective it lacks the ability to spread or adapt to its hosts weaknesses.  Perhaps there are better methods to be found.", "Les rainures virales permettent à vos armes d'appliquer un agent infectieux au contact, infligeant des dégâts de fléau immédiats et réduisant la caractéristique la plus élevée de la cible. Bien que cette souche soit efficace, elle manque de la capacité à se propager ou à s'adapter aux faiblesses de son hôte. Peut-être existe-t-il de meilleures méthodes à découvrir.", "_t")
 t("Life Support Suit", "Combinaison d'Assistance Vitale", "_t")
-t("Apply your extensive therapeutics knowledge to try and defeat death itself!", "Appliquez votre vaste connaissance thérapeutique pour tenter de vaincre la mort elle-même !", "_t")
+t("Apply your extensive therapeutics knowledge to try and defeat death itself!", "Appliquez votre vaste connaissance thérapeutique pour tenter de vaincre la mort elle-même !", "_t")
 t("unstoppable force salve", "onguent de force implacable", "_t")
 t("fire opal", "opale de feu", "_t")
 t("pearl", "perle", "_t")
 t("diamond", "diamant", "_t")
 t("bloodstone", "pierre de sang", "_t")
 t("Second Skin", "Seconde Peau", "_t")
-t("Not only does it help seal wounds, protecting you from bleeding and enhancing your healing, it also protects from armour chafe!", "Non seulement cela aide à sceller les plaies, vous protégeant des saignements et améliorant vos soins, mais cela protège également des irritations dues à l'armure !", "_t")
+t("Not only does it help seal wounds, protecting you from bleeding and enhancing your healing, it also protects from armour chafe!", "Non seulement cela aide à sceller les plaies, vous protégeant des saignements et améliorant vos soins, mais cela protège également des irritations dues à l'armure !", "_t")
 t("Air Recycler", "Recycleur d'Air", "_t")
 t("Helps keep your airway open and lets you hold your breath longer.", "Aide à garder vos voies respiratoires dégagées et vous permet de retenir votre souffle plus longtemps.", "_t")
 t("Moss Tread", "Foulée Moussue", "_t")
-t("Where you walk nature grows! Well moss. Sticky moss.", "Là où vous marchez, la nature pousse ! Enfin, de la mousse. De la mousse collante.", "_t")
+t("Where you walk nature grows! Well moss. Sticky moss.", "Là où vous marchez, la nature pousse ! Enfin, de la mousse. De la mousse collante.", "_t")
 t("Fungal Web", "Toile Fongique", "_t")
-t("This mesh of fungal threads absorbs nutrients for salves to provide you with added healing!", "Ce maillage de filaments fongiques absorbe des nutriments pour que les onguents vous procurent un soin supplémentaire !", "_t")
+t("This mesh of fungal threads absorbs nutrients for salves to provide you with added healing!", "Ce maillage de filaments fongiques absorbe des nutriments pour que les onguents vous procurent un soin supplémentaire !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/tinkers.lua"
@@ -7025,27 +7025,27 @@ t("human", "humain", "entity subtype")
 t("Crimson Templar John", "John, Templier Souillé", "entity name")
 t([[Where you once saw a warrior bathed in light, whom in an other life you could have even respected, you now see only hatred.
 This warrior's once glowing armor now emits a sinister crimson light. As he marches towards you can see his eyes, they are empty.]], [[Là où vous voyiez autrefois un guerrier baigné de lumière, quelqu'un que vous auriez pu, dans une autre vie, même respecter, vous ne voyez plus désormais que de la haine.
-L'armure autrefois rayonnante de ce guerrier émet maintenant une sinistre lumière cramoisie. Tandis qu'il marche vers vous, vous voyez ses yeux : ils sont vides.]], "_t")
+L'armure autrefois rayonnante de ce guerrier émet maintenant une sinistre lumière cramoisie. Tandis qu'il marche vers vous, vous voyez ses yeux : ils sont vides.]], "_t")
 t([[Where you once saw a warrior bathed in light, whom in an other life you could have even respected, you now see only hatred.
 This warrior's once glowing armor now emits a sinister crimson light. As he marches towards your foes you can see his eyes, they are empty.]], [[Là où vous voyiez autrefois un guerrier baigné de lumière, quelqu'un que vous auriez pu, dans une autre vie, même respecter, vous ne voyez plus désormais que de la haine.
-L'armure autrefois rayonnante de ce guerrier émet maintenant une sinistre lumière cramoisie. Tandis qu'il marche vers vos ennemis, vous voyez ses yeux : ils sont vides.]], "_t")
+L'armure autrefois rayonnante de ce guerrier émet maintenant une sinistre lumière cramoisie. Tandis qu'il marche vers vos ennemis, vous voyez ses yeux : ils sont vides.]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/cave-hatred/objects.lua"
 
-t("schematic: Rogue's Gallery", "schéma : Galerie du Brigand", "entity name")
+t("schematic: Rogue's Gallery", "schéma : Galerie du Brigand", "entity name")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/cave-hatred/zone.lua"
 
 t("Cave of Hatred", "Caverne de la Haine", "_t")
-t("#CRIMSON#You feel a great power nearby!", "#CRIMSON#Vous sentez un grand pouvoir à proximité !", "saySimple")
+t("#CRIMSON#You feel a great power nearby!", "#CRIMSON#Vous sentez un grand pouvoir à proximité !", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/dominion-port/grids.lua"
 
 t("stale sewer water", "eau stagnante d'égout", "entity name")
-t("#Source# poisons #Target#!", "#Source# empoisonne #Target# !", "logCombat")
+t("#Source# poisons #Target#!", "#Source# empoisonne #Target# !", "logCombat")
 t("floor", "sol", "entity type")
 t("sand", "sable", "entity subtype")
 t("previous level", "niveau précédent", "entity name")
@@ -7060,7 +7060,7 @@ t("booty chest", "coffre de butin", "entity name")
 t("- #GOLD#%0.2f gold#LAST# worth of money", "- des objets d'une valeur de #GOLD#%0.2f pièces d'or#LAST#", "tformat")
 t("Booty chest", "Coffre de Butin", "_t")
 t([[You plunder the chest and gain:
-]], [[Vous pillez le coffre et obtenez :
+]], [[Vous pillez le coffre et obtenez :
 ]], "_t")
 t("chest (plundered)", "coffre (pillé)", "_t")
 
@@ -7068,7 +7068,7 @@ t("chest (plundered)", "coffre (pillé)", "_t")
 section "tome-orcs/data/zones/dominion-port/npcs.lua"
 
 t("Admiral Korbek", "Amiral Korbek", "entity name")
-t("This old troll stands tall and proud in somewhat ornate clothing; it's clear he is an important figure. He holds in his right hand a wicked looking blade, and in his left hand what seems to be an antique handgun.", "Ce vieux troll se tient grand et fier, vêtu de vêtements plutôt ornés ; il est clair qu'il s'agit d'une figure importante. Il tient dans sa main droite une lame à l'aspect vicieux, et dans sa main gauche ce qui semble être un pistolet ancien.", "_t")
+t("This old troll stands tall and proud in somewhat ornate clothing; it's clear he is an important figure. He holds in his right hand a wicked looking blade, and in his left hand what seems to be an antique handgun.", "Ce vieux troll se tient grand et fier, vêtu de vêtements plutôt ornés ; il est clair qu'il s'agit d'une figure importante. Il tient dans sa main droite une lame à l'aspect vicieux, et dans sa main gauche ce qui semble être un pistolet ancien.", "_t")
 t("mutant snake", "serpent mutant", "entity name")
 t("This snake seems to... thrive... in the polluted water of the sewers.", "Ce serpent semble... prospérer... dans l'eau polluée des égouts.", "_t")
 t("Captured Yeti Behemoth", "Yéti Béhémoth Capturé", "entity name")
@@ -7087,7 +7087,7 @@ t("A report.", "Un rapport.", "_t")
 t("flesh", "chair", "entity type")
 t("Yeti's Muscle Tissue (Behemoth)", "Tissu Musculaire de Yéti (Béhémoth)", "entity name")
 t("flesh", "chair", "_t")
-t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
+t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
 t("You cannot bring yourself to drop the %s", "Vous ne pouvez pas vous résoudre à jeter %s", "logPlayer")
 -- texte non traduit
 --[==[
@@ -7099,12 +7099,12 @@ t("muscle", "muscle", "entity subtype")
 section "tome-orcs/data/zones/dominion-port/zone.lua"
 
 t("Dominion Port", "Port du Dominion", "_t")
-t("Dominion Port: Sewers 1", "Port du Dominion : Égouts 1", "_t")
-t("Dominion Port: Sewers 2", "Port du Dominion : Égouts 2", "_t")
-t("Dominion Port: Tower", "Port du Dominion : Tour", "_t")
-t("Dominion Port ???", "Port du Dominion : ???", "_t")
+t("Dominion Port: Sewers 1", "Port du Dominion : Égouts 1", "_t")
+t("Dominion Port: Sewers 2", "Port du Dominion : Égouts 2", "_t")
+t("Dominion Port: Tower", "Port du Dominion : Tour", "_t")
+t("Dominion Port ???", "Port du Dominion : ???", "_t")
 t("Dominion's Port Tower", "Tour du Port du Dominion", "_t")
-t("As you enter you see the door lock behind you. It's a trap!", "En entrant, vous voyez la porte se verrouiller derrière vous. C'est un piège !", "_t")
+t("As you enter you see the door lock behind you. It's a trap!", "En entrant, vous voyez la porte se verrouiller derrière vous. C'est un piège !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/gates-of-morning/grids.lua"
@@ -7116,11 +7116,11 @@ t("rockwall", "mur de roche", "entity type")
 t("grass", "herbe", "entity subtype")
 t("Sunwall mountain", "Montagnes du Mur Solaire", "entity name")
 t("Way into the caves", "Chemin vers les cavernes", "entity name")
-t("Farportal: Last Hope", "Portail Lointain : Dernier Espoir", "entity name")
+t("Farportal: Last Hope", "Portail Lointain : Dernier Espoir", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use. You have no idea if it is even two-way.
 This one seems to go near the town of Last Hope in Maj'Eyal.]], [[Un portail lointain permet de parcourir des distances incroyables en un clin d'oeil. Son utilisation nécessite généralement un objet externe. On ignore même s'il est bidirectionnel.
 Celui-ci semble mener près de la ville de Dernier Espoir en Maj'Eyal.]], "_t")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#Vous pénétrez dans le portail tourbillonnant et, en un clin d'œil, vous vous retrouvez aux abords de Dernier Espoir, sans aucune trace du portail...", "_t")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#Vous pénétrez dans le portail tourbillonnant et, en un clin d'oeil, vous vous retrouvez aux abords de Dernier Espoir, sans aucune trace du portail...", "_t")
 t("wall", "mur", "entity type")
 t("cracks", "fissures", "entity subtype")
 t("huge crack in the floor", "une énorme crevasse dans le sol", "entity name")
@@ -7132,13 +7132,14 @@ t("humanoid", "humanoïde", "entity type")
 t("human", "humain", "entity subtype")
 t("High Sun Paladin Aeryn", "Aeryn, Haute Paladine Solaire", "entity name")
 t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "Une femme magnifique, vêtue d'une armure de plates étincelante. Elle dégage une puissance incroyable.", "_t")
-t("#LIGHT_RED#%s concentrates and casts a powerful shield!", "#LIGHT_RED#%s se concentre et invoque un puissant bouclier !", "_t")
-t("#GOLD#Before she falls, Aeryn manages to cast a powerful shield!", "#GOLD#Avant de tomber, Aeryn parvient à invoquer un puissant bouclier !", "saySimple")
+t("#LIGHT_RED#%s concentrates and casts a powerful shield!", "#LIGHT_RED#%s se concentre et invoque un puissant bouclier !", "_t")
+t("#GOLD#Before she falls, Aeryn manages to cast a powerful shield!", "#GOLD#Avant de tomber, Aeryn parvient à invoquer un puissant bouclier !", "saySimple")
 t("halfling pyremaster", "maître du bûcher halfelin", "entity name")
 t("halfling", "halfelin", "entity subtype")
-t("This tiny ball of fiery hatred came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "Cette minuscule boule de haine ardente est venue au Mur Solaire en renfort des Royaumes Alliés. Il va le regretter !", "_t")
+t("This tiny ball of fiery hatred came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "Cette minuscule boule de haine ardente est venue au Mur Solaire en renfort des Royaumes Alliés. Il va le regretter !", "_t")
 t("shalore liberator", "libérateur shaloréen", "entity name")
-t("A powerful shalore brawler that came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "Un puissant lutteur shaloréen venu au Mur Solaire en renfort des Royaumes Alliés. Il va le regretter !", "_t")
+t("shalore", "shaloréen", "entity subtype")
+t("A powerful shalore brawler that came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "Un puissant lutteur shaloréen venu au Mur Solaire en renfort des Royaumes Alliés. Il va le regretter !", "_t")
 t("immovable", "inamovible", "entity type")
 t("orb", "orbe", "entity subtype")
 t("sun orb", "orbe solaire", "entity name")
@@ -7149,7 +7150,6 @@ t("elf", "elfe", "entity subtype")
 t("Limmir the Jeweler", "Limmir le Joaillier", "entity name")
 -- texte non traduit
 --[==[
-t("shalore", "shalore", "entity subtype")
 t("Melnela", "Melnela", "entity name")
 --]==]
 
@@ -7172,13 +7172,13 @@ section "tome-orcs/data/zones/gates-of-morning/traps.lua"
 
 t("Impenetrable Plates", "Plaques Impénétrables", "entity name")
 t("Quality Leather", "Cuir de Qualité", "entity name")
-t("Arcane Cloth", "Tissus Arcanique", "entity name")
+t("Arcane Cloth", "Tissus Arcaniques", "entity name")
 t("Swordmaster", "Maître d'Armes", "entity name")
 t("Night Affairs", "Affaires Nocturnes", "entity name")
 t("Orc Cutters", "Trancheurs d'Orcs", "entity name")
 t("Mauling for Brutes", "Mutilateurs pour Brutes", "entity name")
 t("Bows and Slings", "Arcs et Frondes", "entity name")
-t("Sook's Arcane Goodness", "Friandises Arcanique de Sook", "entity name")
+t("Sook's Arcane Goodness", "Friandises Arcaniques de Sook", "entity name")
 t("Sarah's Herbal Infusions", "Essences Herbaliques de Sarah", "entity name")
 t("Sook's Runes and other Harmless Contraptions", "Runes de Sook et autres Inventions Inoffensives", "entity name")
 t("Zemekkys Home", "Demeure de Zemekkys", "entity name")
@@ -7210,7 +7210,7 @@ t("Whoever tortured and tormented this yeti did an amazing job of pain and destr
 ------------------------------------------------
 section "tome-orcs/data/zones/gem/objects.lua"
 
-t("lore", "histoire", "entity type")
+t("lore", "chronique", "entity type")
 t("disk", "disque", "entity subtype")
 t("disk", "disque", "_t")
 t([[A strange black disk found in the G.E.M.
@@ -7219,11 +7219,11 @@ Vous n'avez aucune idée de la manière de l'utiliser.]], "_t")
 t("erratic scribblings", "griffonnages erratiques", "entity name")
 t("A journal.", "Un journal.", "_t")
 t("..", "...", "entity name")
-t("schematic: Steam Powered Armour", "schéma : Armure à Vapeur", "entity name")
+t("schematic: Steam Powered Armour", "schéma : Armure à Vapeur", "entity name")
 t("flesh", "chair", "entity type")
 t("Yeti's Muscle Tissue (Mech)", "Tissu Musculaire de Yéti (Méca)", "entity name")
 t("flesh", "chair", "_t")
-t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
+t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
 t("You cannot bring yourself to drop the %s", "Vous ne pouvez pas vous résoudre à jeter %s", "logPlayer")
 -- texte non traduit
 --[==[
@@ -7257,15 +7257,15 @@ t("way back", "chemin du retour", "entity name")
 section "tome-orcs/data/zones/internment-camp/npcs.lua"
 
 t("%s (subdued)", "%s (soumis)", "tformat")
-t("This body is fun!", "Ce corps est amusant !", "_t")
-t("I present you my latest orc-toy!", "Je vous présente mon dernier jouet-orc !", "_t")
-t("Crush this body, crush it!", "Écrasez ce corps, écrasez-le !", "_t")
-t("I am everywhere, you can't defeat me!", "Je suis partout, vous ne pouvez pas me vaincre !", "_t")
+t("This body is fun!", "Ce corps est amusant !", "_t")
+t("I present you my latest orc-toy!", "Je vous présente mon dernier jouet-orc !", "_t")
+t("Crush this body, crush it!", "Écrasez ce corps, écrasez-le !", "_t")
+t("I am everywhere, you can't defeat me!", "Je suis partout, vous ne pouvez pas me vaincre !", "_t")
 t("humanoid", "humanoïde", "entity type")
 t("halfling", "halfelin", "entity subtype")
 t("Mindwall", "Barment", "entity name")
-t("You should be parked with the others!", "Vous devriez être parqué avec les autres !", "_t")
-t("You have no place in this new world!", "Vous n'avez pas de place dans ce nouveau monde !", "_t")
+t("You should be parked with the others!", "Vous devriez être parqué avec les autres !", "_t")
+t("You have no place in this new world!", "Vous n'avez pas de place dans ce nouveau monde !", "_t")
 t("Your mind looks delicious...", "Votre esprit a l'air délicieux...", "_t")
 t("I hunger for more brains...", "J'ai faim de plus de cerveaux...", "_t")
 t("#YELLOW#Mindwall focuses his thoughts on your mind.  You feel extremely confused.", "#YELLOW#Barment concentre ses pensées sur votre esprit. Vous vous sentez extrêmement confus.", "logPlayer")
@@ -7294,7 +7294,7 @@ t("Internment Camp (Vor)", "Camp d'Internement (Vor)", "_t")
 t("Internment Camp (Gorbat)", "Camp d'Internement (Gorbat)", "_t")
 t("Internment Camp (Grushnak)", "Camp d'Internement (Grushnak)", "_t")
 t("Strange Clearing", "Clairière Étrange", "_t")
-t("Freedom! Let's rally to Kruk Pride!", "Liberté ! Ralliez-vous à la Fierté Kruk !", "_t")
+t("Freedom! Let's rally to Kruk Pride!", "Liberté ! Ralliez-vous à la Fierté Kruk !", "_t")
 t("Mindwall", "Barment", "_t")
 t([[Mindwall's will falters and reveals the truth about your surroundings.
 
@@ -7309,8 +7309,8 @@ t("floor", "sol", "entity type")
 t("floor", "sol", "entity subtype")
 t("locked chest", "coffre verrouillé", "entity name")
 t("Locked Chest", "Coffre Verrouillé", "_t")
-t("Open the chest with Kaltor's key?", "Ouvrir le coffre avec la clé de Kaltor ?", "_t")
-t("#GOLD#An object rolls from the chest!", "#GOLD#Un objet roule hors du coffre !", "logSeen")
+t("Open the chest with Kaltor's key?", "Ouvrir le coffre avec la clé de Kaltor ?", "_t")
+t("#GOLD#An object rolls from the chest!", "#GOLD#Un objet roule hors du coffre !", "logSeen")
 t("chest (opened)", "coffre (ouvert)", "_t")
 t("Open", "Ouvrir", "_t")
 t("Leave", "Partir", "_t")
@@ -7336,7 +7336,7 @@ t("A simple leather armour of excellent facture that has been craftily enhanced 
 t("When you take a hit of more than 10% of your total life the suit's motors activate for the next turn, displacing you before any blow could hit you.", "Lorsque vous subissez un coup dépassant 10% de votre vie totale, les moteurs de la combinaison s'activent pour le tour suivant, vous déplaçant avant qu'un coup ne puisse vous toucher.", "_t")
 t("Brilliant Auto-loading Orc Expeller", "Brillant Expulseur d'Orcs à Auto-Chargement", "entity name")
 t("expensive gun", "pistolet coûteux", "_t")
-t("A finely crafted gun, designed specifically to kill orcs. And giants somehow!", "Une arme finement forgée, conçue spécifiquement pour tuer les orcs. Et, on ne sait comment, les géants aussi !", "_t")
+t("A finely crafted gun, designed specifically to kill orcs. And giants somehow!", "Une arme finement forgée, conçue spécifiquement pour tuer les orcs. Et, on ne sait comment, les géants aussi !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/kaltor-shop/zone.lua"
@@ -7358,11 +7358,11 @@ t("underwater luminous algae", "algues lumineuses sous-marines", "entity name")
 section "tome-orcs/data/zones/krimbul/npcs.lua"
 
 t("Nektosh the One-Horned", "Nektosh le Monocorne", "entity name")
-t("A withered Whitehoof, with two horns that curve over his head and spiral into a cone.  The tip of his \"horn\" glows intensely, but is slowly fading; he acts confident, but his darting, wild eyes reveal panic behind them.", "Un Sabot-Blanc décharné, avec deux cornes qui se courbent au-dessus de sa tête et s'enroulent en cône. La pointe de sa \"corne\" brille intensément, mais s'estompe lentement ; il affiche une assurance apparente, mais ses yeux fous et fuyants trahissent la panique qui se cache derrière.", "_t")
-t("KNOW MY POWER, FOOLISH MORTAL!", "CONNAIS MA PUISSANCE, STUPIDE MORTEL !", "_t")
-t("Stop--  stop moving and this will be over before you can feel pain!  STOP!", "Arrête-- arrête de bouger et ce sera fini avant que tu ne sentes la douleur ! ARRÊTE !", "_t")
+t("A withered Whitehoof, with two horns that curve over his head and spiral into a cone.  The tip of his \"horn\" glows intensely, but is slowly fading; he acts confident, but his darting, wild eyes reveal panic behind them.", "Un Sabot-Blanc décharné, avec deux cornes qui se courbent au-dessus de sa tête et s'enroulent en cône. La pointe de sa \"corne\" brille intensément, mais s'estompe lentement ; il affiche une assurance apparente, mais ses yeux fous et fuyants trahissent la panique qui se cache derrière.", "_t")
+t("KNOW MY POWER, FOOLISH MORTAL!", "CONNAIS MA PUISSANCE, STUPIDE MORTEL !", "_t")
+t("Stop--  stop moving and this will be over before you can feel pain!  STOP!", "Arrête-- arrête de bouger et ce sera fini avant que tu ne sentes la douleur ! ARRÊTE !", "_t")
 t("No...  come on, come on, there has to be something left...", "Non... allez, allez, il doit bien rester quelque chose...", "_t")
-t("...it's gone...  FINE!  I don't need that power to destroy you!", "...c'est parti... TRÈS BIEN ! Je n'ai pas besoin de ce pouvoir pour te détruire !", "_t")
+t("...it's gone...  FINE!  I don't need that power to destroy you!", "...c'est parti... TRÈS BIEN ! Je n'ai pas besoin de ce pouvoir pour te détruire !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/krimbul/objects.lua"
@@ -7372,8 +7372,8 @@ t("A paper scrap.", "Un bout de papier.", "_t")
 t("Visage of Nektosh", "Visage de Nektosh", "entity name")
 t("horned helm", "heaume à cornes", "_t")
 t("You always thought his horns looked kind of stupid, to be honest.", "Pour être honnête, vous avez toujours trouvé ses cornes plutôt ridicules.", "_t")
-t("Increases your maximum stacks of Death Momentum by 1.", "Augmente votre cumul maximum d'Élan de la Mort de 1.", "_t")
-t("#DARK_BLUE#This helm is your birthright! Deathright? Whichever.", "#DARK_BLUE#Ce heaume est votre droit de naissance ! Ou de mort, peu importe.", "logPlayer")
+t("Increases your maximum stacks of Death Momentum by 1.", "Augmente votre cumul maximum d'Élan de Mort de 1.", "_t")
+t("#DARK_BLUE#This helm is your birthright! Deathright? Whichever.", "#DARK_BLUE#Ce heaume est votre droit de naissance ! Ou de mort, peu importe.", "logPlayer")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/krimbul/zone.lua"
@@ -7397,20 +7397,20 @@ t("A strangely humanoid shaped-ghost, blurring in and out of existence as its fo
 t("Soon...", "Bientôt...", "_t")
 t("The day is drawing near...", "Le jour approche...", "_t")
 t("They will come back...", "Ils reviendront...", "_t")
-t("It is approaching...", "Ca approche...", "_t")
+t("It is approaching...", "Ça approche...", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/lost-city/objects.lua"
 
-t("schematic: Payload", "schéma : Charge Utile", "entity name")
+t("schematic: Payload", "schéma : Charge Utile", "entity name")
 t("The Forgotten", "L'Oubliée", "entity name")
 t("pale mindstar", "étoile d'âme pâle", "_t")
 t("A strange mindstar, overgrown with granite and cracked. It seems incredibly ancient and horribly damaged, but still functions.", "Une étrange étoile d'âme, envahie de granit et fissurée. Elle semble incroyablement ancienne et horriblement endommagée, mais fonctionne encore.", "_t")
 t("confuse all enemies in radius 3 for 5 turns", "confond tous les ennemis dans un rayon de 3 pendant 5 tours", "_t")
-t("%s resists!", "%s résiste !", "logSeen")
+t("%s resists!", "%s résiste !", "logSeen")
 t("The Cage", "La Cage", "entity name")
 t("thick leather cap", "épais bonnet de cuir", "_t")
-t("Nothing will ever reach you again.", "Plus rien ne vous atteindra jamais plus.", "_t")
+t("Nothing will ever reach you again.", "Plus rien ne vous atteindra jamais.", "_t")
 t("You are immune to mental status effects.", "Vous êtes immunisé aux effets de statut mentaux.", "_t")
 
 ------------------------------------------------
@@ -7442,9 +7442,9 @@ t("The noble features on the face of this giantess contrast heavily with the evi
 t("Council Member Tormak", "Membre du Conseil Tormak", "entity name")
 t("A master in all things arcane, Tormak stands in your way, steadfast in his resolution to crush you under his mighty spells.", "Maître en toutes choses arcaniques, Tormak se dresse sur votre chemin, ferme dans sa résolution de vous écraser sous ses puissants sorts.", "_t")
 t("Council Member Pendor", "Membre du Conseil Pendor", "entity name")
-t("Wielding two huge steamguns this giant is amazingly elusive and agile for his size. Oh and very deadly!", "Maniant deux énormes pistolets à vapeur, ce géant est étonnamment insaisissable et agile pour sa taille. Ah, et très mortel !", "_t")
+t("Wielding two huge steamguns this giant is amazingly elusive and agile for his size. Oh and very deadly!", "Maniant deux énormes pistolets à vapeur, ce géant est étonnamment insaisissable et agile pour sa taille. Ah, et très mortel !", "_t")
 t("Council Member Palaquie", "Membre du Conseil Palaquie", "entity name")
-t("Standing proud, the giantess wields both a steamgun and a mindstar, as the bullets fly you can feel a powerful mental pressure on your mind, numbing you.", "Se tenant fièrement, la géante manie à la fois un pistolet à vapeur et une étoile d'âme ; tandis que les balles fusent, vous sentez une puissante pression mentale sur votre esprit, vous engourdissant.", "_t")
+t("Standing proud, the giantess wields both a steamgun and a mindstar, as the bullets fly you can feel a powerful mental pressure on your mind, numbing you.", "Se tenant fièrement, la géante manie à la fois un pistolet à vapeur et une étoile d'âme ; tandis que les balles fusent, vous sentez une puissante pression mentale sur votre esprit, vous engourdissant.", "_t")
 t("Council Member Tantalos", "Membre du Conseil Tantalos", "entity name")
 t("It seems like a safe assumption that the highest elected official of the Atmos Tribe was not always a hideous, titanic abomination, reminiscent of the few images of Sher'Tul you have seen, with a combination of unnatural appearance and sickening gurgling noises that revulses you on every level from intellectual and moral disgust, all the way down to a primal instinct that roars wordlessly in your mind with a fear and hatred older than any language.  If he was, his campaign's gerrymandering talents must have been legendary.", "Il semble raisonnable de supposer que le plus haut fonctionnaire élu de la Tribu Atmos n'a pas toujours été cette hideuse et titanesque abomination, rappelant les rares images de Sher'Tul que vous avez pu voir, avec une apparence contre nature et des gargouillements écoeurants qui vous révulsent à tous les niveaux, du dégoût intellectuel et moral jusqu'à un instinct primaire qui rugit sans mots dans votre esprit avec une peur et une haine plus anciennes que tout langage. S'il l'a été, ses talents de manipulation électorale ont dû être légendaires.", "_t")
 t("construct", "créature artificielle", "entity type")
@@ -7531,13 +7531,13 @@ section "tome-orcs/data/zones/primal-forest/objects.lua"
 
 t("journal page", "page de journal", "entity name")
 t("A paper scrap.", "Un bout de papier.", "_t")
-t("schematic: Life Support Suit", "schéma : Combinaison d'Assistance Vitale", "entity name")
+t("schematic: Life Support Suit", "schéma : Combinaison d'Assistance Vitale", "entity name")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/primal-forest/zone.lua"
 
 t("Primal Forest", "Forêt Primordiale", "_t")
-t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#L'un des arbres s'agite un instant et s'éveille !", "logSeen")
+t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#L'un des arbres s'agite un instant et s'éveille !", "logSeen")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/ritch-hive/grids.lua"
@@ -7562,7 +7562,7 @@ t("sharply clawed gloves", "gants aux griffes acérées", "_t")
 t("A pair of sharply honed gauntlets made from the claws of Ritch Impalers.", "Une paire de gantelets finement aiguisés, faits à partir des griffes de Ritchs Empaleurs.", "_t")
 t("Stinger", "Dard", "entity name")
 t("scaled steamsaw", "scie à vapeur écaillée", "_t")
-t("Is that... an ovipositor?", "Est-ce que c'est... un ovipositeur ?", "_t")
+t("Is that... an ovipositor?", "Est-ce que c'est... un ovipositeur ?", "_t")
 -- texte non traduit
 --[==[
 t("ritch", "ritch", "entity subtype")
@@ -7578,10 +7578,10 @@ But you have with you the power of technology! You have been given a #GOLD#Stral
 #{italic}#Simply walk into a wall with the shredder equipped and the sand will crumble before you!#{normal}#
 
 Beware to not draw too much attention to yourself, and do not forget to collect the eggs!]], [[Vous arrivez dans un labyrinthe de tunnels de sable instables.
-Mais vous avez avec vous le pouvoir de la technologie ! On vous a confié un #GOLD#Broyeur de Sable en Stralite#LAST#. Utilisez-le pour vous creuser un passage s'il n'en existe aucun.
-#{italic}#Il suffit de marcher contre un mur avec le broyeur équipé, et le sable s'effondrera devant vous !#{normal}#
+Mais vous avez avec vous le pouvoir de la technologie ! On vous a confié un #GOLD#Broyeur de Sable en Stralite#LAST#. Utilisez-le pour vous creuser un passage s'il n'en existe aucun.
+#{italic}#Il suffit de marcher contre un mur avec le broyeur équipé, et le sable s'effondrera devant vous !#{normal}#
 
-Prenez garde à ne pas trop attirer l'attention sur vous, et n'oubliez pas de récolter les oeufs !]], "_t")
+Prenez garde à ne pas trop attirer l'attention sur vous, et n'oubliez pas de récolter les oeufs !]], "_t")
 t("%d Collected", "%d Récoltés", "tformat")
 
 ------------------------------------------------
@@ -7599,7 +7599,7 @@ t("A simple leather armour of excellent facture that has been craftily enhanced 
 t("When you take a hit of more than 10% of your total life the suit's motors activate fo the next turn, displacing you before any blow could hit you.", "Lorsque vous subissez un coup dépassant 10% de votre vie totale, les moteurs de la combinaison s'activent pour le tour suivant, vous déplaçant avant qu'un coup ne puisse vous toucher.", "_t")
 t("Brilliant Auto-loading Orc Expeller", "Brillant Expulseur d'Orcs à Auto-Chargement", "entity name")
 t("expensive gun", "pistolet coûteux", "_t")
-t("A finely crafted gun, designed specifically to kill orcs. And giants somehow!", "Une arme finement forgée, conçue spécifiquement pour tuer les orcs. Et, on ne sait comment, les géants aussi !", "_t")
+t("A finely crafted gun, designed specifically to kill orcs. And giants somehow!", "Une arme finement forgée, conçue spécifiquement pour tuer les orcs. Et, on ne sait comment, les géants aussi !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/shertul-cave/zone.lua"
@@ -7617,10 +7617,10 @@ t([[You never thought this could even exist. You certainly never thought you'd e
 The god that myths say was slain by the Sher'tul, themselves nothing but a myth.
 But there it is, half alive, half dead but you can feel his thoughts in your head, there is no mistake: #{bold}#The Dead God is here!#{normal}#]], [[Vous n'auriez jamais cru que cela puisse même exister. Vous n'auriez certainement jamais pensé le rencontrer un jour. Mais c'est bien réel, devant vous se dresse un fragment d'Amakthel lui-même.
 Le dieu que les mythes disent avoir été tué par les Sher'Tul, eux-mêmes n'étant qu'un mythe.
-Mais il est bien là, mi-vivant, mi-mort, et vous pouvez sentir ses pensées dans votre tête, aucun doute possible : #{bold}#Le Dieu Mort est ici !#{normal}#]], "_t")
+Mais il est bien là, mi-vivant, mi-mort, et vous pouvez sentir ses pensées dans votre tête, aucun doute possible : #{bold}#Le Dieu Mort est ici !#{normal}#]], "_t")
 t("Amakthel's Mouth", "Bouche d'Amakthel", "entity name")
-t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s hurle : \"VOUS NE M'ÉCHAPPEREZ PAS !\"", "saySimple")
-t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s hurle : \"VOUS NE M'ÉCHAPPEREZ PAS !\"", "log")
+t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s hurle : \"VOUS NE M'ÉCHAPPEREZ PAS !\"", "saySimple")
+t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s hurle : \"VOUS NE M'ÉCHAPPEREZ PAS !\"", "log")
 t("Amakthel's Eye", "Oeil d'Amakthel", "entity name")
 t("spiked tentacle", "tentacule à pointes", "entity name")
 t("A huge tentacle, ready to crush you with its many spikes.", "Un énorme tentacule, prêt à vous écraser sous ses nombreuses pointes.", "_t")
@@ -7629,9 +7629,9 @@ t("Ooze pours out of this disgusting tentacle.", "De la vase s'écoule de ce ten
 t("eyed tentacle", "tentacule aux yeux", "entity name")
 t("A single malevolent eye is set atop this tentacle. And it watches you.", "Un unique oeil malveillant surmonte ce tentacule. Et il vous observe.", "_t")
 t("Sher'Tul High Priest", "Grand Prêtre Sher'Tul", "entity name")
-t("shertul", "sher'tul", "entity subtype")
-t("So they do exist! Sher'Tul! The stuff of myth and legends. The stuff of terror. The stuff of nightmares. The stuff of unlimited power. The race that turned on the gods of old and actually won. This one seems intent on resurrecting Amakthel, the most powerful of all the gods. You do not know why but this cannot happen or all Orcs, and the world, will be doomed.", "Alors ils existent vraiment ! Les Sher'Tul ! L'étoffe des mythes et légendes. L'étoffe de la terreur. L'étoffe des cauchemars. L'étoffe du pouvoir sans limites. La race qui s'est retournée contre les dieux d'antan et l'a réellement emporté. Celui-ci semble déterminé à ressusciter Amakthel, le plus puissant de tous les dieux. Vous ignorez pourquoi, mais cela ne doit pas arriver, ou tous les orcs, et le monde entier, seront condamnés.", "_t")
-t("#CRIMSON#%s awakens and empowers %s!", "#CRIMSON#%s s'éveille et renforce %s !", "saySimple")
+t("shertul", "Sher'Tul", "entity subtype")
+t("So they do exist! Sher'Tul! The stuff of myth and legends. The stuff of terror. The stuff of nightmares. The stuff of unlimited power. The race that turned on the gods of old and actually won. This one seems intent on resurrecting Amakthel, the most powerful of all the gods. You do not know why but this cannot happen or all Orcs, and the world, will be doomed.", "Alors ils existent vraiment ! Les Sher'Tul ! L'étoffe des mythes et légendes. L'étoffe de la terreur. L'étoffe des cauchemars. L'étoffe du pouvoir sans limites. La race qui s'est retournée contre les dieux d'antan et l'a réellement emporté. Celui-ci semble déterminé à ressusciter Amakthel, le plus puissant de tous les dieux. Vous ignorez pourquoi, mais cela ne doit pas arriver, ou tous les orcs, et le monde entier, seront condamnés.", "_t")
+t("#CRIMSON#%s awakens and empowers %s!", "#CRIMSON#%s s'éveille et renforce %s !", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/slumbering-caves/objects.lua"
@@ -7642,7 +7642,7 @@ t("Gardanion, the Light of God", "Gardanion, la Lumière de Dieu", "entity name"
 t("pure white amulet", "amulette blanche et pure", "_t")
 t([["#{italic}#When Amakthel arrived, he created the Sun and brought life to this world.
 You carry a piece of His Sun with you now. Do not forget who gave it to you, lest you become like those wretched fools who would forsake Him.#{normal}#"]], "\"#{italic}#Quand Amakthel vint, il créa le Soleil et apporta la vie à ce monde. Tu portes désormais avec toi un fragment de Son Soleil. N'oublie jamais qui te l'a offert, de peur de devenir comme ces misérables insensés qui L'ont abandonné.#{normal}#\"", "_t")
-t("When worn, gives you an additional prodigy point.", "Lorsqu'elle est porté, vous accorde un point de prodige supplémentaire.", "_t")
+t("When worn, gives you an additional prodigy point.", "Lorsqu'elle est portée, vous accorde un point de prodige supplémentaire.", "_t")
 t("#GOLD#The light of the Amulet envelops you, then subsides. You feel stronger. (+1 Prodigy Points)", "#GOLD#La lumière de l'Amulette vous enveloppe, puis s'estompe. Vous vous sentez plus fort. (+1 Point de Prodige)", "logPlayer")
 t("#GOLD#The light of the Amulet envelops you, then subsides. You feel stronger. (+1 Prodigy Points)", "#GOLD#La lumière de l'Amulette vous enveloppe, puis s'estompe. Vous vous sentez plus fort. (+1 Point de Prodige)", "saySimple")
 
@@ -7653,13 +7653,13 @@ t("The Slumbering Caves", "Les Cavernes Endormies", "_t")
 t("The Slumbering Caves (%d)", "Les Cavernes Endormies (%d)", "tformat")
 t("Amakthel's Prison", "Prison d'Amakthel", "_t")
 t("Fall", "Chute", "_t")
-t("The end of the staircase was trapped, you fell for a long time, luckily not breaking anything. But you have no way back now...", "L'extrémité de l'escalier était piégée ; vous êtes tombé pendant un long moment, par chance sans rien vous briser. Mais vous n'avez désormais plus aucun moyen de revenir en arrière...", "_t")
+t("The end of the staircase was trapped, you fell for a long time, luckily not breaking anything. But you have no way back now...", "L'extrémité de l'escalier était piégée ; vous êtes tombé pendant un long moment, par chance sans rien vous briser. Mais vous n'avez désormais plus aucun moyen de revenir en arrière...", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/steam-quarry/grids.lua"
 
 t("giant steam valve", "vanne à vapeur géante", "entity name")
-t("#PURPLE#You kick and destroy the valve!", "#PURPLE#Vous donnez un coup de pied et détruisez la vanne !", "log")
+t("#PURPLE#You kick and destroy the valve!", "#PURPLE#Vous donnez un coup de pied et détruisez la vanne !", "log")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/steam-quarry/npcs.lua"
@@ -7672,7 +7672,7 @@ section "tome-orcs/data/zones/steam-quarry/objects.lua"
 
 t("a very old journal", "un très vieux journal", "entity name")
 t("A journal.", "Un journal.", "_t")
-t("schematic: Stormcutter", "schéma : Trancheorage", "entity name")
+t("schematic: Stormcutter", "schéma : Trancheorage", "entity name")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/steam-quarry/zone.lua"
@@ -7700,7 +7700,7 @@ section "tome-orcs/data/zones/sunwall-observatory/npcs.lua"
 t("elf", "elfe", "entity subtype")
 t("Star Gazer", "Observateur d'Étoiles", "entity name")
 t("This astromancer radiates the power of all celestial bodies. You can discern a distinct elven shape under the hood and robes.", "Cet astromancien irradie de la puissance de tous les corps célestes. Vous pouvez discerner une silhouette elfique distincte sous la capuche et les robes.", "_t")
-t("Astral-Infused Yeti", "Yéti à essences Astrale", "entity name")
+t("Astral-Infused Yeti", "Yéti à essences Astral", "entity name")
 t("You wonder how this yeti can have wandered so far from its native habitat in the Clork Peninsula. You also wonder what happened to it that produced the celestial energies-wielding creature you angrily marching towards you.", "Vous vous demandez comment ce yéti a pu errer si loin de son habitat natal de la Péninsule de Clork. Vous vous demandez également ce qui lui est arrivé pour produire cette créature maniant des énergies célestes qui marche furieusement vers vous.", "_t")
 
 ------------------------------------------------
@@ -7717,7 +7717,7 @@ t("Allows you to resist the most terrible assaults on your mind.", "Vous permet 
 t("flesh", "chair", "entity type")
 t("Yeti's Muscle Tissue (Astral)", "Tissu Musculaire de Yéti (Astral)", "entity name")
 t("flesh", "chair", "_t")
-t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
+t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
 t("You cannot bring yourself to drop the %s", "Vous ne pouvez pas vous résoudre à jeter %s", "logPlayer")
 -- texte non traduit
 --[==[
@@ -7766,8 +7766,8 @@ t("A paper scrap.", "Un bout de papier.", "_t")
 section "tome-orcs/data/zones/sunwall-outpost/zone.lua"
 
 t("Sunwall Outpost", "Avant-poste du Mur Solaire", "_t")
-t("Reinforcements!", "Renforts !", "_t")
-t("An %s has managed to join forces with you!", "Un(e) %s a réussi à unir ses forces aux vôtres !", "tformat")
+t("Reinforcements!", "Renforts !", "_t")
+t("An %s has managed to join forces with you!", "Un(e) %s a réussi à unir ses forces aux vôtres !", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/tinker-master/grids.lua"
@@ -7780,7 +7780,7 @@ section "tome-orcs/data/zones/tinker-master/npcs.lua"
 t("construct", "créature artificielle", "entity type")
 t("mechanical", "mécanique", "entity subtype")
 t("Ancient Automated Teacher", "Ancien Enseignant Automatisé", "entity name")
-t("An ancient archive of knowledge! It seems to have some kind of vocal interface.", "Une antique archive de savoir ! Elle semble posséder une forme d'interface vocale.", "_t")
+t("An ancient archive of knowledge! It seems to have some kind of vocal interface.", "Une antique archive de savoir ! Elle semble posséder une forme d'interface vocale.", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/tinker-master/zone.lua"
@@ -7793,8 +7793,8 @@ section "tome-orcs/data/zones/town-kruk/grids.lua"
 t("floor", "sol", "entity type")
 t("grass", "herbe", "entity subtype")
 t("exit to the worldmap", "sortie vers la carte du monde", "entity name")
-t("Coward!", "Lâche !", "_t")
-t("You are not coward enough to leave your home unprotected!", "Vous n'êtes pas assez lâche pour laisser votre foyer sans protection !", "_t")
+t("Coward!", "Lâche !", "_t")
+t("You are not coward enough to leave your home unprotected!", "Vous n'êtes pas assez lâche pour laisser votre foyer sans protection !", "_t")
 t("floor", "sol", "entity subtype")
 t("old road", "vieille route", "entity name")
 t("wooden barricade", "barricade de bois", "entity name")
@@ -7872,7 +7872,7 @@ section "tome-orcs/data/zones/ureslak-host/objects.lua"
 
 t("paper scrap", "bouts de papier", "entity name")
 t("A paper scrap.", "Un bout de papier.", "_t")
-t("schematic: Hands of Creation", "schéma : Mains de la Création", "entity name")
+t("schematic: Hands of Creation", "schéma : Mains de la Création", "entity name")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/ureslak-host/zone.lua"
@@ -7890,14 +7890,14 @@ section "tome-orcs/data/zones/vaporous-emporium/npcs.lua"
 t("giant", "géant", "entity type")
 t("steam", "vapeur", "entity subtype")
 t("An unarmed steam giant.", "Un géant de vapeur désarmé.", "_t")
-t("Guards!", "Gardes !", "_t")
-t("Help!", "Au Secours !", "_t")
+t("Guards!", "Gardes !", "_t")
+t("Help!", "Au secours !", "_t")
 t("steam giant commoner", "géant de vapeur roturier", "entity name")
 t("Pockets of gold jingle around the waist of this giant.", "Des bourses d'or tintent à la ceinture de ce géant.", "_t")
-t("You won't get my gold!", "Vous n'aurez pas mon or !", "_t")
+t("You won't get my gold!", "Vous n'aurez pas mon or !", "_t")
 t("steam giant scribe", "géant de vapeur scribe", "entity name")
 t("This well-dressed giant is is covered in ink smudges and looks somewhat alarmed.", "Ce géant élégamment vêtu est couvert de taches d'encre et semble quelque peu alarmé.", "_t")
-t("Stay back, I'm warning you!", "Reculez, je vous préviens !", "_t")
+t("Stay back, I'm warning you!", "Reculez, je vous préviens !", "_t")
 t("High Guard Talosis", "Haute Garde Talosis", "entity name")
 t("This heavily armored steam giant carries a gun in each hand. The gun in his right hand is ornate and well worn.", "Ce géant de vapeur fortement blindé porte une arme dans chaque main. L'arme de sa main droite est ornementée et bien usée.", "_t")
 
@@ -7936,8 +7936,8 @@ t("Path to a Ureslak's Host", "Chemin vers l'Antre d'Ureslak", "entity name")
 t("Entrance to the Steam Quarry", "Entrée de la Carrière de Vapeur", "entity name")
 t("Entrance to the Palace of Fumes", "Entrée du Palais des Fumées", "entity name")
 t("Way into a primal forest", "Chemin vers une forêt primordiale", "entity name")
-t("DESTRUCTICUS!", "DESTRUCTICUS !", "entity name")
-t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
+t("DESTRUCTICUS!", "DESTRUCTICUS !", "entity name")
+t("DESTRUCTICUS!", "DESTRUCTICUS !", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/yeti-caves/grids.lua"
@@ -7960,7 +7960,7 @@ section "tome-orcs/data/zones/yeti-caves/objects.lua"
 t("flesh", "chair", "entity type")
 t("Yeti's Muscle Tissue (Patriarch)", "Tissu Musculaire de Yéti (Patriarche)", "entity name")
 t("flesh", "chair", "_t")
-t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
+t("Muscle tissue, extracted from a powerful yeti. Somewhere, somebody or something is bound to be interested!", "Tissu musculaire extrait d'un puissant yéti. Quelque part, quelqu'un ou quelque chose sera sûrement intéressé !", "_t")
 t("You cannot bring yourself to drop the %s", "Vous ne pouvez pas vous résoudre à jeter %s", "logPlayer")
 -- texte non traduit
 --[==[
@@ -8012,10 +8012,10 @@ For the Krimbul Clan !
 Vous étiez membre de la race répudiée et traquée des minotaures. Votre tribu a trouvé un moyen de survivre par la nécromancie.
 
 La seule race à jamais avoir montré du respect, sinon de la bonté, envers la vôtre fut celle des Orcs, et vous découvrez à présent que votre propre tribu est sous le contrôle d'un chef fou.
-Si vous aidez les Orcs à résoudre leurs problèmes, vous espérez qu'ils vous aideront à résoudre les vôtres ; pour le bien de vos deux peuples.
+Si vous aidez les Orcs à résoudre leurs problèmes, vous espérez qu'ils vous aideront à résoudre les vôtres ; pour le bien de vos deux peuples.
 
 Vous avez été envoyé à l'Emporium Vaporeux pour semer le chaos et démoraliser les géants.
-Pour le Clan Krimbul !
+Pour le Clan Krimbul !
 ]], "_t")
 
 ------------------------------------------------
@@ -8043,14 +8043,14 @@ Tout au long de l'histoire, votre race a été haïe, traquée et impitoyablemen
 Mais désormais, les Orcs sont au bord de l'extinction. Toutes leurs places fortes en Var'Eyal ont été détruites, soit par le Mur Solaire, soit par celui que vous nommez le #{italic}#Fléau de l'Ouest#{normal}#.
 Des quatre Fiertés du continent, aucune n'a tenu bon. Toutes sont tombées, et bien peu de leurs membres ont pu fuir.
 
-Seule la Fierté Kruk, établie sur la Péninsule de Clork, tient encore debout, mais pour combien de temps ?
+Seule la Fierté Kruk, établie sur la Péninsule de Clork, tient encore debout, mais pour combien de temps ?
 L'avant-poste du Mur Solaire bloque la route vers le continent, et la péninsule elle-même abrite une race avancée de géants agressifs, maîtres de la technologie à vapeur.
 
 Dans votre précédente incarnation, vous étiez un puissant psionique, et avez pris part à un programme visant à donner à Kruk un avantage décisif face à cette imposante masse de muscles que sont les géants.
 En usant de psychotec, vous avez #{bold}#piraté#{normal}# l'esprit simple d'un yéti et vous y êtes installé, laissant votre propre corps dépérir et mourir. Ce faisant, vous avez perdu l'essentiel de vos souvenirs et de vos pouvoirs, mais gagné un corps puissant pour aider la Fierté.
 
 Vous avez été envoyé à l'Emporium Vaporeux pour semer le chaos et démoraliser les géants.
-Pour la Fierté, pour l'héritage de Garkul !
+Pour la Fierté, pour l'héritage de Garkul !
 ]], "_t")
 
 ------------------------------------------------
@@ -8078,20 +8078,20 @@ Tout au long de l'histoire, votre race a été haïe, traquée et impitoyablemen
 Mais désormais, les Orcs sont au bord de l'extinction. Toutes leurs places fortes en Var'Eyal ont été détruites, soit par le Mur Solaire, soit par celui que vous nommez le #{italic}#Fléau de l'Ouest#{normal}#.
 Des quatre Fiertés du continent, aucune n'a tenu bon. Toutes sont tombées, et bien peu de leurs membres ont pu fuir.
 
-Seule la Fierté Kruk, établie sur la Péninsule de Clork, tient encore debout, mais pour combien de temps ?
+Seule la Fierté Kruk, établie sur la Péninsule de Clork, tient encore debout, mais pour combien de temps ?
 L'avant-poste du Mur Solaire bloque la route vers le continent, et la péninsule elle-même abrite une race avancée de géants agressifs, maîtres de la technologie à vapeur.
 
 Et voilà que les géants ont creusé un tunnel à travers les montagnes, en plein coeur de Kruk, déversant leurs troupes pour en finir avec la Fierté une bonne fois pour toutes, profitant de l'absence du gros des forces de Kruk.
-Ils doivent être arrêtés à tout prix ; si Kruk tombe, la race orc s'éteindra avec elle.
+Ils doivent être arrêtés à tout prix ; si Kruk tombe, la race orc s'éteindra avec elle.
 
 Vous avez saisi une bombe dans les stocks, et vous devez maintenant pénétrer dans le tunnel et la faire détoner sur un point faible pour le faire s'effondrer.
-Pour les orcs, pour l'héritage de Garkul !
+Pour les orcs, pour l'héritage de Garkul !
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-cosmetic_race_orc.lua"
 
-t("New Cosmetic Race Option: #LIGHT_GREEN#Orc Headgear", "Nouvelle Option Cosmétique de Race : #LIGHT_GREEN#Coiffe d'Orc", "_t")
+t("New Cosmetic Race Option: #LIGHT_GREEN#Orc Headgear", "Nouvelle Option Cosmétique de Race : #LIGHT_GREEN#Coiffe d'Orc", "_t")
 t([[You have played an orc tinker up to level 10.
 
 You may now create orc characters proudly sporting goggles or monocles.
@@ -8099,13 +8099,13 @@ This has no effect on gameplay at all but it is fun!
 ]], [[Vous avez joué un orc bricoleur jusqu'au niveau 10.
 
 Vous pouvez désormais créer des personnages orcs arborant fièrement des lunettes de protection ou des monocles.
-Cela n'a strictement aucun effet sur le jeu, mais c'est amusant !
+Cela n'a strictement aucun effet sur le jeu, mais c'est amusant !
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-mage_technomancer.lua"
 
-t("New Class Evolution: #LIGHT_GREEN#Technomancer (Archmage)", "Nouvelle Évolution de Classe : #LIGHT_GREEN#Technomancien (Archimage)", "_t")
+t("New Class Evolution: #LIGHT_GREEN#Technomancer (Archmage)", "Nouvelle Évolution de Classe : #LIGHT_GREEN#Technomancien (Archimage)", "_t")
 t([[#{bold}##GOLD#EUREKA!#LAST##{normal}#
 
 As an archmage you are trained into the intricacies of the arcane forces, but as a tinker you know how to build and create. And suddently it hit you!
@@ -8122,40 +8122,40 @@ Features:#YELLOW#
 #WHITE#
 
 Class evolutions are selected as prodigies and grant new ways to build and expand your class and are only visible to the concerned class.
-]], [[#{bold}##GOLD#EUREKA !#LAST##{normal}#
+]], [[#{bold}##GOLD#EUREKA !#LAST##{normal}#
 
-En tant qu'archimage, vous êtes formé aux subtilités des forces arcaniques, mais en tant que Bricoleur, vous savez aussi construire et créer. Et soudain, l'évidence vous frappe !
-#{italic}#Vous comprenez maintenant comment combiner la magie et la technologie !#{normal}#
+En tant qu'archimage, vous êtes formé aux subtilités des forces arcaniques, mais en tant que Bricoleur, vous savez aussi construire et créer. Et soudain, l'évidence vous frappe !
+#{italic}#Vous comprenez maintenant comment combiner la magie et la technologie !#{normal}#
 
 Vous avez débloqué l'évolution de classe #LIGHT_GREEN#Technomancien#WHITE# pour les Archimages.
 
-Caractéristiques :#YELLOW#
-- Technomancie Occulte : Utilisez une scie à vapeur tournant rapidement pour déchirer la réalité elle-même et projeter des assauts arcaniques et temporels
-- Technomancie Galvanique : Créez des tiges galvaniques qui se relient entre elles pour former de mortels champs de feu et de foudre afin de consumer vos ennemis
-- Technomancie Terrène : Fabriquez et contrôlez des essaims de micro robots-araignées pour endommager et affaiblir vos ennemis avec les forces de l'eau et de la terre
-- Dynamo Arcanique : Lancer des sorts génère de la vapeur, et la vapeur augmente la Puissance des sorts
-- Accès à la physique et à la chimie : Tous les Technomanciens connaissent les bases de la fabrication de babioles
+Caractéristiques :#YELLOW#
+- Technomancie Occulte : Utilisez une scie à vapeur tournant rapidement pour déchirer la réalité elle-même et projeter des assauts arcaniques et temporels
+- Technomancie Galvanique : Créez des bâtonnets galvaniques qui se relient entre elles pour former de mortels champs de feu et de foudre afin de consumer vos ennemis
+- Technomancie Terrène : Fabriquez et contrôlez des essaims de micro robots-araignées pour endommager et affaiblir vos ennemis avec les forces de l'eau et de la terre
+- Dynamo Arcanique : Lancer des sorts génère de la vapeur, et la vapeur augmente la Puissance des sorts
+- Accès à la physique et à la chimie : Tous les Technomanciens connaissent les bases de la fabrication de babioles
 #WHITE#
 
-Les évolutions de classe sont sélectionnées comme des prodiges et accordent de nouvelles façons de construire et d'étendre votre classe ; elles ne sont visibles que pour la classe concernée.
+Les évolutions de classe sont sélectionnées comme des prodiges et accordent de nouvelles façons de construire et d'étendre votre classe ; elles ne sont visibles que pour la classe concernée.
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-orcs_campaign_all_classes.lua"
 
-t("New birth option: #LIGHT_GREEN#All classes", "Nouvelle option de création : #LIGHT_GREEN#Toutes les classes", "_t")
+t("New birth option: #LIGHT_GREEN#All classes", "Nouvelle option de création : #LIGHT_GREEN#Toutes les classes", "_t")
 t([[You have freed the Prides from the Internment Camp for the third time.
 
 You can now create new characters in the orc campaign with any classes you have unlocked #LIGHT_GREEN#in the classical Age of Ascendancy#WHITE#.
 ]], [[Vous avez libéré les Fiertés du Camp d'Internement pour la troisième fois.
 
-Vous pouvez désormais créer de nouveaux personnages dans la campagne orc avec n'importe quelle classe que vous avez débloquée #LIGHT_GREEN#v#WHITE#.
+Vous pouvez désormais créer de nouveaux personnages dans la campagne orc avec n'importe quelle classe que vous avez débloquée #LIGHT_GREEN#dans la classique Ère de l'Ascendance#WHITE#.
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-orcs_campaign_mage.lua"
 
-t("New birth option: #LIGHT_GREEN#Mages", "Nouvelle option de création : #LIGHT_GREEN#Mages", "_t")
+t("New birth option: #LIGHT_GREEN#Mages", "Nouvelle option de création : #LIGHT_GREEN#Mages", "_t")
 t([[You have freed the Prides from the Internment Camp.
 
 You can now create new characters in the orc campaign with any mage classes you have unlocked #LIGHT_GREEN#in the classical Age of Ascendancy#WHITE#.
@@ -8167,7 +8167,7 @@ Vous pouvez désormais créer de nouveaux personnages dans la campagne orc avec 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-orcs_campaign_rogue.lua"
 
-t("New birth option: #LIGHT_GREEN#Rogues", "Nouvelle option de création : #LIGHT_GREEN#Brigands", "_t")
+t("New birth option: #LIGHT_GREEN#Rogues", "Nouvelle option de création : #LIGHT_GREEN#Brigands", "_t")
 t([[You have freed the Prides from the Internment Camp.
 
 You can now create new characters in the orc campaign with any rogue classes you have unlocked #LIGHT_GREEN#in the classical Age of Ascendancy#WHITE#.
@@ -8179,7 +8179,7 @@ Vous pouvez désormais créer de nouveaux personnages dans la campagne orc avec 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-orcs_tinker_eyal.lua"
 
-t("New Age of Ascendancy birth option: #LIGHT_GREEN#Tinkers", "Nouvelle option de création pour l'Ère de l'Ascendance : #LIGHT_GREEN#Bricoleurs", "_t")
+t("New Age of Ascendancy birth option: #LIGHT_GREEN#Tinkers", "Nouvelle option de création pour l'Ère de l'Ascendance : #LIGHT_GREEN#Bricoleurs", "_t")
 t([[You have defeated Outpost Leader John with two different tinker classes.
 You can now create new characters with any tinker classes you have unlocked #LIGHT_GREEN#in the classical Age of Ascendancy, Infinite Dungeon and Arena campaigns#WHITE#.
 Also tinker escorts may start to appear in Maj'Eyal now.
@@ -8190,12 +8190,12 @@ Vous pouvez désormais créer de nouveaux personnages avec n'importe quelle clas
 
 De plus, des aventuriers bricoleurs à escorter pourront désormais apparaître en Maj'Eyal.
 
-Faire intervenir des bricoleurs dans les événements de l'Ère de l'Ascendance n'est pas canonique, mais c'est amusant !]], "_t")
+Faire intervenir des bricoleurs dans les événements de l'Ère de l'Ascendance n'est pas canonique, mais c'est amusant !]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-race_whitehooves.lua"
 
-t("New Race: #LIGHT_GREEN#Whitehoof", "Nouvelle Race : #LIGHT_GREEN#Sabot-Blanc", "_t")
+t("New Race: #LIGHT_GREEN#Whitehoof", "Nouvelle Race : #LIGHT_GREEN#Sabot-Blanc", "_t")
 t([[A clan of minotaurs turned to necromancy when faced with imminent destruction. Ever since they have kept to themselves.
 But the discovery of a strange artifact in a crashed airship changed their fate. One of them tried to assert control over the clan, a few resist and hope to free their comrades.
 
@@ -8212,18 +8212,18 @@ Mais la découverte d'un étrange artefact dans un dirigeable accidenté a chang
 
 Vous avez aidé à libérer le Clan Sabot-Blanc du règne de Nektosh, et pouvez désormais créer un nouveau personnage de race #LIGHT_GREEN#Sabot-Blanc#WHITE#.
 
-Caractéristiques de race :#YELLOW#
+Caractéristiques de race :#YELLOW#
 - Immunité au poison (100%)
 - Immunité au saignement (100%)
 - Résistance au silence (50%)
 - Aucun besoin de respirer
-- Talents spéciaux de Sabot-Blanc : Cuir Mort, Charge sans Vie, Drain d'Essence#WHITE#
+- Talents spéciaux de Sabot-Blanc : Peau Morte, Ruée Sans Vie, Drain d'Essence#WHITE#
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-race_yeti.lua"
 
-t("New Race: #LIGHT_GREEN#Yeti", "Nouvelle Race : #LIGHT_GREEN#Yéti", "_t")
+t("New Race: #LIGHT_GREEN#Yeti", "Nouvelle Race : #LIGHT_GREEN#Yéti", "_t")
 t([[Yetis are native creatures to the cold mountains of the Clork peninsula, highly evolved bipedal animals they still lack true sentience.
 Their white fur covers an extremely strong body, but their minds are weak.
 Techno-psionics of the Kruk Pride have managed to devise a system to hijack a yeti's body, transferring their own mind into them to increase the Pride's fighting power.
@@ -8234,22 +8234,22 @@ Race features:#YELLOW#
 - Algid Rage, call upon the harsh climate of their birthplace to freeze their foes
 - Mindwave, the controlling orc retains a small part of his psionic powers, giving them a powerful mind-tool
 - Strong body#WHITE#
-]], [[Les Yétis sont des créatures natives des montagnes glaciales de la péninsule de Clork ; des animaux bipèdes hautement évolués, mais qui ne possèdent pas encore de véritable conscience.
+]], [[Les Yétis sont des créatures natives des montagnes glaciales de la péninsule de Clork ; des animaux bipèdes hautement évolués, mais qui ne possèdent pas encore de véritable conscience.
 Leur fourrure blanche recouvre un corps extrêmement puissant, mais leur esprit reste faible.
 Les technopsioniques de la Fierté Kruk ont mis au point un système permettant de détourner le corps d'un yéti, en y transférant leur propre esprit afin d'accroître la puissance de combat de la Fierté.
 
 Vous avez aidé à capturer plusieurs Yétis à cette fin, et pouvez désormais créer un nouveau personnage de race #LIGHT_GREEN#Yéti#WHITE#.
 
-Caractéristiques de race :#YELLOW#
-- Rage Algide : invoque le climat rigoureux de leur terre natale pour geler leurs ennemis
-- Explosion Mentale : l'orc contrôleur conserve une petite part de ses pouvoirs psioniques, lui offrant un puissant outil mental
+Caractéristiques de race :#YELLOW#
+- Rage Algide : invoque le climat rigoureux de leur terre natale pour geler leurs ennemis
+- Explosion Mentale : l'orc contrôleur conserve une petite part de ses pouvoirs psioniques, lui offrant un puissant outil mental
 - Un corps robuste#WHITE#
 ]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-tinker_annihilator.lua"
 
-t("New Class: #LIGHT_GREEN#Annihilator (Tinker)", "Nouvelle Classe : #LIGHT_GREEN#Annihilateur (Bricoleur)", "_t")
+t("New Class: #LIGHT_GREEN#Annihilator (Tinker)", "Nouvelle Classe : #LIGHT_GREEN#Annihilateur (Bricoleur)", "_t")
 t([[After researching the remains of many foes you found new ways to bring the literal heat of battle to your foes!
 You can now create new characters with the #LIGHT_GREEN#Annihilator class#WHITE#.
 
@@ -8261,17 +8261,17 @@ Class features:#YELLOW#
 - Make your foes suffer in many new ways: fire rockets and grenades at them, equip an exoskeleton, ... #WHITE#
 
 All Tinker classes use Steam for their powers.
-]], [[Après avoir étudié minutieusement les dépouilles de nombreux ennemis, vous avez découvert de nouveaux moyens d'apporter la chaleur, au sens littéral, de la bataille à vos adversaires !
+]], [[Après avoir étudié minutieusement les dépouilles de nombreux ennemis, vous avez découvert de nouveaux moyens d'apporter la chaleur, au sens littéral, de la bataille à vos adversaires !
 
 Vous pouvez désormais créer de nouveaux personnages avec la classe #LIGHT_GREEN#Annihilateur#WHITE#.
 
-Les Annihilateurs sont des Bricoleurs capables de créer et d'utiliser des armes lourdes (lance-flammes, bâtons de choc, fusils à boulons), et d'appliquer leur savoir-faire pour concevoir des engins de guerre avancés.
+Les Annihilateurs sont des Bricoleurs capables de créer et d'utiliser des armes lourdes (lance-flammes, bâtons de choc, pistolets à boulons), et d'appliquer leur savoir-faire pour concevoir des engins de guerre avancés.
 
-Caractéristiques de classe :#YELLOW#
+Caractéristiques de classe :#YELLOW#
 - Déchaînez la puissance de vos armes lourdes
 - Construisez des tourelles automatisées, à des fins de guerre ou même médicales
 - Fabriquez un robot mécarachnide pour vous assister au combat, capable d'agir de manière autonome ou d'être piloté directement
-- Faites souffrir vos ennemis de bien des nouvelles façons : tirez-leur dessus des roquettes et des grenades, équipez un exosquelette...#WHITE#
+- Faites souffrir vos ennemis de bien des nouvelles façons : tirez-leur dessus des roquettes et des grenades, équipez un exosquelette...#WHITE#
 
 Toutes les classes de Bricoleurs utilisent la Vapeur pour leurs pouvoirs.
 ]], "_t")
@@ -8279,7 +8279,7 @@ Toutes les classes de Bricoleurs utilisent la Vapeur pour leurs pouvoirs.
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-tinker_psyshot.lua"
 
-t("New Class: #LIGHT_GREEN#Psyshot (Tinker)", "Nouvelle Classe : #LIGHT_GREEN#Psychodessoudeur (Bricoleur)", "_t")
+t("New Class: #LIGHT_GREEN#Psyshot (Tinker)", "Nouvelle Classe : #LIGHT_GREEN#Psychodessoudeur (Bricoleur)", "_t")
 t([[You have found extremely old machines powered by advanced psionics and technology. Psionics without a living mind was never thought possible.
 You can now create new characters with the #LIGHT_GREEN#Psyshot class#WHITE#.
 
@@ -8297,7 +8297,7 @@ Vous pouvez désormais créer de nouveaux personnages avec la classe #LIGHT_GREE
 
 Les Psychodessoudeurs sont des Bricoleurs qui fusionnent psionique et vapotech en un mélange mortel, maniant un pistolet à vapeur d'une main et une étoile d'âme de l'autre.
 
-Caractéristiques :#YELLOW#
+Caractéristiques :#YELLOW#
 - Projette des attaques d'étoile d'âme à chaque balle tirée
 - Inspire l'effroi pour affaiblir vos ennemis face à vos tirs
 - Manipule l'air même autour de vos victimes
@@ -8309,7 +8309,7 @@ Toutes les classes de Bricoleur utilisent la Vapeur pour leurs pouvoirs.
 ------------------------------------------------
 section "tome-orcs/overload/data/texts/unlock-wyrmic_undead.lua"
 
-t("New Talent Category: #LIGHT_GREEN#Undead Drake", "Nouvelle Catégorie de Talent : #LIGHT_GREEN#Aspect de Dragon Mort-Vivant", "_t")
+t("New Talent Category: #LIGHT_GREEN#Undead Drake", "Nouvelle Catégorie de Talent : #LIGHT_GREEN#Aspect de Dragon Mort-Vivant", "_t")
 t([[Drakes are forces of Nature, the ultimate apex predators. But as they grow old some gain sentience and some of those may wish to prolong their lives beyond death.
 You have encountered one such and vanquished it.
 
@@ -8325,11 +8325,11 @@ Vous en avez rencontré un tel spécimen, et l'avez vaincu.
 
 Vous pouvez désormais maîtriser la magie du Dragon Mort-Vivant et créer de nouveaux personnages Draconiens capables d'apprendre le talent #LIGHT_GREEN#Aspect de Dragon Mort-Vivant#WHITE#.
 
-Talents :
-- #YELLOW#Dévastation : #WHITE#Renforcez vos frappes de corps à corps avec des énergies mortelles, absorbant les âmes de vos ennemis
-- #YELLOW#Miasme Infectieux : #WHITE#Libérez un nuage mortel de maladies et de fléau
-- #YELLOW#Sursaut Vampirique : #WHITE#Délectez-vous de la douleur d'autrui pour vous soigner
-- #YELLOW#Souffle Nécrotique : #WHITE#Exhalez des ténèbres pures
+Talents :
+- #YELLOW#Dévastation : #WHITE#Renforcez vos frappes de corps à corps avec des énergies mortelles, absorbant les âmes de vos ennemis
+- #YELLOW#Miasme Infectieux : #WHITE#Libérez un nuage mortel de maladies et de fléau
+- #YELLOW#Sursaut Vampirique : #WHITE#Délectez-vous de la douleur d'autrui pour vous soigner
+- #YELLOW#Souffle Nécrotique : #WHITE#Exhalez des ténèbres pures
 ]], "_t")
 
 ------------------------------------------------
@@ -8340,21 +8340,21 @@ t("Your reserve of steam. Steam is used to power most technological things. It i
 t("Tail", "Queue", "_t")
 t("Object held in your tail. It can be a steamgun or steamsaw.", "Objet tenu par votre queue. Il peut s'agir d'un pistolet à vapeur ou d'une scie à vapeur.", "_t")
 t("SteamTech", "vapotech", "_t")
-t("Steampower: #00ff00#%s", "Puissance de Vapeur : #00ff00#%s", "tformat")
-t("Crit. chance: #00ff00#%s", "Chance crit         : #00ff00#%s", "tformat")
-t("Steam speed : #00ff00#%s", "Vitesse de vapeur   : #00ff00#%s", "tformat")
+t("Steampower: #00ff00#%s", "Puissance de Vapeur : #00ff00#%s", "tformat")
+t("Crit. chance: #00ff00#%s", "Chance crit : #00ff00#%s", "tformat")
+t("Steam speed : #00ff00#%s", "Vitesse de vapeur : #00ff00#%s", "tformat")
 t("Powered by ", "Alimenté par ", "_t")
 t("steamtech", "vapotech", "_t")
-t("Steampower: ", "Puissance de Vapeur : ", "_t")
-t("Steam crit. chance: ", "Chance crit vapeur  : ", "_t")
-t("Steamtech Speed: ", "Vitesse Vapotech    : ", "_t")
-t("Steam each turn: ", "Vapeur par tour     : ", "_t")
-t("Maximum steam: ", "Vapeur maximale     : ", "_t")
+t("Steampower: ", "Puissance de Vapeur : ", "_t")
+t("Steam crit. chance: ", "Chance crit vapeur : ", "_t")
+t("Steamtech Speed: ", "Vitesse Vapotech : ", "_t")
+t("Steam each turn: ", "Vapeur par tour : ", "_t")
+t("Maximum steam: ", "Vapeur maximale : ", "_t")
 t("You may not shoot while using a heavy weapon.", "Vous ne pouvez pas tirer tant que vous utilisez une arme lourde.", "logPlayer")
 t("lost tinker", "bricoleur perdu", "_t")
-t("Please help me! I am afraid I lost myself in this place while testing some new steamtech. I know there is a recall portal left around here by a friend, but I have fought too many battles, and I fear I will not make it. Would you help me?", "Aidez-moi, je vous en prie ! Je crains de m'être perdue en cet endroit en testant une nouvelle vapotech. Je sais qu'un portail de rappel a été laissé quelque part par ici par une amie, mais j'ai livré trop de combats, et je crains de ne pas y parvenir. Voudriez-vous m'aider ?", "_t")
+t("Please help me! I am afraid I lost myself in this place while testing some new steamtech. I know there is a recall portal left around here by a friend, but I have fought too many battles, and I fear I will not make it. Would you help me?", "Aidez-moi, je vous en prie ! Je crains de m'être perdue en cet endroit en testant une nouvelle vapotech. Je sais qu'un portail de rappel a été laissé quelque part par ici par une amie, mais j'ai livré trop de combats, et je crains de ne pas y parvenir. Voudriez-vous m'aider ?", "_t")
 t("%s, the experimenting tinker", "%s, la bricoleuse expérimentatrice", "_t")
-t("She looks tired and wounded.", "Elle a l'air blessé et fatigué.", "_t")
+t("She looks tired and wounded.", "Elle a l'air blessée et fatiguée.", "_t")
 t("[Ask where to learn tinkers crafting]", "[Demander où apprendre l'art des Bricoleurs]", "_t")
 t("Reveal the location of a teacher.", "Révèle l'emplacement d'un enseignant.", "_t")
 t("Tinker's Master", "Maître Bricoleur", "_t")
@@ -8363,15 +8363,15 @@ t("You are given a strange metal contraption, explaining that using it will tran
 t("gained knowledge of tinker technology", "a acquis la connaissance de la technologie des Bricoleurs", "_t")
 t("Steamtech", "vapotech", "_t")
 t("I've changed my mind.", "J'ai changé d'avis.", "_t")
-t("Which kind of item would you like ?", "Quel type d'article souhaitez-vous ?", "_t")
+t("Which kind of item would you like ?", "Quel type d'article souhaitez-vous ?", "_t")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#Votre voyage dans le temps n'a aucun effet sur des résultats prédéterminés tels que celui-ci.", "_t")
 t([[Do you want to name your item?
-%s]], [[Vous voulez donner un nom à votre objet ?
+%s]], [[Vous voulez donner un nom à votre objet ?
 %s]], "tformat")
 t("Yes, please.", "Oui, s'il vous plaît.", "_t")
 t("Name your item", "Nommez votre objet", "_t")
 t("Name", "Nom", "_t")
-t("#LIGHT_BLUE#The merchant carefully hands you: %s", "#LIGHT_BLUE#Le commerçant vous remet avec soin : %s", "log")
+t("#LIGHT_BLUE#The merchant carefully hands you: %s", "#LIGHT_BLUE#Le commerçant vous remet avec soin : %s", "log")
 t("No thanks.", "Non merci.", "_t")
 t("Oh I am sorry, it seems we could not make the item your require.", "Oh, je suis désolé, il semble que nous n'ayons pas pu répondre à votre demande.", "_t")
 t("Oh, let's try something else then.", "Oh, alors essayons autre chose.", "_t")
@@ -8391,17 +8391,17 @@ t("requires %s level %d", "Requiert %s niveau %d", "tformat")
 t("requires %d %s", "Requiert %dx %s", "tformat")
 t("requires %s", "Requiert %s", "tformat")
 t("Impossible to create %s(%s)", "Impossible de créer %s (%s)", "tformat")
-t("Created tinker: %s", "Babiole créée : %s", "log")
-t("Created tinker: %s", "Babiole créée : %s", "saySimple")
-t("Learnt new tinker schematic: #LIGHT_GREEN#%s", "Nouveau schéma appris : #LIGHT_GREEN#%s", "log")
-t("Learnt new tinker schematic: #LIGHT_GREEN#%s", "Nouveau schéma appris : #LIGHT_GREEN#%s", "saySimple")
+t("Created tinker: %s", "Babiole créée : %s", "log")
+t("Created tinker: %s", "Babiole créée : %s", "saySimple")
+t("Learnt new tinker schematic: #LIGHT_GREEN#%s", "Nouveau schéma appris : #LIGHT_GREEN#%s", "log")
+t("Learnt new tinker schematic: #LIGHT_GREEN#%s", "Nouveau schéma appris : #LIGHT_GREEN#%s", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/overload/mod/dialogs/CreateTinker.lua"
 
 t("Tinkers", "Babioles", "_t")
-t("Search: ", "Chercher : ", "_t")
-t("Tinker", "Bricoleur", "_t")
+t("Search: ", "Chercher : ", "_t")
+t("Tinker", "Babiole", "_t")
 t("Slot", "Emplacement", "_t")
 t("School", "École", "_t")
 t("Status", "Statut", "_t")
@@ -8413,9 +8413,9 @@ t("Tier 4", "Palier 4", "_t")
 t("Tier 5", "Palier 5", "_t")
 t("Requires talents:", "Requiert des talents :", "_t")
 t("Requires ingredients:", "Requiert des ingrédients :", "_t")
-t(" (You have: %s)", " (Vous possédez : %s)", "tformat")
+t(" (You have: %s)", " (Vous possédez : %s)", "tformat")
 t("Requires items:", "Requiert des objets :", "_t")
-t("Requires:", "Requis : ", "_t")
+t("Requires:", "Requis : ", "_t")
 t("Example Item:", "Exemple d'Objet :", "_t")
 t("body", "corps", "_t")
 t("create tier( %s )", "palier %s", "tformat")
@@ -8429,14 +8429,14 @@ t("", "", "_t")
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/Actor.lua"
 
-t("#FFD700#St. power#FFFFFF#: ", "#FFD700#P. vapeur#FFFFFF# : ", "_t")
+t("#FFD700#St. power#FFFFFF#: ", "#FFD700#P. vapeur#FFFFFF# : ", "_t")
 t("Kruk Invasion", "Invasion de Kruk", "_t")
-t("You can not recall until you have placed the bomb at the tunnel's end!", "Vous ne pouvez pas être rappelé tant que vous n'avez pas placé la bombe au bout du tunnel !", "_t")
+t("You can not recall until you have placed the bomb at the tunnel's end!", "Vous ne pouvez pas être rappelé tant que vous n'avez pas placé la bombe au bout du tunnel !", "_t")
 t("scroll", "parchemin", "_t")
 t("This parchment contains some lore.", "Ce parchemin contient des histoires.", "_t")
 t("time-warped paper scrap", "morceau de papier distordu par le temps", "_t")
-t("It came a long way away!", "Il vient de très loin !", "_t")
-t("#LIGHT_BLUE#Spacetime shudders for an instant as a note falls out from a different timeline!", "#LIGHT_BLUE#L'espace-temps frémit un instant tandis qu'un billet tombe d'une ligne temporelle différente !", "saySimple")
+t("It came a long way away!", "Il vient de très loin !", "_t")
+t("#LIGHT_BLUE#Spacetime shudders for an instant as a note falls out from a different timeline!", "#LIGHT_BLUE#L'espace-temps frémit un instant tandis qu'un billet tombe d'une ligne temporelle différente !", "saySimple")
 t("You gain %0.2f gold from the melting of %s.", "Vous gagnez %0.2f pièces d'or grâce à la fonte de %s.", "log")
 t("APE", "EPA", "_t")
 t("When you close the inventory window, all items in the APE will be melted.", "Lorsque vous fermez la fenêtre d'inventaire, tous les objets présents dans l'EPA seront fondus.", "_t")
@@ -8445,16 +8445,16 @@ t("melt down", "Fondre", "_t")
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/Game.lua"
 
-t("Race: Yeti", "Race : Yéti", "_t")
-t("Race: Whitehooves", "Race : Sabot-Blanc", "_t")
-t("Class tree: Undead drake", "Arbre de classe : Aspect de Dragon Mort-Vivant", "_t")
-t("Cosmetic: orcs", "Option cosmétique : orcs", "_t")
-t("Build Option: Tinkers in Maj'Eyal Campaign", "Option de création : Bricoleurs dans la Campagne de Maj'Eyal", "_t")
-t("Build Option: Mages in Orcs Campaign", "Option de création : Mages dans la Campagne des Orcs", "_t")
-t("Build Option: Rogues in Orcs Campaign", "Option de création : Brigands dans la Campagne des Orcs", "_t")
-t("Build Option: All classes in Orcs Campaign", "Option de création : Toutes les classes dans la Campagne des Orcs", "_t")
-t("Class: Psyshot", "Classe : Psychodessoudeur", "_t")
-t("Class evolution: Technomancer", "Évolution de classe : Technomancien", "_t")
+t("Race: Yeti", "Race : Yéti", "_t")
+t("Race: Whitehooves", "Race : Sabot-Blanc", "_t")
+t("Class tree: Undead drake", "Arbre de classe : Aspect de Dragon Mort-Vivant", "_t")
+t("Cosmetic: orcs", "Option cosmétique : orcs", "_t")
+t("Build Option: Tinkers in Maj'Eyal Campaign", "Option de création : Bricoleurs dans la Campagne de Maj'Eyal", "_t")
+t("Build Option: Mages in Orcs Campaign", "Option de création : Mages dans la Campagne des Orcs", "_t")
+t("Build Option: Rogues in Orcs Campaign", "Option de création : Brigands dans la Campagne des Orcs", "_t")
+t("Build Option: All classes in Orcs Campaign", "Option de création : Toutes les classes dans la Campagne des Orcs", "_t")
+t("Class: Psyshot", "Classe : Psychodessoudeur", "_t")
+t("Class evolution: Technomancer", "Évolution de classe : Technomancien", "_t")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/Object.lua"
@@ -8464,18 +8464,18 @@ t("You have no medical injector available.", "Vous n'avez aucun injecteur médic
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/Projectile.lua"
 
-t("#PURPLE#Automated Reflex System activated!", "#PURPLE#Système de Réflexes Automatisé activé !", "saySimple")
-t("#PURPLE#Automated Reflex System activated!", "#PURPLE#Système de Réflexes Automatisé activé !", "log")
+t("#PURPLE#Automated Reflex System activated!", "#PURPLE#Système de Réflexes Automatisé activé !", "saySimple")
+t("#PURPLE#Automated Reflex System activated!", "#PURPLE#Système de Réflexes Automatisé activé !", "log")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/interface/Archery.lua"
 
-t("%s is knocked back!", "%s est repoussé !", "logSeen")
+t("%s is knocked back!", "%s est repoussé !", "logSeen")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/interface/Combat.lua"
 
-t("#{bold}#%s's tinker attains critical power!#{normal}#", "#{bold}#La babiole de %s atteint sa puissance critique !#{normal}#", "logSeen")
+t("#{bold}#%s's tinker attains critical power!#{normal}#", "#{bold}#La babiole de %s atteint sa puissance critique !#{normal}#", "logSeen")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/class/interface/TooltipsData.lua"
@@ -8523,14 +8523,14 @@ To begin your steamy adventures of hot metal mayhem simply select the #LIGHT_GRE
 Have fun crushing the foes of the Pride!
 ]], [[Merci d'avoir acquis #CRIMSON#Braises de Rage#WHITE#, la deuxième extension de Tales of Maj'Eyal.
 
-Pour commencer vos aventures fumantes de chaos en métal brûlant, sélectionnez simplement la campagne #LIGHT_GREEN#Braises de Rage#WHITE# et partez sur le chemin de la gloire !
+Pour commencer vos aventures fumantes de chaos en métal brûlant, sélectionnez simplement la campagne #LIGHT_GREEN#Braises de Rage#WHITE# et partez sur le chemin de la gloire !
 
-Amusez-vous à écraser les ennemis de la Fierté !]], "tformat")
+Amusez-vous à écraser les ennemis de la Fierté !]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/dialogs/LevelupDialog.lua"
 
-t("Steampower: ", "Puissance de Vapeur : ", "_t")
+t("Steampower: ", "Puissance de Vapeur : ", "_t")
 
 ------------------------------------------------
 section "tome-orcs/superload/mod/dialogs/debug/DebugMain.lua"
