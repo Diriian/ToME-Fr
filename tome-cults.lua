@@ -3180,7 +3180,7 @@ t([[Your mutations have enhanced your offense even farther.
 		The effects will increase with your Magic stat.]], [[Vos mutations ont encore renforcé votre puissance offensive.
 		Vous gagnez %d Précision et %d Puissance des Sorts.
 		Les effets sont proportionnels à votre Magie.]], "tformat")
-t("Overgrowth", "Sur-Croissance", "talent name")
+t("Overgrowth", "Prolifération", "talent name")
 t([[You trigger a cascade of rapidly mutating cells in your body for %d turns.
 		Your body grows much bigger, gaining 2 size categories, making you able to walk through walls and increasing all your damage by %d%% and all your resistances by %d%%.
 		Each time you take a step your monstrous form causes a small quake destroying and rearranging nearby terrain.]], [[Vous déclenchez une cascade de cellules mutant rapidement dans votre corps pendant %d tours.
