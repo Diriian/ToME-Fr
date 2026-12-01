@@ -1524,7 +1524,7 @@ t("remove %d mental effects and grants a water aura (%s blight, mind and acid af
 t("%s unstoppable force salve", "onguent de force irrésistible (%s)", "tformat")
 t("increases all saves by %d and healing factor by half", "augmente toutes les sauvegardes de %d et le facteur de soins de 50%%.", "_t")
 t("armor", "armure", "entity type")
-t("light", "lumière", "entity subtype")
+t("light", "légère", "entity subtype")
 t("Life Support Suit", "Combinaison d'Assistance Vitale", "entity name")
 t("advanced medical armour", "armure médicale avancée", "_t")
 t("\"We've done it, men. We cured death.\"", "\"Nous y sommes parvenus, messieurs. Nous avons vaincu la mort.\"", "_t")
@@ -4208,7 +4208,7 @@ section "tome-orcs/data/talents/misc/objects.lua"
 t("steam", "vapeur", "talent category")
 t("object techniques", "techniques d'objets", "talent type")
 t("Steam powers of the various objects of the world.", "Pouvoirs de vapeur des différents objets du monde.", "_t")
-t("Overgrowth", "Sur-Croissance", "talent name")
+t("Overgrowth", "Prolifération", "talent name")
 t([[Instantly grow a moss circle of radius %d at target area.
 		Each turn the moss deals %0.2f nature damage to each foe within its radius.
 		This moss is very thick and sticky causing all foes passing through it have their movement speed reduced by %d%% and have a %d%% chance to be pinned to the ground for 4 turns.
@@ -5951,7 +5951,7 @@ t("thoughts of iron", "Pensées de Fer", "talent type")
 t("Apply some of your formidable willpower through steam devices.", "Appliquez une partie de votre formidable volonté à travers des dispositifs à vapeur.", "_t")
 t("mechstar", "Vapétoile", "talent type")
 t("Control your mindstar and infuse it with steamtech.", "Contrôlez votre étoile d'âme et infusez-la de vapotech.", "_t")
-t("dread", "hanteur", "talent type")
+t("dread", "effroi", "talent type")
 t("Behold the mechanized horrors.", "Contemplez les horreurs mécanisées.", "_t")
 t("magnetism", "Magnétisme", "talent type")
 t("Use the power of electricity to supercharge your shield.", "Utilisez le pouvoir de l'électricité pour surcharger votre bouclier.", "_t")
